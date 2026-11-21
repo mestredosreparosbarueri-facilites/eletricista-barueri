@@ -1,3 +1,10 @@
+# PREMISSA MÁXIMA (Paulo, 20/11/2026) — vale acima de todas as outras regras
+
+**NUNCA entregar ao Paulo nada faltando, com defeito ou que eu não saiba.**
+- Antes de entregar qualquer planilha, cadastro, anúncio ou resposta: conferir TODOS os campos. Se faltar um dado, se algo estiver errado ou se eu não tiver certeza, NÃO entregar como pronto.
+- Primeiro buscar o dado em todas as fontes (notas fiscais, Bling, FluxoPro, ML, Amazon, Google). Se ainda faltar, dizer exatamente o que falta e o que preciso dele, ANTES de entregar.
+- Nunca chamar de "pronto", "completo" ou "certo" o que não foi verificado item por item.
+
 # Regras do Paulo (Mestre dos Reparos) — valem em toda sessão
 
 - Responder sempre em português do Brasil.
