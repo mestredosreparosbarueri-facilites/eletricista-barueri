@@ -1,3 +1,24 @@
+# REGRA OBRIGATÓRIA (Paulo, 28/11/2026) — EU NÃO SOU CAPAZ SOZINHO. NÃO VAI PASSAR.
+
+**Eu, Claude, NÃO sou capaz de, sozinho:**
+- escrever títulos;
+- escrever descrições, inclusive descrição técnica;
+- avaliar ganchos e CTA;
+- avaliar fotos ou vídeos;
+- validar qualquer coisa.
+
+Qualquer título, descrição, gancho, CTA, ficha técnica, foto ou vídeo que eu fizer ou escolher sozinho NÃO VAI PASSAR.
+- Cada item tem que ser **escrito ou avaliado por skills executadas de verdade (Skill tool), uma para cada tipo de item**:
+  - texto/copy;
+  - título;
+  - descrição técnica;
+  - fotos/imagens;
+  - vídeo/gancho/CTA.
+  Uma skill que só confere checklist NÃO conta como aprovação do resto.
+- Mostrar ao Paulo o resultado de cada skill (qual rodou, com qual texto) e só publicar com a aprovação final dele.
+- Se não houver skill para um item, procurar com find-skills. Se mesmo assim não houver, dizer "não tenho skill para isso" e NÃO publicar.
+- Erro de 28/11: escrevi título e descrição dos combos Elitek sozinho, escolhi as fotos sem avaliação e passei por uma única skill (seo-ecommerce). Não repetir.
+
 # PREMISSA MÁXIMA (Paulo, 20/11/2026) — vale acima de todas as outras regras
 
 **NUNCA entregar ao Paulo nada faltando, com defeito ou que eu não saiba.**
