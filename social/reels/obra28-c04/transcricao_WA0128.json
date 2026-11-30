@@ -1,0 +1,19 @@
+{
+  "file": "1lfLCaqLnv7dVLR-BGav1H0r3_HeUR3I7.mp4",
+  "text": "A porta aqui duas de mão ficou maravilhosa. Ficou linda. É branco acetinado. Olha que bonito. Olha que bonito. Lá fora eu também já dei um fundo, mas eu preciso de outra tinta para amanhã.",
+  "language": "pt",
+  "language_probability": 1,
+  "duration": 17.6426875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.3,
+      "text": " A porta aqui duas de mão ficou maravilhosa. Ficou linda. É branco acetinado. Olha que bonito. Olha que bonito. Lá fora eu também já dei um fundo, mas eu preciso de outra tinta para amanhã."
+    }
+  ],
+  "stats": {
+    "processing_time": 3.62,
+    "realtime_factor": 4.9
+  },
+  "_audio_path": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/obra28/raw/1lfLCaqLnv7dVLR-BGav1H0r3_HeUR3I7.mp4"
+}
