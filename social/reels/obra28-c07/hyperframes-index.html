@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Plex Cond"; src: url("assets/fonts/ibm-plex-sans-condensed-700-latin.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Plex Cond"; src: url("assets/fonts/ibm-plex-sans-condensed-700-latin-ext.woff2") format("woff2"); font-weight: 700; unicode-range: U+0100-024F; }
+      :root { --amarelo: #ffd400; --preto: #111111; --branco: #ffffff; --cinza: #d9d9d9; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "Plex Cond", sans-serif; font-weight: 700; }
+      #base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .titulo { position: absolute; left: 120px; top: 300px; width: 760px; }
+      .titulo span { background: var(--amarelo); color: var(--preto); font-size: 84px; line-height: 1.18; padding: 4px 18px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+      .lista { position: absolute; left: 120px; top: 540px; width: 520px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+      .item { display: flex; align-items: center; gap: 18px; height: 66px; padding: 0 22px 0 14px; background: rgba(17,17,17,0.85); border-left: 8px solid var(--amarelo); color: var(--branco); font-size: 50px; opacity: 0; }
+      .marca { width: 46px; height: 46px; flex: none; border-radius: 50%; background: var(--amarelo); color: var(--preto); font-size: 32px; display: flex; align-items: center; justify-content: center; }
+      .marca.aberta { background: transparent; border: 5px solid var(--amarelo); color: var(--amarelo); font-size: 34px; }
+      .item.pendente { color: var(--amarelo); }
+      .rehook { position: absolute; left: 120px; top: 300px; width: 760px; }
+      .rehook span { background: var(--branco); color: var(--preto); font-size: 84px; line-height: 1.18; padding: 4px 18px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+      .payoff { position: absolute; left: 140px; top: 380px; width: 760px; color: var(--amarelo); -webkit-text-stroke: 12px var(--preto); paint-order: stroke fill; }
+      .payoff .num { display: block; font-size: 270px; line-height: 0.95; }
+      .payoff .txt { display: block; font-size: 84px; line-height: 1.05; color: var(--branco); }
+      .assinatura { position: absolute; left: 120px; top: 880px; }
+      .assinatura .n { display: inline-block; background: var(--preto); color: var(--amarelo); font-size: 70px; padding: 8px 22px; }
+      .assinatura .s { display: block; margin-top: 10px; color: var(--branco); font-size: 46px; -webkit-text-stroke: 8px var(--preto); paint-order: stroke fill; }
+      .fala { position: absolute; left: 130px; width: 680px; top: 1050px; color: var(--branco); font-size: 56px; line-height: 1.12; -webkit-text-stroke: 10px var(--preto); paint-order: stroke fill; }
+      .payoff .txt2 { display: block; font-size: 120px; line-height: 1.0; color: var(--amarelo); }
+      .assinatura { top: 900px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="34.46" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" data-has-audio="true" data-start="0" data-duration="34.46" data-track-index="0"></video>
+
+      <div id="gancho" class="clip titulo" data-start="0" data-duration="3.9" data-track-index="1"><span>Aqui ficava a cadeira do dentista. E agora?</span></div>
+      <div id="reh" class="clip rehook" data-start="17.567" data-duration="4.85" data-track-index="1"><span>E a cozinha vai virar escritório</span></div>
+      <div id="pay" class="clip payoff" data-start="31.95" data-duration="2.51" data-track-index="1"><span class="txt2">Piso novo<br>por cima</span><span class="txt">consultório virando escritório</span></div>
+      <div id="ass" class="clip assinatura" data-start="32.6" data-duration="1.86" data-track-index="4"><span class="n">Mestre dos Reparos</span></div>
+
+      <div id="lista" class="clip lista" data-start="3.933" data-duration="13.63" data-track-index="3">
+        <div id="i1" class="item"><span class="marca">✓</span>Tomadas novas</div>
+        <div id="i2" class="item"><span class="marca">✓</span>Infra do ar</div>
+        <div id="i3" class="item"><span class="marca">✓</span>Furos do plafon</div>
+        <div id="i4" class="item"><span class="marca">✓</span>Vazamento tirado</div>
+      </div>
+
+      <div id="f1" class="clip fala" data-start="1.24" data-duration="2.6" data-track-index="2"><span id="f1i">Aqui tem uma cadeira da dentista.</span></div>
+      <div id="f2" class="clip fala" data-start="4.09" data-duration="1.9" data-track-index="2"><span id="f2i">Também tomadas novas,</span></div>
+      <div id="f3" class="clip fala" data-start="6.0" data-duration="2.0" data-track-index="2"><span id="f3i">outra cadeira da dentista.</span></div>
+      <div id="f4" class="clip fala" data-start="8.27" data-duration="2.95" data-track-index="2"><span id="f4i">Aqui passamos a infra de ar-condicionado.</span></div>
+      <div id="f5" class="clip fala" data-start="12.18" data-duration="2.4" data-track-index="2"><span id="f5i">Começamos a fazer uns buracos para o plafon.</span></div>
+      <div id="f6" class="clip fala" data-start="14.77" data-duration="2.75" data-track-index="2"><span id="f6i">Já achou vazamento, já tirou vazamento.</span></div>
+      <div id="f7" class="clip fala" data-start="17.77" data-duration="2.25" data-track-index="2"><span id="f7i">E aqui é uma cozinha, lembra?</span></div>
+      <div id="f8" class="clip fala" data-start="21.07" data-duration="1.33" data-track-index="2"><span id="f8i">Vai virar escritório.</span></div>
+      <div id="f9" class="clip fala" data-start="22.47" data-duration="2.7" data-track-index="2"><span id="f9i">Já tiraram tudo daqui.</span></div>
+      <div id="f10" class="clip fala" data-start="25.84" data-duration="2.6" data-track-index="2"><span id="f10i">Tem gente até pro lado de fora.</span></div>
+      <div id="f11" class="clip fala" data-start="29.79" data-duration="2.1" data-track-index="2"><span id="f11i">Onde ficavam as cadeiras da dentista,</span></div>
+      <div id="f12" class="clip fala" data-start="31.95" data-duration="2.5" data-track-index="2"><span id="f12i">foi tirado para assentar os pisos novos em cima.</span></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#base", { scale: 1 }, 0);
+      const itens = [["#i1", 4.033], ["#i2", 8.167], ["#i3", 11.4], ["#i4", 14.733]];
+      itens.forEach(([id, t]) => {
+        tl.fromTo(id, { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, t);
+        tl.fromTo(id + " .marca", { scale: 0.4 }, { scale: 1, duration: 0.22, ease: "back.out(3)" }, t + 0.9);
+      });
+      const falas = [["#f1i",1.24],["#f2i",4.09],["#f3i",6.0],["#f4i",8.27],["#f5i",12.18],["#f6i",14.77],["#f7i",17.77],["#f8i",21.07],["#f9i",22.47],["#f10i",25.84],["#f11i",29.79],["#f12i",31.95]];
+      falas.forEach(([id, t]) => tl.fromTo(id, { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.12, ease: "power3.out" }, t));
+      tl.fromTo("#reh span", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)" }, 17.567);
+      tl.fromTo("#pay .txt2", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 31.95);
+      tl.fromTo("#pay .txt", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "power3.out" }, 32.15);
+      tl.fromTo("#ass .n", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.2, ease: "power3.out" }, 32.6);
+      [3.933, 8.067, 11.3, 14.633, 20.0, 25.2, 29.667].forEach(t => {
+        tl.fromTo("#base", { scale: 1 }, { scale: 1.07, duration: 0.25, ease: "power3.out" }, t);
+        tl.to("#base", { scale: 1, duration: 0.01 }, t + 1.9);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
