@@ -84,3 +84,26 @@
 2. Os 17 anúncios que já vendem.
 3. Os de nota mais baixa.
 4. O restante, em lotes de 20, mostrando o resultado das skills antes de publicar cada lote.
+
+## 9. O que foi feito (10/12/2026), conferido pela API depois de cada mudança
+| Etapa | Feito | Prova |
+|---|---|---|
+| Garantia | 185 de 186 anúncios corrigidos. Falta 1: MLB7796795868, que o ML recusa ("Repeated user-product") | `garantia_log.json` |
+| Descrição | 64 de 64 aplicadas. Texto lido de volta pela API e idêntico ao enviado. Skills: ml-titulos-descricoes + product-description-generator | pasta `descricoes/` |
+| Ficha técnica | 25 atributos preenchidos, todos conferidos pela API. Skill: ml-titulos-descricoes (bloco ficha) | `ts_put_log.json` |
+| Fotos | 75 de 75 anúncios atualizados: 67 com 6 fotos, 8 com 5 fotos. A 1ª foto não mudou em nenhum. Skills: amazon-listing-images (plano e avaliação final) + marketing:content-creation (gancho e CTA; a hooksmith não estava disponível nesta sessão) | pasta `fotos/`, `subir_log.json` |
+
+Lista com link de cada anúncio para você conferir: `CONFERIR.md` (116 anúncios).
+
+## 10. O que ainda falta e o que preciso de você
+- **8 anúncios ficaram com 5 fotos** porque cada um tinha só 1 foto original: MLB8072251654, MLB8072209442, MLB8069934826, MLB8069907988, MLB8042703000, MLB5626022135, MLB5601408633, MLB5549753293. Para chegar a 6 preciso de 1 foto real a mais de cada um.
+- **Ficha técnica, dados que faltam:** voltagem e isolamento dos alicates Eda; medidas das placas Radial; dados da chave Starfer MLB8069907988; diâmetros dos sifões; tamanhos das brocas Eda; polos do kit Radial; números INMETRO/OCP/Anatel.
+- **Conflitos dentro do próprio anúncio:**
+  - MLB5626078323 (lâmpada): o título diz 2 unidades, a ficha diz 1.
+  - MLB5626052435 (spot): o título diz 5W, a ficha diz 7W.
+  - MLB5372106907 e MLB5626022401: a voltagem não está informada.
+  - Torneira MLB5372356695: quase não tem dados.
+- **Anatel (60) e vídeo (148):** dependem do número de homologação e de vídeo de cada produto.
+- **Título:** não muda sem recriar o anúncio.
+- **Nota 100:** não dá sem Premium, frete grátis e atacado.
+- **Fotos e descrição dos 81 anúncios de catálogo:** vêm do ML e não foram mexidas.

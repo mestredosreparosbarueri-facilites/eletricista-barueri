@@ -1,0 +1,210 @@
+{
+ "MLB5685333697": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685333671": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685321069": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685320949": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685297077": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685297083": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "HEAD_SHAPE": "Hexagonal"
+  },
+  "err": null
+ },
+ "MLB5685333363": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685333111": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685320535": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685296969": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685296695": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685296665": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5685296945": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "TIGHTENING_SYSTEM": "Phillips"
+  },
+  "err": null
+ },
+ "MLB5626022401": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LIGHT_COLOR": "Branco-quente",
+   "COLOR_TEMPERATURE": "3000 K",
+   "SHAPE": "Redonda",
+   "SALE_FORMAT": "Unidade"
+  },
+  "err": null
+ },
+ "MLB8129320698": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LIGHT_COLOR": "Branco-quente",
+   "COLOR_TEMPERATURE": "3000 K",
+   "SHAPE": "Redonda",
+   "SALE_FORMAT": "Unidade"
+  },
+  "err": null
+ },
+ "MLB5372106907": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "SHAPE": "Quadrada",
+   "SALE_FORMAT": "Unidade"
+  },
+  "err": null
+ },
+ "MLB5372142445": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "SHAPE": "Quadrada",
+   "SALE_FORMAT": "Unidade"
+  },
+  "err": null
+ },
+ "MLB5625986299": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN": "80 A"
+  },
+  "err": null
+ },
+ "MLB8129320742": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN": "80 A"
+  },
+  "err": null
+ },
+ "MLB5549905517": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LENGTH": "8 \""
+  },
+  "err": null
+ },
+ "MLB5685333793": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LENGTH": "6.35 cm"
+  },
+  "err": null
+ },
+ "MLB5685308049": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LENGTH": "6.35 cm"
+  },
+  "err": null
+ },
+ "MLB5685308027": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LENGTH": "6.35 cm"
+  },
+  "err": null
+ },
+ "MLB5685297311": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "LENGTH": "6.35 cm"
+  },
+  "err": null
+ },
+ "MLB8069907826": {
+  "put": 200,
+  "ok": true,
+  "vals": {
+   "MATERIALS": "PVC"
+  },
+  "err": null
+ }
+}
