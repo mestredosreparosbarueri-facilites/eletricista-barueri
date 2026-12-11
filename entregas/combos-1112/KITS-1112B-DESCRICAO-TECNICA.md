@@ -25,7 +25,7 @@ Skill executada: product-description-generator, Modo B (Optimize), Mercado Livre
 | centrinho | não | sim |
 | disjuntor din | não | sim |
 | curva c | sim | sim |
-| disjuntor monopolar | não | sim |
+| disjuntor monopolar | sim | sim |
 | disjuntor bipolar | não | sim |
 | trilho din | sim | sim |
 | circuito | sim | sim |
@@ -59,11 +59,11 @@ Destaques
 - KIT ELETRICISTA — abraçadeira de nylon também chamada de enforca gato ou presilha, para organizar cabos em feixe de cabos e passar fios com acabamento.
 
 Itens do kit
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
 
@@ -103,12 +103,12 @@ Destaques
 - KIT ELETRICISTA — abraçadeira de nylon também chamada de enforca gato ou presilha, para organizar cabos em feixe de cabos e passar fios com acabamento.
 
 Itens do kit
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 2,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 2,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
@@ -149,13 +149,13 @@ Destaques
 - KIT ELETRICISTA — abraçadeira de nylon também chamada de enforca gato ou presilha, para organizar cabos em feixe de cabos e passar fios com acabamento.
 
 Itens do kit
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
-- 1 fita dupla face 3M VHB, rolo de 12 m (largura [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
-- 1 fita dupla face 3M VHB, rolo de 12 m (largura [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 - Acompanha: 1 estilete
 
@@ -195,14 +195,14 @@ Destaques
 - KIT ELETRICISTA — abraçadeira de nylon também chamada de enforca gato ou presilha, para organizar cabos em feixe de cabos e passar fios com acabamento.
 
 Itens do kit
-- 2 fitas isolante Black+Decker 10m (cor [CONFIRMAR])
-- 1 fita dupla face 3M VHB, rolo de 12 m (largura [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 2 fitas isolante Black+Decker 10m (cor [CONFIRMAR])
-- 1 fita dupla face 3M VHB, rolo de 12 m (largura [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
@@ -243,12 +243,12 @@ Destaques
 - KIT ELETRICISTA — abraçadeira de nylon também chamada de enforca gato ou presilha, para organizar cabos em feixe de cabos e passar fios com acabamento.
 
 Itens do kit
-- 2 fitas isolante Black+Decker 10m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 140 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 280 x 3,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 2 fitas isolante Black+Decker 10m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 140 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 280 x 3,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
@@ -280,7 +280,7 @@ Antes: descrição do arquivo KITS-1112B-TITULOS-DESCRICOES.md (bloco B).
 
 Depois:
 ```
-Kit de quadro pequeno para 2 circuitos: quadro Lumi para 2 disjuntores DIN, 2 disjuntores Steck curva C, fita isolante e abraçadeiras para organizar os fios.
+Kit de quadro pequeno para 2 circuitos: quadro Ilumi para 2 disjuntores DIN, 2 disjuntores Steck curva C, fita isolante e abraçadeiras para organizar os fios.
 
 Destaques
 - QUADRO PRONTO PARA MONTAR — quadro de distribuição (quadro de luz) e disjuntores no mesmo pedido, sem comprar peça por peça.
@@ -289,17 +289,17 @@ Destaques
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
 Itens do kit
-- 1 quadro de distribuição Lumi para 2 disjuntores DIN
+- 1 quadro de distribuição Ilumi de sobrepor, branco, para 1 disjuntor NEMA ou 2 disjuntores DIN
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 quadro de distribuição Lumi para 2 disjuntores DIN
+- 1 quadro de distribuição Ilumi de sobrepor, branco, para 1 disjuntor NEMA ou 2 disjuntores DIN
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 
@@ -326,8 +326,8 @@ Ficha técnica (sem mudança de dados):
 - Marca dos disjuntores: Steck
 - Curva: C
 - Fixação: trilho DIN
-- Instalação do quadro: sobrepor (Perlex) / [CONFIRMAR Lumi]
-- Cor: branco [CONFIRMAR Lumi]
+- Instalação do quadro: sobrepor (Perlex) / Ilumi
+- Cor: branco Ilumi
 - Voltagem: [CONFIRMAR]
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -352,7 +352,7 @@ Itens do kit
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
 O que vem na embalagem
@@ -361,7 +361,7 @@ O que vem na embalagem
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 - Acompanha: 1 jogo com 3 chaves
@@ -389,8 +389,8 @@ Ficha técnica (sem mudança de dados):
 - Marca dos disjuntores: Steck
 - Curva: C
 - Fixação: trilho DIN
-- Instalação do quadro: sobrepor (Perlex) / [CONFIRMAR Lumi]
-- Cor: branco [CONFIRMAR Lumi]
+- Instalação do quadro: sobrepor (Perlex) / Ilumi
+- Cor: branco Ilumi
 - Voltagem: [CONFIRMAR]
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -414,7 +414,7 @@ Itens do kit
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 O que vem na embalagem
@@ -422,7 +422,7 @@ O que vem na embalagem
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 10m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 
@@ -449,8 +449,8 @@ Ficha técnica (sem mudança de dados):
 - Marca dos disjuntores: Steck
 - Curva: C
 - Fixação: trilho DIN
-- Instalação do quadro: sobrepor (Perlex) / [CONFIRMAR Lumi]
-- Cor: branco [CONFIRMAR Lumi]
+- Instalação do quadro: sobrepor (Perlex) / Ilumi
+- Cor: branco Ilumi
 - Voltagem: [CONFIRMAR]
 - GTIN: [CONFIRMAR ou isento - kit]
 
