@@ -1,0 +1,22 @@
+pedidos60 74 validos 70 cancelados 4
+
+A2 ENERGIA x RETORNO 30d
+CATÁLOGO {'anuncios': 81, 'visitas30': 1245, 'unid30': 90, 'receita30': 2218.88, 'mc30': 32.3, 'sem_visita': 34, 'com_venda30': 11, 'conv%': 7.23}
+TOTAL {'anuncios': 279, 'visitas30': 1549, 'unid30': 98, 'receita30': 2443.8, 'mc30': 48.2, 'sem_visita': 124, 'com_venda30': 16, 'conv%': 6.33}
+PRÓPRIO {'anuncios': 198, 'visitas30': 304, 'unid30': 8, 'receita30': 224.92, 'mc30': 15.9, 'sem_visita': 90, 'com_venda30': 5, 'conv%': 2.63}
+anuncios vendidos 60d nao ativos 17
+
+CATALOGO status Counter({'competing': 57, 'winning': 21, 'sharing_first_place': 2, 'not_listed': 1})
+
+SINALEIRO cores Counter({'INCOMPLETA (custo ausente)': 18, 'VERMELHO': 10, 'AMARELO': 3, 'LARANJA': 2})
+
+PARETO faturamento: total 3623.91 | 12 de 33 anuncios (36%) fazem 80% | de 279 ativos = 4.3%
+PARETO contribuição (só custo conhecido): total 151.03 | 2 de 8 anuncios (25%) fazem 80% | de 279 ativos = 0.7%
+PARETO unidades: total 145.00 | 12 de 33 anuncios (36%) fazem 80% | de 279 ativos = 4.3%
+receita60 3623.91 mc60 conhecida 48.04 receita com custo ausente 1179.11
+
+QUALIDADE níveis Counter({'good': 153, 'medium': 92, None: 34})
+medium pend [('UP_HAS_PROMOTIONS', 92), ('UP_HAS_SHORTS', 91), ('UP_LISTING_TYPE_PREMIUM', 90), ('UP_HAS_FREE_SHIPPING', 83), ('UP_PRICE_PER_QUANTITY', 79), ('UP_TS_MAIN_QUANTITY', 27), ('UP_HAS_ANATEL_HOMOLOGATION', 15), ('UP_HAS_STOCK_DEPOSITO', 10), ('UP_CATALOG_OPTIN', 9), ('UP_PICTURES_QUANTITY_MIN', 2)]
+medium sem venda60 88 medium sem visita30 43
+ativos sem visita 30d 124 ativos sem venda 60d 263
+fotos <6 73 fotos dist Counter({6: 106, 8: 46, 7: 34, 5: 31, 9: 18, 4: 15, 3: 10, 1: 9, 2: 8, 10: 2})
