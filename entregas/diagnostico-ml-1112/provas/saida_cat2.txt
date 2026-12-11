@@ -1,0 +1,145 @@
+CATALOGO 81 Counter({'competing': 57, 'winning': 22, 'sharing_first_place': 2})
+
+A) GANHAVEIS >=8% no ptw: 5
+MLB7984386916 | Kit 3 Cola Adesivo Instantâneo Tekbond 793 | atual 43.69 (19.1%) | ptw 43 (18.0%) | p8 37.36 | custo 21.09 CONF | vis 43 | u60 4 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5588839477 | Caneta Digital P/ Teste De Voltagem E Corr | atual 17.87 (9.9%) | ptw 17.87 (9.9%) | p8 17.43 | custo 6.95 CONF | vis 4 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB5611819887 | Cola Instantânea Líquida Unipega 007 20g S | atual 18.11 (28.7%) | ptw 18.11 (28.7%) | p8 13.2 | custo 3.8 CONF | vis 2 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8129320620 | Disjuntor Monopolar Steck Serie 6ka Curva  | atual 25.99 (11.0%) | ptw 25.17 (8.7%) | p8 24.94 | custo 11.49 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5679175369 | Disjuntor Automático Monopolar Steck De 10 | atual 17.99 (16.7%) | ptw 17.99 (16.7%) | p8 15.93 | custo 5.89 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+
+B) PERTO: ptw entre 0% e 8%: 7
+MLB7796737748 | Spot Led Embutir Redondo 6w 6500k Branco B | atual 20.25 (15.1%) | ptw 18.35 (7.9%) | p8 18.36 | custo 6.45 CONF | vis 24 | u60 4 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985532436 | Antena Digital Pix Interna E Externa Com C | atual 33.99 (9.8%) | ptw 31.33 (3.6%) | p8 33.14 | custo 17.37 CONF | vis 18 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+MLB5438244247 | Alicate Universal Profissional 8 Polegadas | atual 25.42 (3.7%) | ptw 24.62 (1.2%) | p8 26.83 | custo 12.8 CONF | vis 3 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect', 'same_day_shipping']
+MLB5372395643 | Conjunto 4x2 Interruptor Paralelo E Tomada | atual 28.19 (11.3%) | ptw 24.66 (0.9%) | p8 26.94 | custo 12.99 PROV | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5378148515 | Disjuntor Bipolar Din Curva C 6a Lukma | atual 40.99 (12.8%) | ptw 35.86 (2.5%) | p8 38.41 | custo 21.9 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5652764131 | Disjuntor Mono 1p 25a 3ka Steck Sdd61c25 | atual 21.87 (17.8%) | ptw 17.76 (2.4%) | p8 19.06 | custo 6.99 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8129320764 | Disjuntor Din Monopolar Curva C 16a Steck | atual 19.99 (11.5%) | ptw 17.49 (1.1%) | p8 19.06 | custo 6.99 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+
+C) ptw abaixo do zero a zero: 45
+MLB7790693568 | Painel Led De Sobrepor Quadrado 12w Branco | atual 18.68 (-17.2%) | ptw 5.83 (-291.3%) | p8 24.82 | custo 11.4 CONF | vis 561 | u60 53 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5551044139 | Jogo Broca Widia Concreto 5 Pecas 4a10mm - | atual 41.99 (11.6%) | ptw 32.14 (-10.6%) | p8 39.98 | custo 22.9 PROV | vis 134 | u60 8 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB7797123272 | Alicate Amperímetro Digital Foxlux Multíme | atual 71.99 (16.2%) | ptw 52.3 (-9.3%) | p8 64.17 | custo 39.9 CONF | vis 80 | u60 2 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB5612059965 | Sifão Copo Extensivo Universal Luconi Bran | atual 18.99 (-9.2%) | ptw 2.37 (-716.2%) | p8 23.25 | custo 11.2 CONF | vis 36 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985509644 | Caixa Tomada Externa 10a Radial Sistema X  | atual 17.29 (10.0%) | ptw 1.08 (-1150.3%) | p8 16.84 | custo 6.5 CONF | vis 20 | u60 1 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5551685541 | Sifão Sanfonado Krona Universal Branco 73c | atual 14.99 (7.5%) | ptw 0.93 (-1207.2%) | p8 15.1 | custo 4.95 CONF | vis 12 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8042096046 | Spot De Led De Embutir Redondo Branca Eco  | atual 14.99 (6.5%) | ptw 2.81 (-381.6%) | p8 15.29 | custo 5.1 CONF | vis 9 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8042085946 | Spot Embutir Quadrado Led Eco 5w 3000k Bra | atual 17.68 (8.7%) | ptw 14.36 (-8.8%) | p8 17.51 | custo 6.8 CONF | vis 8 | u60 0 | venc.boosts ['shipping_collect']
+MLB7790689746 | Painel Led Quadrado Blumenau 24w 6500k Bra | atual 47.72 (22.0%) | ptw 31.31 (-10.7%) | p8 38.94 | custo 22.0 CONF | vis 7 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5551082723 | Chave Teste 140mm 500v Prata | atual 12.99 (-11.5%) | ptw 0.81 (-1496.6%) | p8 16.31 | custo 6.1 PROV | vis 6 | u60 1 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5378171081 | Disjuntor Bipolar Elitek 32a Curva C 6ka | atual 47.76 (20.9%) | ptw 32.83 (-8.1%) | p8 39.72 | custo 22.9 PROV | vis 3 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985509070 | Adaptador Sds Plus Para Mandril 1/2 Pol. S | atual 14.99 (15.3%) | ptw 1.87 (-516.3%) | p8 13.54 | custo 3.7 CONF | vis 3 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7790791300 | Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unid | atual 17.71 (-6.8%) | ptw 8 (-164.4%) | p8 21.23 | custo 9.42 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7796891330 | Mini Disjuntor Bipolar 25a 3ka Curva C 415 | atual 47.76 (21.3%) | ptw 32.83 (-7.5%) | p8 39.46 | custo 22.7 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5549881193 | Dispositivo Protetor De Surto Dps 12ka 275 | atual 46.99 (14.1%) | ptw 34.5 (-11.4%) | p8 43.24 | custo 25.5 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5556462627 | Nível Western Ht-12 30cm 3 Bolhas Plástico | atual 20.99 (0.6%) | ptw 19.67 (-5.0%) | p8 23.01 | custo 10.0 CONF | vis 2 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+MLB7790910310 | Interruptor Simples Linha Ouro Branca Modu | atual 14.99 (10.3%) | ptw 0.93 (-1161.0%) | p8 14.53 | custo 4.82 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5378177825 | Quadro De Distribuição Para Disjuntores 1  | atual 29.99 (8.0%) | ptw 20.61 (-26.6%) | p8 29.99 | custo 15.0 PROV | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5550003203 | Kit 5 Cola Instantânea Tekbond 793 20g Tra | atual 57.99 (8.7%) | ptw 43.49 (-16.6%) | p8 57.41 | custo 35.15 CONF | vis 1 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8027088630 | Chave Torx T25 X 100mm Eda Ponta Magnética | atual 17.16 (10.0%) | ptw 5.89 (-181.6%) | p8 16.7 | custo 6.4 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8027075780 | Jogo Chave Fenda Phillips Eda 6 Peças Cabo | atual 53.99 (13.4%) | ptw 32.9 (-31.8%) | p8 50.1 | custo 29.0 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect', 'same_day_shipping']
+MLB7984313078 | Disjuntor Bipolar Elitek 80a 415v Curva C  | atual 144.99 (18.8%) | ptw 79.29 (-35.6%) | p8 124.37 | custo 76.4 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7790840900 | Bateria Black & Decker High Ultra Alkaline | atual 23.99 (2.3%) | ptw 19.49 (-16.6%) | p8 25.77 | custo 12.0 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5378326649 | Estilete Profissional Emborrachado 18mm Tr | atual 18.74 (33.8%) | ptw 1.17 (-776.6%) | p8 12.51 | custo 3.2 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985509276 | Jogo De Chave De Fenda E Philips 6 7pz Eda | atual 42.99 (11.7%) | ptw 31.57 (-14.5%) | p8 40.9 | custo 23.5 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect', 'same_day_shipping']
+MLB7984303866 | Plafon Led Embutir Quadrado Blumenau 18w 6 | atual 28.99 (8.3%) | ptw 19.02 (-31.7%) | p8 28.87 | custo 14.6 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5551044635 | Nível Western Ht-12 30cm 3 Bolhas Plástico | atual 21.99 (-0.6%) | ptw 19.24 (-12.0%) | p8 24.64 | custo 10.0 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+MLB5556437983 | Alicate Universal Emtop  8'' Cabeça De Aço | atual 46.99 (14.8%) | ptw 33.03 (-14.4%) | p8 42.74 | custo 24.9 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+MLB8027088750 | Chave De Fenda Isolada Sata 1/4 X6  Para 1 | atual 31.99 (7.7%) | ptw 23.99 (-17.7%) | p8 32.09 | custo 16.9 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8027088716 | Chave Torx T20 100mm Crhomo Vanadium Eda 8 | atual 16.13 (10.2%) | ptw 2.01 (-557.7%) | p8 15.65 | custo 5.6 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8027075766 | Chave De Fenda 3/16 X 5 Sata St61340 | atual 17.68 (9.9%) | ptw 1.65 (-759.8%) | p8 17.23 | custo 6.8 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8027063686 | Chave De Fenda - Isolada - 1/8 X6 - Sata | atual 21.99 (1.7%) | ptw 21.3 (-1.0%) | p8 23.81 | custo 10.6 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping']
+MLB5588839491 | Aparelho De Teste Voltagem Elétrica 110 -  | atual 23.99 (2.7%) | ptw 18.74 (-20.1%) | p8 25.65 | custo 12.0 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8054236564 | Conj Placa 4x4 P/ 2 Módulos Horizontais Li | atual 22.99 (1.4%) | ptw 19.39 (-14.0%) | p8 24.96 | custo 11.3 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5626021603 | Disjuntor Curva C Bipolar 63a Din Lukma | atual 40.99 (12.8%) | ptw 31.38 (-9.2%) | p8 38.41 | custo 21.9 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320846 | Abracadeira Nylon Foxlux Branca 3,5mmx280m | atual 31.99 (8.1%) | ptw 24.99 (-13.2%) | p8 31.93 | custo 16.68 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320836 | Jogo Broca Ponta De Videa Com 8 Peças - Ed | atual 23.99 (1.0%) | ptw 23.24 (-1.6%) | p8 26.17 | custo 12.3 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB8129320810 | Abraçadeira Nylon 280 X 4,8mm Foxlux Branc | atual 38.99 (12.7%) | ptw 24.97 (-27.3%) | p8 36.56 | custo 20.2 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320742 | Disjuntor Bipolar Elitek 80a 415v Curva C  | atual 109.84 (-0.3%) | ptw 78.94 (-33.6%) | p8 121.75 | custo 76.4 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320576 | Jogo De Chave De Fenda E Philips 6 7pz Eda | atual 42.99 (11.7%) | ptw 31.57 (-14.5%) | p8 40.9 | custo 23.5 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect', 'same_day_shipping']
+MLB5679175665 | Plafon Led Embutir Quadrado Blumenau 18w 6 | atual 33 (17.5%) | ptw 19.59 (-28.3%) | p8 28.87 | custo 14.6 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5679175571 | Disjuntor Unipolar Trilho Din Steck Sd61c4 | atual 23.73 (17.4%) | ptw 17.79 (-5.0%) | p8 20.79 | custo 8.31 CONF | vis 0 | u60 0 | venc.boosts ['fulfillment', 'free_shipping', 'same_day_shipping']
+MLB5679175519 | Talhadeira Sds Plus 250 Mm 7032055 Mtx | atual 20.99 (0.1%) | ptw 18.36 (-11.8%) | p8 23.15 | custo 10.1 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5679175475 | Interruptor Simples Linha Ouro Branca Modu | atual 14.99 (10.3%) | ptw 0.93 (-1161.0%) | p8 14.53 | custo 4.82 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8135363614 | Painel Led Quadrado Blumenau 24w 6500k Bra | atual 35.9 (-3.5%) | ptw 31.41 (-15.4%) | p8 41.65 | custo 22.0 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+
+D) JA GANHANDO: 24
+MLB7859928622 | Alicate Corte Diagonal Eda 6'' Profissiona | atual 20.89 (-1.7%) | ptw 20.89 (-1.7%) | p8 23.54 | custo 10.4 CONF | vis 57 | u60 12 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7984362000 | Tekbond Kit 10 Super Colas Instantâneas 79 | atual 129.99 (16.0%) | ptw 129 (15.4%) | p8 116.4 | custo 70.3 CONF | vis 45 | u60 4 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985509164 | Sifão Copo Extensivo Universal Luconi Bran | atual 20.39 (-7.7%) | ptw 20.39 (-7.7%) | p8 24.56 | custo 11.2 CONF | vis 18 | u60 1 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5625906573 | Kit 3 Caixa De Embutir 4x2 Amarela Tramont | atual 14.99 (18.5%) | ptw 14.99 (18.5%) | p8 12.94 | custo 3.6 CONF | vis 4 | u60 1 | venc.boosts ['shipping_collect']
+MLB5372142445 | Luminária Led Painel 24w Quadrado Parede L | atual 42.1 (3.0%) | ptw 42.1 (3.0%) | p8 44.81 | custo 26.5 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7796795868 | Kit 2 Lampadas Led 15w Bulbo Bivolt E27 Br | atual 14.99 (-3.1%) | ptw 14.99 (-3.1%) | p8 17.16 | custo 6.44 PROV | vis 3 | u60 0 | venc.boosts ['shipping_collect']
+MLB5438127137 | Trena Emtop 3m X 16mm Emborrachada Aço Aut | atual 20.99 (0.6%) | ptw 20.99 (0.6%) | p8 23.01 | custo 9.9 CONF | vis 7 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB7985509578 | Chave Teste Digital 12-220v Display Lcd La | atual 16.77 (10.1%) | ptw 16.77 (10.1%) | p8 16.31 | custo 6.1 PROV | vis 2 | u60 0 | venc.boosts ['shipping_collect']
+MLB5549935975 | Disjuntor Automático Elitek Ed6 125a Bipol | atual 109.84 (0.7%) | ptw 108 (-0.7%) | p8 120.19 | custo 76.4 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5549915929 | 10 Rolos Fita Isolante 10m X 18mm Branca B | atual 42.99 (11.9%) | ptw 42.99 (11.9%) | p8 40.76 | custo 23.4 PROV | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5549914973 | Alicate De Corte Lateral Diagonal 6  Emtop | atual 32.05 (2.6%) | ptw 32.05 (2.6%) | p8 34.33 | custo 18.6 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8027075746 | Chave Phillips Nº1 3/16'' X 4'' (5 X 100mm | atual 19.1 (3.4%) | ptw 19.1 (3.4%) | p8 20.25 | custo 7.9 CONF | vis 1 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5588827761 | Detector De Tensão Luminoso Starfer Chave  | atual 21.55 (39.0%) | ptw 21.55 (39.0%) | p8 12.76 | custo 2.2 CONF | vis 3 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8042086116 | Spot De Led Blumenau Mr16 Quadrado 6w 6500 | atual 20.25 (15.6%) | ptw 20.25 (15.6%) | p8 18.23 | custo 6.45 CONF | vis 91 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8042085610 | Tomada 3 Pólos 10a Branco Radial Linha Pér | atual 20.75 (25.3%) | ptw 20.75 (25.3%) | p8 16.03 | custo 4.69 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB5600873261 | Modulo Rad Modular Br1803377 1tomada 20a V | atual 14.99 (9.9%) | ptw 14.99 (9.9%) | p8 14.6 | custo 4.8 CONF | vis 0 | u60 0 | venc.boosts ['shipping_collect']
+MLB5626022273 | Disjuntor Curva C Monopolar 25a 3ka Din El | atual 14.99 (-2.2%) | ptw 14.99 (-2.2%) | p8 16.98 | custo 6.7 CONF | vis 1 | u60 0 | venc.boosts ['shipping_collect']
+MLB5549905517 | Alicate Universal Profissional Jomarca 8   | atual 40.99 (12.0%) | ptw 40.99 (12.0%) | p8 38.79 | custo 21.9 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8072252916 | Adesivo Selante Pu40 Pratik Branco 360g | atual 20.99 (-0.9%) | ptw 20.99 (-0.9%) | p8 23.42 | custo 10.13 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8090606658 | Silicone Orbived Uso Geral Acético 240g Br | atual 21.37 (4.2%) | ptw 20.7 (1.6%) | p8 22.42 | custo 9.66 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8090606578 | Fita Dupla Face 3m Vhb 4910 12mm Transpare | atual 24.92 (8.6%) | ptw 24.92 (8.6%) | p8 24.69 | custo 11.4 CONF | vis 15 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320794 | Sifão Duplo Extensível E Flexível Branco K | atual 27.99 (6.3%) | ptw 27.99 (6.3%) | p8 28.61 | custo 13.9 CONF | vis 2 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+MLB8129320698 | Spot Led De Embutir Black+decker Redondo 3 | atual 14.99 (5.8%) | ptw 14.99 (5.8%) | p8 15.42 | custo 5.1 PROV | vis 0 | u60 0 | venc.boosts ['shipping_collect']
+MLB5679175493 | Kit 3 Cola Adesivo Instantâneo Tekbond 793 | atual 43.11 (18.2%) | ptw 43.11 (18.2%) | p8 37.36 | custo 21.09 CONF | vis 0 | u60 0 | venc.boosts ['free_shipping', 'shipping_collect']
+
+sem custo/sem ptw 0 []
+
+PREJUIZO (<0%) no preco efetivo: 51
+MLB5626052037 | Engate Flexível 1/2 100cm Pvc Krona Pia E Vas | PROP | 18.99 | custo 8.99 CONF | frete 42.9 | -192.7% | zero a zero 62.51 | 8% 68.99 | u60 0
+MLB5626052619 | Interruptor Simples E Duplo + Tomadas 10a 4x2 | PROP | 15.89 | custo 29.61 PROV | frete 6.05 | -144.0% | zero a zero 42.95 | 8% 47.44 | u60 0
+MLB5634653549 | Disjuntor Bipolar Steck Curva C 3ka Trilho Di | PROP | 41.99 | custo 71.2 CONF | frete 6.85 | -102.9% | zero a zero 93.08 | 8% 102.81 | u60 2
+MLB8069907944 | Engate Flexível 1/2 100cm Pvc Krona 3 Unidade | PROP | 49.99 | custo 26.97 CONF | frete 42.9 | -57.1% | zero a zero 83.91 | 8% 92.74 | u60 0
+MLB7790693568 | Painel Led De Sobrepor Quadrado 12w Branco Fr | CAT | 18.68 promo | custo 11.4 CONF | frete 6.95 | -17.2% | zero a zero 22.47 | 8% 24.82 | u60 53
+MLB5372144435 | Painel Led De Sobrepor Quadrado 12w Branco Fr | PROP | 18.68 promo | custo 11.4 CONF | frete 6.95 | -17.2% | zero a zero 22.47 | 8% 24.82 | u60 0
+MLB5551082723 | Chave Teste 140mm 500v Prata | CAT | 12.99 | custo 6.1 PROV | frete 5.65 | -11.5% | zero a zero 14.76 | 8% 16.31 | u60 1
+MLB8090537010 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 114.94 promo | custo 85.6 CONF | frete 21.65 | -9.4% | zero a zero 127.63 | 8% 140.96 | u60 0
+MLB5556599653 | Sifão Copo Extensível Universal Luconi Branco | PROP | 18.99 | custo 11.2 CONF | frete 5.95 | -9.2% | zero a zero 21.06 | 8% 23.25 | u60 2
+MLB5612059965 | Sifão Copo Extensivo Universal Luconi Branco | CAT | 18.99 | custo 11.2 CONF | frete 5.95 | -9.2% | zero a zero 21.06 | 8% 23.25 | u60 0
+MLB7985509164 | Sifão Copo Extensivo Universal Luconi Branco | CAT | 20.39 | custo 11.2 CONF | frete 6.95 | -7.7% | zero a zero 22.24 | 8% 24.56 | u60 1
+MLB8090525504 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 119.69 promo | custo 87.6 CONF | frete 21.65 | -7.3% | zero a zero 129.99 | 8% 143.57 | u60 0
+MLB7790791300 | Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidade | CAT | 17.71 | custo 9.42 CONF | frete 5.65 | -6.8% | zero a zero 19.16 | 8% 21.23 | u60 0
+MLB7790791294 | Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidade | PROP | 17.71 | custo 9.42 CONF | frete 5.65 | -6.8% | zero a zero 19.16 | 8% 21.23 | u60 0
+MLB5644165101 | Painel Led Blumenau 127/220v Branco 12w Sobre | PROP | 93.99 | custo 68.4 CONF | frete 16.45 | -6.5% | zero a zero 101.13 | 8% 111.7 | u60 0
+MLB5644165119 | Painel Led Blumenau 127/220v Branco 12w Sobre | PROP | 149.99 | custo 114.0 CONF | frete 21.65 | -6.4% | zero a zero 161.21 | 8% 178.06 | u60 0
+MLB8090537064 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 114.94 promo | custo 81.64 PROV | frete 21.65 | -5.9% | zero a zero 122.94 | 8% 135.78 | u60 0
+MLB8090537164 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 83.59 promo | custo 58.4 CONF | frete 16.45 | -5.8% | zero a zero 89.3 | 8% 98.63 | u60 0
+MLB5644152569 | Painel Led Blumenau 127/220v Branco 12w Sobre | PROP | 176.99 | custo 136.8 CONF | frete 22.25 | -5.7% | zero a zero 188.88 | 8% 208.62 | u60 0
+MLB8090537590 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 193.79 promo | custo 146.0 CONF | frete 27.05 | -5.1% | zero a zero 205.45 | 8% 226.91 | u60 0
+MLB8090525016 | Painel Led Blumenau 127/220v Branco 24w Sobre | PROP | 128.24 promo | custo 92.48 PROV | frete 21.65 | -5.0% | zero a zero 135.76 | 8% 149.94 | u60 0
+MLB8090537656 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 126.34 promo | custo 90.42 PROV | frete 21.65 | -4.7% | zero a zero 133.32 | 8% 147.25 | u60 0
+MLB8090513240 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 126.34 promo | custo 90.42 PROV | frete 21.65 | -4.7% | zero a zero 133.32 | 8% 147.25 | u60 0
+MLB8090537034 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 271.69 promo | custo 214.0 CONF | frete 27.05 | -4.5% | zero a zero 285.87 | 8% 315.75 | u60 0
+MLB8090525618 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 87.39 promo | custo 60.28 PROV | frete 16.45 | -4.0% | zero a zero 91.52 | 8% 101.09 | u60 0
+MLB8090525570 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 87.39 promo | custo 60.28 PROV | frete 16.45 | -4.0% | zero a zero 91.52 | 8% 101.09 | u60 0
+MLB8090538742 | Painel Led Blumenau 127/220v Branco 12w Sobre | PROP | 167.19 promo | custo 122.4 PROV | frete 24.35 | -3.7% | zero a zero 174.34 | 8% 192.55 | u60 0
+MLB8090537070 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 167.19 promo | custo 122.46 PROV | frete 24.35 | -3.7% | zero a zero 174.41 | 8% 192.63 | u60 0
+MLB8090537622 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 193.79 promo | custo 142.9 PROV | frete 27.05 | -3.5% | zero a zero 201.77 | 8% 222.87 | u60 0
+MLB8135363614 | Painel Led Quadrado Blumenau 24w 6500k Branco | CAT | 35.9 | custo 22.0 CONF | frete 7.15 | -3.5% | zero a zero 37.46 | 8% 41.65 | u60 0
+MLB8135338370 | Painel Quadrado Sob 24w Led Play Biv 6500k Bl | PROP | 35.9 | custo 22.0 CONF | frete 7.15 | -3.5% | zero a zero 37.46 | 8% 41.65 | u60 0
+MLB8090525598 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 203.29 promo | custo 150.7 PROV | frete 27.05 | -3.3% | zero a zero 211.0 | 8% 233.05 | u60 0
+MLB8090513254 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 203.29 promo | custo 150.7 PROV | frete 27.05 | -3.3% | zero a zero 211.0 | 8% 233.05 | u60 0
+MLB7796795868 | Kit 2 Lampadas Led 15w Bulbo Bivolt E27 Branc | CAT | 14.99 | custo 6.44 PROV | frete 6.05 | -3.1% | zero a zero 15.55 | 8% 17.16 | u60 0
+MLB5626078323 | Lâmpada Led 15w E27 Bivolt Branco Frio Mundil | PROP | 14.99 | custo 6.44 PROV | frete 6.05 | -3.1% | zero a zero 15.55 | 8% 17.16 | u60 0
+MLB8090537600 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 229.89 promo | custo 175.2 CONF | frete 25.55 | -3.1% | zero a zero 238.2 | 8% 263.1 | u60 0
+MLB8090537112 | Painel Led Blumenau 127/220v Branco 24w Sobre | PROP | 179.54 promo | custo 132.0 CONF | frete 24.35 | -2.9% | zero a zero 185.69 | 8% 205.1 | u60 0
+MLB8090537054 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 323.94 promo | custo 256.8 CONF | frete 25.55 | -2.9% | zero a zero 334.72 | 8% 369.7 | u60 0
+MLB5644134941 | Painel Led Blumenau 127/220v Branco 24w Embut | PROP | 175.99 | custo 128.4 CONF | frete 24.35 | -2.7% | zero a zero 181.43 | 8% 200.39 | u60 0
+MLB5626022273 | Disjuntor Curva C Monopolar 25a 3ka Din Elite | CAT | 14.99 | custo 6.7 CONF | frete 5.65 | -2.2% | zero a zero 15.38 | 8% 16.98 | u60 0
+MLB7859928622 | Alicate Corte Diagonal Eda 6'' Profissional C | CAT | 20.89 promo | custo 10.4 CONF | frete 6.85 | -1.7% | zero a zero 21.31 | 8% 23.54 | u60 12
+MLB5438193709 | Alicate Corte Diagonal Eda 6'' Profissional V | PROP | 20.89 promo | custo 10.4 CONF | frete 6.85 | -1.7% | zero a zero 21.31 | 8% 23.54 | u60 0
+MLB8090537638 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 229.89 promo | custo 171.48 PROV | frete 25.55 | -1.5% | zero a zero 233.81 | 8% 258.24 | u60 0
+MLB8090500222 | Painel Led Blumenau 127/220v Branco 18w Embut | PROP | 125.99 | custo 85.74 PROV | frete 21.65 | -1.3% | zero a zero 127.78 | 8% 141.14 | u60 0
+MLB8090513226 | Painel Led Blumenau 127/220v Branco 18w Sobre | PROP | 242.24 promo | custo 180.84 PROV | frete 25.55 | -1.0% | zero a zero 244.88 | 8% 270.46 | u60 0
+MLB8090500234 | Painel Led Blumenau 127/220v Branco 24w Sobre | PROP | 128.99 | custo 88.0 CONF | frete 21.65 | -1.0% | zero a zero 130.46 | 8% 144.09 | u60 0
+MLB8072252916 | Adesivo Selante Pu40 Pratik Branco 360g | CAT | 20.99 | custo 10.13 CONF | frete 7.15 | -0.9% | zero a zero 21.21 | 8% 23.42 | u60 0
+MLB5551044635 | Nível Western Ht-12 30cm 3 Bolhas Plástico Co | CAT | 21.99 | custo 10.0 CONF | frete 6.85 | -0.6% | zero a zero 22.14 | 8% 24.64 | u60 0
+MLB5625986299 | Disjuntor Curva C Bipolar 80a 10ka Din Elitek | PROP | 109.84 | custo 76.4 CONF | frete 16.15 | -0.3% | zero a zero 110.24 | 8% 121.75 | u60 0
+MLB5644160695 | Painel Led Blumenau 127/220v Branco 12w Sobre | PROP | 109.99 | custo 73.44 PROV | frete 19.15 | -0.3% | zero a zero 110.28 | 8% 121.81 | u60 0
+MLB8129320742 | Disjuntor Bipolar Elitek 80a 415v Curva C 10k | CAT | 109.84 | custo 76.4 CONF | frete 16.15 | -0.3% | zero a zero 110.24 | 8% 121.75 | u60 0
