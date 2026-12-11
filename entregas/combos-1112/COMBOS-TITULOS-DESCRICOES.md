@@ -2,14 +2,14 @@
 
 Skill executada: ml-titulos-descricoes (Skill tool). Títulos conferidos com scripts/checar_titulo.py: todos ≤ 60 caracteres, sem termo promocional, sem palavra repetida.
 
-## Combo A — Cozinha (anúncio a transformar: MLB8090500234, preço 61,99)
+## Combo A — Cozinha (anúncio a transformar: MLB8090500234, preço 62,99)
 
 ### A) Títulos
-1. Kit Painel Led 24w Sobrepor Quadrado e 2 Spots 5w 6500k (55)
-2. Painel Led 24w Quadrado Sobrepor com 2 Spots 5w Bivolt (54)
-3. Kit Iluminação Led Painel 24w e 2 Spots Embutir 5w Branco (57)
-4. Kit Iluminação Cozinha Painel Led 24w e 2 Spots 5w 6500k (56)
-5. Painel Led 24w Blumenau com 2 Spots 5w Luz Branca Fria (54)
+1. Kit Painel Led 24w Sobrepor Quadrado e 2 Spots 6w 6500k (55)
+2. Painel Led 24w Quadrado Sobrepor com 2 Spots 6w Bivolt (54)
+3. Kit Iluminação Led Painel 24w e 2 Spots Embutir 6w Branco (57)
+4. Kit Iluminação Cozinha Painel Led 24w e 2 Spots 6w 6500k (56)
+5. Painel Led 24w Blumenau com 2 Spots 6w Luz Branca Fria (54)
 
 ### B) Descrição
 ```
@@ -17,19 +17,19 @@ Kit de iluminação LED pronto para cozinha, área de serviço ou sala pequena: 
 
 Características:
 - 1 painel LED de sobrepor quadrado 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
-- 2 spots LED de embutir quadrados 5W Black+Decker (6500K)
+- 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 1 painel LED de sobrepor quadrado 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
-- 2 spots LED de embutir quadrados 5W Black+Decker (6500K)
-- 1 chave Phillips
+- 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 
 Modo de uso:
@@ -65,14 +65,14 @@ Observações:
 - No título: painel led, spot led, kit iluminação, 6500k, bivolt
 - Na descrição e ficha: plafon led, luminária led teto, spot embutir, painel sobrepor, painel embutir, luz branca fria, iluminação cozinha, iluminação sala
 
-## Combo B — Quarto (anúncio a transformar: MLB8090511552, preço 49,99)
+## Combo B — Quarto (anúncio a transformar: MLB8090511552, preço 52,99)
 
 ### A) Títulos
-1. Kit Painel Led 18w Embutir Quadrado e 2 Spots 3w 6500k (54)
-2. Plafon Led 18w Embutir 22cm com 2 Spots 3w Bivolt (49)
-3. Kit Iluminação Led Painel 18w e 2 Spots Embutir 3w Branco (57)
-4. Kit Iluminação Quarto Painel Led 18w e 2 Spots 3w 6500k (55)
-5. Painel Led 18w Blumenau Embutir com 2 Spots 3w Luz Fria (55)
+1. Kit Painel Led 18w Embutir Quadrado e 2 Spots 6w 6500k (54)
+2. Plafon Led 18w Embutir 22cm com 2 Spots 6w Bivolt (49)
+3. Kit Iluminação Led Painel 18w e 2 Spots Embutir 6w Branco (57)
+4. Kit Iluminação Quarto Painel Led 18w e 2 Spots 6w 6500k (55)
+5. Painel Led 18w Blumenau Embutir com 2 Spots 6w Luz Fria (55)
 
 ### B) Descrição
 ```
@@ -80,19 +80,19 @@ Kit de iluminação LED pronto para quarto ou escritório com forro de gesso: pa
 
 Características:
 - 1 painel LED de embutir quadrado 18W 22 cm Blumenau (6500K, bivolt 127/220V)
-- 2 spots LED de embutir redondos 3W Black+Decker (6500K)
+- 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 1 painel LED de embutir quadrado 18W 22 cm Blumenau (6500K, bivolt 127/220V)
-- 2 spots LED de embutir redondos 3W Black+Decker (6500K)
-- 1 chave Phillips
+- 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 
 Modo de uso:
@@ -145,17 +145,17 @@ Características:
 - 1 painel LED de sobrepor quadrado 18W Blumenau (linha Play, 6500K, bivolt 127/220V)
 - 2 spots LED MR16 quadrados 6W Blumenau (6500K, 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 1 painel LED de sobrepor quadrado 18W Blumenau (linha Play, 6500K, bivolt 127/220V)
 - 2 spots LED MR16 quadrados 6W Blumenau (6500K, 127/220V)
-- 1 chave Phillips
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 
 Modo de uso:
@@ -208,17 +208,17 @@ Características:
 - 1 painel LED de sobrepor quadrado 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
 - 2 spots LED de embutir quadrados 8W Blumenau (6500K, bivolt 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m, estilete 18 mm
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m, estilete 18 mm
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 1 painel LED de sobrepor quadrado 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
 - 2 spots LED de embutir quadrados 8W Blumenau (6500K, bivolt 127/220V)
-- 1 chave Phillips
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 - 1 estilete 18 mm
 
@@ -272,17 +272,17 @@ Características:
 - 2 painéis LED de embutir quadrados 18W 22 cm Blumenau (6500K, bivolt 127/220V)
 - 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m, chave teste de tensão
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m, chave teste de tensão
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 2 painéis LED de embutir quadrados 18W 22 cm Blumenau (6500K, bivolt 127/220V)
 - 2 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
-- 1 chave Phillips
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 - 1 chave teste de tensão
 
@@ -319,14 +319,14 @@ Observações:
 - No título: painel led, spot led, kit iluminação, 6500k, bivolt
 - Na descrição e ficha: plafon led, luminária led teto, spot embutir, painel sobrepor, painel embutir, luz branca fria, iluminação cozinha, iluminação sala
 
-## Combo F — Apartamento (anúncio a transformar: MLB8090537112, preço 129,99)
+## Combo F — Apartamento (anúncio a transformar: MLB8090537112, preço 131,99)
 
 ### A) Títulos
-1. Kit 2 Painéis Led 24w Sobrepor e 4 Spots 5w 6500k Bivolt (56)
-2. 2 Painéis Led 24w Quadrado Sobrepor com 4 Spots 5w Bivolt (57)
-3. Kit Iluminação Led 2 Painéis 24w e 4 Spots Embutir 5w (53)
-4. Kit Iluminação Apartamento 2 Painéis Led 24w e 4 Spots 5w (57)
-5. 2 Painéis Led 24w Blumenau com 4 Spots 5w Luz Branca Fria (57)
+1. Kit 2 Painéis Led 24w Sobrepor e 4 Spots 6w 6500k Bivolt (56)
+2. 2 Painéis Led 24w Quadrado Sobrepor com 4 Spots 6w Bivolt (57)
+3. Kit Iluminação Led 2 Painéis 24w e 4 Spots Embutir 6w (53)
+4. Kit Iluminação Apartamento 2 Painéis Led 24w e 4 Spots 6w (57)
+5. 2 Painéis Led 24w Blumenau com 4 Spots 6w Luz Branca Fria (57)
 
 ### B) Descrição
 ```
@@ -334,19 +334,19 @@ Kit de iluminação LED pronto para sala e cozinha de apartamento: dois painéis
 
 Características:
 - 2 painéis LED de sobrepor quadrados 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
-- 4 spots LED de embutir quadrados 5W Black+Decker (6500K)
+- 4 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
 - Luz branca fria 6500K em todos os itens
-- Acompanha itens para a instalação: chave Phillips, fita isolante Black+Decker 10 m, estilete 18 mm, chave teste de tensão
+- Acompanha itens para a instalação: jogo de chaves, fita isolante Black+Decker 10 m, estilete 18 mm, chave teste de tensão
 
 Especificações técnicas:
 - Temperatura de cor: 6500K
-- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um [CONFIRMAR tensão dos spots Black+Decker]
+- Tensão: painéis bivolt 127/220V; spots conforme a embalagem de cada um
 - Fluxo luminoso, medidas dos spots e vida útil: conforme embalagem do fabricante [CONFIRMAR]
 
 O que vem na embalagem:
 - 2 painéis LED de sobrepor quadrados 24W Blumenau (linha Play, 6500K, bivolt 127/220V)
-- 4 spots LED de embutir quadrados 5W Black+Decker (6500K)
-- 1 chave Phillips
+- 4 spots LED de embutir redondos 6W Blumenau (6500K, 127/220V)
+- 1 jogo de chaves
 - 1 fita isolante Black+Decker 10 m
 - 1 estilete 18 mm
 - 1 chave teste de tensão
