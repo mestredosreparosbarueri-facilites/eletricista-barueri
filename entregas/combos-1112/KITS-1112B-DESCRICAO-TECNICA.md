@@ -23,7 +23,7 @@ Skill executada: product-description-generator, Modo B (Optimize), Mercado Livre
 | quadro de distribuição | sim | sim |
 | quadro de luz | sim | sim |
 | centrinho | não | sim |
-| disjuntor din | não | NÃO |
+| disjuntor din | não | sim |
 | curva c | sim | sim |
 | disjuntor monopolar | não | sim |
 | disjuntor bipolar | não | sim |
@@ -284,7 +284,7 @@ Kit de quadro pequeno para 2 circuitos: quadro Lumi para 2 disjuntores DIN, 2 di
 
 Destaques
 - QUADRO PRONTO PARA MONTAR — quadro de distribuição (quadro de luz) e disjuntores no mesmo pedido, sem comprar peça por peça.
-- DISJUNTORES STECK CURVA C — disjuntores DIN para proteção de circuitos contra sobrecarga e curto-circuito.
+- DISJUNTORES STECK CURVA C — disjuntor DIN (um por circuito) para proteção de circuitos contra sobrecarga e curto-circuito.
 - ACABAMENTO DA INSTALAÇÃO — fita isolante e abraçadeiras de nylon para organizar os fios dentro do quadro.
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
@@ -342,7 +342,7 @@ Kit de quadro de distribuição Perlex de sobrepor com disjuntor geral bipolar 4
 
 Destaques
 - QUADRO PRONTO PARA MONTAR — quadro de distribuição (quadro de luz) e disjuntores no mesmo pedido, sem comprar peça por peça.
-- DISJUNTORES STECK CURVA C — disjuntores DIN para proteção de circuitos contra sobrecarga e curto-circuito.
+- DISJUNTORES STECK CURVA C — disjuntor DIN (um por circuito) para proteção de circuitos contra sobrecarga e curto-circuito.
 - ACABAMENTO DA INSTALAÇÃO — fita isolante e abraçadeiras de nylon para organizar os fios dentro do quadro.
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
@@ -405,7 +405,7 @@ Kit de quadro de distribuição Perlex de sobrepor com 6 disjuntores monopolares
 
 Destaques
 - QUADRO PRONTO PARA MONTAR — quadro de distribuição (quadro de luz) e disjuntores no mesmo pedido, sem comprar peça por peça.
-- DISJUNTORES STECK CURVA C — disjuntores DIN para proteção de circuitos contra sobrecarga e curto-circuito.
+- DISJUNTORES STECK CURVA C — disjuntor DIN (um por circuito) para proteção de circuitos contra sobrecarga e curto-circuito.
 - ACABAMENTO DA INSTALAÇÃO — fita isolante e abraçadeiras de nylon para organizar os fios dentro do quadro.
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
