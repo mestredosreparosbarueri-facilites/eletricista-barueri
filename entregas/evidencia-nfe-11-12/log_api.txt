@@ -1,0 +1,4 @@
+2026-12-11T17:55:47.608470Z [('2000020139098082', 'authorized', 'invoice_pending'), ('2000020129881516', 'pending_authorization', 'invoice_pending'), ('2000020122498830', 'pending_authorization', 'invoice_pending')]
+2026-12-11T18:10:51.328647Z [('2000020139098082', 'authorized', 'invoice_pending'), ('2000020129881516', 'pending_authorization', 'invoice_pending'), ('2000020122498830', 'pending_authorization', 'invoice_pending')]
+2026-12-11T18:25:54.851686Z [('2000020139098082', 'authorized', 'invoice_pending'), ('2000020129881516', 'pending_authorization', 'invoice_pending'), ('2000020122498830', 'pending_authorization', 'invoice_pending')]
+2026-12-11T18:40:58.502636Z [('2000020139098082', 'authorized', 'printed'), ('2000020129881516', 'pending_authorization', 'invoice_pending'), ('2000020122498830', 'pending_authorization', 'buffered')]

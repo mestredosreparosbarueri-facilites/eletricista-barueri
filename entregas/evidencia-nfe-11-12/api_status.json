@@ -1,5 +1,5 @@
 {
- "consultado_em_utc": "2026-12-11T17:54:18.035177Z",
+ "consultado_em_utc": "2026-12-11T18:40:58.502636Z",
  "fonte": "API Mercado Livre /users/3345968017/invoices/orders/{pedido} e /shipments/{id}",
  "pedidos": [
   {
@@ -13,7 +13,7 @@
    "protocolo": "635260003462217",
    "erros": [],
    "envio_status": "ready_to_ship",
-   "envio_substatus": "invoice_pending",
+   "envio_substatus": "printed",
    "logistica": "xd_drop_off"
   },
   {
@@ -40,8 +40,8 @@
    "sefaz_msg": null,
    "protocolo": null,
    "erros": [],
-   "envio_status": "ready_to_ship",
-   "envio_substatus": "invoice_pending",
+   "envio_status": "pending",
+   "envio_substatus": "buffered",
    "logistica": "xd_drop_off"
   }
  ]
