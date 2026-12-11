@@ -104,6 +104,20 @@ Identifique:
 
 Não misture canais, períodos ou variações diferentes.
 
+### A2. Energia × Retorno (obrigatório antes de qualquer recomendação)
+Antes de sugerir melhoria de anúncio, preço, foto, SEO ou kit, mostre onde a energia está e quanto volta:
+1. Separe os anúncios em CATÁLOGO e PRÓPRIO.
+2. Para cada grupo e para o total, mostre: número de anúncios, visitas, unidades, receita e margem em R$ no mesmo período (visitas pela API `/items/{id}/visits/time_window`).
+3. Diagnostique primeiro tráfego × conversão: anúncio sem visita não se resolve com descrição ou foto.
+4. No catálogo, para cada anúncio:
+   - status da disputa (ganhando, empatado ou perdendo) e preço para ganhar (`/items/{id}/price_to_win?siteId=MLB&version=v2`);
+   - preço e vantagens (boosts) do vencedor;
+   - margem no preço para ganhar, pelo Sinaleiro;
+   - quantas páginas de catálogo parecidas existem para o mesmo produto (`/products/search`).
+5. No catálogo decide preço e envio, não SEO. Só recomende disputar onde o preço para ganhar mantém margem de 10% ou mais. Não recomende guerra de preço abaixo disso.
+6. Preço para ganhar absurdo (muito abaixo do custo de qualquer vendedor) deve ser marcado como suspeito e conferido, nunca seguido.
+7. Se a contagem de vendedores ou páginas não estiver disponível pela API, diga que é DADO AUSENTE. Não tente contornar verificação anti-robô.
+
 ### B. Auditar a qualidade dos dados
 Apresente:
 - dados confirmados;
@@ -211,13 +225,14 @@ Não recomende atividade apenas porque parece sofisticada. A ação deve melhora
 
 Quando o usuário pedir diagnóstico amplo, use:
 1. **Decisão executiva:** o que mais importa agora.
-2. **Qualidade dos dados:** período, fontes e lacunas.
-3. **Sinaleiro:** tabela por SKU/variação/canal.
-4. **Pareto:** faturamento, contribuição e unidades.
-5. **Oportunidades IOC:** priorizadas.
-6. **Kits e combos:** composição e simulação.
-7. **Plano de ação:** hoje, 7 dias e 30 dias.
-8. **Pendências:** até três perguntas prioritárias.
+2. **Energia × Retorno:** catálogo × próprio, tráfego × conversão, disputas de catálogo.
+3. **Qualidade dos dados:** período, fontes e lacunas.
+4. **Sinaleiro:** tabela por SKU/variação/canal.
+5. **Pareto:** faturamento, contribuição e unidades.
+6. **Oportunidades IOC:** priorizadas.
+7. **Kits e combos:** composição e simulação.
+8. **Plano de ação:** hoje, 7 dias e 30 dias.
+9. **Pendências:** até três perguntas prioritárias.
 
 Para pedidos pontuais, responda diretamente e aplique apenas as regras pertinentes. Não force relatório completo.
 
