@@ -44,6 +44,14 @@ Custo fixo informado:
 - R$ 50,00 a R$ 78,99: R$ 6,75.
 - A partir de R$ 79,00: sem custo fixo nesta regra-base; frete grátis pago pelo vendedor deve ser considerado como custo variável real.
 
+**PRIORIDADE (aprovado pelo Paulo em 11/12/2026): comissão e tarifa fixa vêm da API, não desta tabela.**
+- Consultar `GET /sites/MLB/listing_prices?price={P}&listing_type_id={tipo}&category_id={categoria}`: usar `sale_fee_details.percentage_fee` (comissão real) e `sale_fee_details.fixed_fee` (tarifa fixa real) para cada preço analisado.
+- Conferir com a `sale_fee` dos pedidos reais (`/orders/search`), por unidade.
+- Frete do vendedor: usar o custo real do envio (`/shipments/{id}/costs`, campo `senders[].cost` do vendedor), inclusive abaixo de R$ 79,00. Em pedido de carrinho (pack), o frete é do pacote: marcar como rateio não verificado.
+- A tabela acima (13,5% e custo fixo por faixa) só vale como estimativa quando a API não responder; nesse caso marcar a margem como "estimada, não verificada".
+- Prova (painel 12W MLB7790693568, 11/12/2026): API deu 11,5% e tarifa fixa R$ 0 de R$ 12,99 para cima (R$ 6,24 a R$ 12,49); os pedidos confirmaram 11,5%. A tabela fixa tinha levado a um prejuízo calculado de R$ 226 que não existia (o real foi cerca de −R$ 11, por causa do frete).
+- Preço por quantidade (B2B) e cupom de vendedor incidem sobre o preço já em oferta: calcular a margem no preço final empilhado.
+
 Atenção: acima de R$ 79,00, não assumir frete igual a zero. Se o custo de frete suportado pelo vendedor não estiver disponível, informar que a margem é parcial e não classificar como definitiva.
 
 ### Fórmulas de preço fornecidas para faixas com custo fixo fixo
