@@ -75,7 +75,7 @@ P: A fita isolante é de qual marca?
 R: Black+Decker, rolo de 10 m.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -121,7 +121,7 @@ P: A fita isolante é de qual marca?
 R: Black+Decker, rolo de 10 m.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -167,7 +167,7 @@ P: A fita isolante é de qual marca?
 R: Black+Decker, rolo de 10 m.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -215,7 +215,7 @@ P: A fita isolante é de qual marca?
 R: Black+Decker, rolo de 10 m.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -261,7 +261,7 @@ P: A fita isolante é de qual marca?
 R: Black+Decker, rolo de 10 m.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -317,7 +317,7 @@ P: O quadro vem com trilho DIN?
 R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -347,7 +347,7 @@ Destaques
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
 Itens do kit
-- 1 quadro Perlex 6/8 disjuntores de sobrepor, branco (ref. 2958SB)
+- 1 quadro (centrinho) Perlex de sobrepor para 6/8 disjuntores, sem barramento, branco, tampa branca (ref. 2958SB BR)
 - 1 disjuntor Steck bipolar 40A curva C
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
@@ -356,7 +356,7 @@ Itens do kit
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 quadro Perlex 6/8 disjuntores de sobrepor, branco (ref. 2958SB)
+- 1 quadro (centrinho) Perlex de sobrepor para 6/8 disjuntores, sem barramento, branco, tampa branca (ref. 2958SB BR)
 - 1 disjuntor Steck bipolar 40A curva C
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
@@ -380,7 +380,7 @@ P: O quadro vem com trilho DIN?
 R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -410,7 +410,7 @@ Destaques
 - NOMES DO PRODUTO — quadro elétrico, quadro de luz ou centrinho; disjuntor monopolar DIN e, no kit Q2, disjuntor bipolar 40A como geral; fixação em trilho DIN.
 
 Itens do kit
-- 1 quadro Perlex 6/8 disjuntores de sobrepor, branco (ref. 2958SB)
+- 1 quadro (centrinho) Perlex de sobrepor para 6/8 disjuntores, sem barramento, branco, tampa branca (ref. 2958SB BR)
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
@@ -418,7 +418,7 @@ Itens do kit
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 O que vem na embalagem
-- 1 quadro Perlex 6/8 disjuntores de sobrepor, branco (ref. 2958SB)
+- 1 quadro (centrinho) Perlex de sobrepor para 6/8 disjuntores, sem barramento, branco, tampa branca (ref. 2958SB BR)
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
@@ -440,7 +440,7 @@ P: O quadro vem com trilho DIN?
 R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -470,25 +470,25 @@ Destaques
 
 Itens do kit
 - 1 aplicador de silicone Durax, preto
-- 2 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 2 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 
 O que vem na embalagem
 - 1 aplicador de silicone Durax, preto
-- 2 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 2 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 - Acompanha: 1 jogo com 3 chaves
 
 Uso
-Encaixe do aplicador na bisnaga de 360 g: [CONFIRMAR antes de publicar]. Siga as instruções da embalagem do selante.
+O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas. Siga as instruções da embalagem do selante.
 
 Perguntas frequentes
-P: O aplicador serve na bisnaga PU40 de 360 g?
-R: [CONFIRMAR encaixe antes de publicar].
+P: O aplicador serve no PU40 de 360 g?
+R: Sim. O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas.
 
 P: Qual a cor do PU40?
 R: Branco.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -516,25 +516,25 @@ Destaques
 
 Itens do kit
 - 1 aplicador de silicone Durax, preto
-- 3 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 3 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 
 O que vem na embalagem
 - 1 aplicador de silicone Durax, preto
-- 3 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 3 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 - Acompanha: 1 jogo com 3 chaves
 
 Uso
-Encaixe do aplicador na bisnaga de 360 g: [CONFIRMAR antes de publicar]. Siga as instruções da embalagem do selante.
+O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas. Siga as instruções da embalagem do selante.
 
 Perguntas frequentes
-P: O aplicador serve na bisnaga PU40 de 360 g?
-R: [CONFIRMAR encaixe antes de publicar].
+P: O aplicador serve no PU40 de 360 g?
+R: Sim. O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas.
 
 P: Qual a cor do PU40?
 R: Branco.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -562,26 +562,26 @@ Destaques
 
 Itens do kit
 - 1 aplicador de silicone Durax, preto
-- 3 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 3 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 
 O que vem na embalagem
 - 1 aplicador de silicone Durax, preto
-- 3 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 3 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 - Acompanha: 1 jogo com 3 chaves
 - Acompanha: 1 estilete
 
 Uso
-Encaixe do aplicador na bisnaga de 360 g: [CONFIRMAR antes de publicar]. Siga as instruções da embalagem do selante.
+O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas. Siga as instruções da embalagem do selante.
 
 Perguntas frequentes
-P: O aplicador serve na bisnaga PU40 de 360 g?
-R: [CONFIRMAR encaixe antes de publicar].
+P: O aplicador serve no PU40 de 360 g?
+R: Sim. O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas.
 
 P: Qual a cor do PU40?
 R: Branco.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -609,25 +609,25 @@ Destaques
 
 Itens do kit
 - 1 aplicador de silicone Durax, preto
-- 5 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 5 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 
 O que vem na embalagem
 - 1 aplicador de silicone Durax, preto
-- 5 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 5 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 - Acompanha: 1 jogo com 3 chaves
 
 Uso
-Encaixe do aplicador na bisnaga de 360 g: [CONFIRMAR antes de publicar]. Siga as instruções da embalagem do selante.
+O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas. Siga as instruções da embalagem do selante.
 
 Perguntas frequentes
-P: O aplicador serve na bisnaga PU40 de 360 g?
-R: [CONFIRMAR encaixe antes de publicar].
+P: O aplicador serve no PU40 de 360 g?
+R: Sim. O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas.
 
 P: Qual a cor do PU40?
 R: Branco.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):
@@ -655,26 +655,26 @@ Destaques
 
 Itens do kit
 - 1 aplicador de silicone Durax, preto
-- 5 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 5 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 
 O que vem na embalagem
 - 1 aplicador de silicone Durax, preto
-- 5 bisnagas de adesivo selante PU40 Pratik, branco, 360 g
+- 5 tubos (cartuchos) de adesivo selante PU40 Pratik Construção, branco, 360 g
 - Acompanha: 1 jogo com 3 chaves
 - Acompanha: 1 estilete
 
 Uso
-Encaixe do aplicador na bisnaga de 360 g: [CONFIRMAR antes de publicar]. Siga as instruções da embalagem do selante.
+O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas. Siga as instruções da embalagem do selante.
 
 Perguntas frequentes
-P: O aplicador serve na bisnaga PU40 de 360 g?
-R: [CONFIRMAR encaixe antes de publicar].
+P: O aplicador serve no PU40 de 360 g?
+R: Sim. O PU40 vem em tubo (cartucho) padrão, que encaixa no aplicador Durax de 9 polegadas.
 
 P: Qual a cor do PU40?
 R: Branco.
 
 Observações
-Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
+Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia de fábrica.
 ```
 
 Ficha técnica (sem mudança de dados):

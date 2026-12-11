@@ -46,5 +46,61 @@
   "preco": 66.99,
   "status": "active",
   "permalink": "http://produto.mercadolivre.com.br/MLB-8139053932-kit-quadro-distribuico-2-disjuntores-din-com-steck-10a-20a-branco-_JM"
+ },
+ {
+  "kit": "Q2",
+  "id": "MLB8139042318",
+  "titulo": "Kit Quadro Perlex 6/8 Sobrepor Com 5 Disjuntores Steck Branco",
+  "preco": 168.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139042318-kit-quadro-perlex-68-sobrepor-com-5-disjuntores-steck-branco-_JM"
+ },
+ {
+  "kit": "Q3",
+  "id": "MLB8139055378",
+  "titulo": "Kit Quadro Perlex 6/8 Sobrepor Com 6 Disjuntores Steck Branco",
+  "preco": 144.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139055378-kit-quadro-perlex-68-sobrepor-com-6-disjuntores-steck-branco-_JM"
+ },
+ {
+  "kit": "P1",
+  "id": "MLB8139042372",
+  "titulo": "Kit Aplicador De Silicone Durax E 2 Pu40 Pratik Branco 360g",
+  "preco": 56.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139042372-kit-aplicador-de-silicone-durax-e-2-pu40-pratik-branco-360g-_JM"
+ },
+ {
+  "kit": "P2",
+  "id": "MLB8139029418",
+  "titulo": "Kit Aplicador De Silicone Durax E 3 Pu40 Pratik Branco 360g",
+  "preco": 70.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139029418-kit-aplicador-de-silicone-durax-e-3-pu40-pratik-branco-360g-_JM"
+ },
+ {
+  "kit": "P3",
+  "id": "MLB8139055478",
+  "titulo": "Kit Aplicador De Silicone Durax E 3 Pu40 Pratik 360g Branco",
+  "preco": 74.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139055478-kit-aplicador-de-silicone-durax-e-3-pu40-pratik-360g-branco-_JM"
+ },
+ {
+  "kit": "P4",
+  "id": "MLB8139029478",
+  "titulo": "Kit Aplicador De Silicone Durax E 5 Pu40 Pratik Branco 360g",
+  "preco": 111.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-8139029478-kit-aplicador-de-silicone-durax-e-5-pu40-pratik-branco-360g-_JM"
+ },
+ {
+  "kit": "P5",
+  "id": "MLB5688152531",
+  "titulo": "Kit Aplicador De Silicone Durax E 5 Pu40 Pratik 360g Branco",
+  "preco": 116.99,
+  "status": "active",
+  "permalink": "http://produto.mercadolivre.com.br/MLB-5688152531-kit-aplicador-de-silicone-durax-e-5-pu40-pratik-360g-branco-_JM"
  }
 ]
