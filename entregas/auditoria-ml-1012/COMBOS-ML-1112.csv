@@ -1,0 +1,19 @@
+combo,tipo,componentes,custo_total,status_custo,preco,preco_separado,tarifa_R$,comissao_%,frete_estimado,margem_R$,margem_%
+Leve 2: Disjuntor Steck 10A,leve2,2x MLB8072209474,11.78,PROVISÓRIO,24.99,35.98,2.87,11.5,6.15,2.54,10.2
+Leve 2: Disjuntor Steck 16A,leve2,2x MLB8072209102,13.98,PROVISÓRIO,29.99,39.98,3.45,11.5,7.45,3.26,10.9
+Leve 2: Disjuntor Steck 25A,leve2,2x MLB8072209136,13.98,PROVISÓRIO,29.99,43.74,3.45,11.5,7.45,3.26,10.9
+Leve 2: Spot LED 3W B+D,leve2,2x MLB8042096046,10.2,CONFIRMADO,23.99,29.98,2.76,11.5,6.45,2.97,12.4
+Leve 2: Spot LED 6W Blumenau,leve2,2x MLB7796737748,12.4,CONFIRMADO,27.99,40.5,3.22,11.5,7.45,3.15,11.3
+Leve 2: Tomada 2P+T 10A Radial,leve2,2x MLB8042187588,10.4,CONFIRMADO,23.99,29.98,2.88,12,6.15,2.95,12.3
+Leve 2: Interruptor simples Radial,leve2,2x MLB8069907928,9.64,CONFIRMADO,22.99,29.98,2.64,11.5,6.15,2.99,13.0
+Leve 2: Estilete 18mm,leve2,2x MLB7797132200,6.4,CONFIRMADO,17.99,37.48,2.07,11.5,6.15,2.0,11.1
+Leve 2: Chave teste 140mm,leve2,2x MLB5551082723,12.2,PROVISÓRIO,25.99,25.98,3.12,12,6.15,2.83,10.9
+Alicate Emtop + estilete brinde,brinde,1x MLB7991620812 + 1x MLB7797132200,21.8,CONFIRMADO,40.99,54.73,4.92,12,7.35,4.63,11.3
+Broca widia 5pc + estilete brinde,brinde,1x MLB5551044139 + 1x MLB7797132200,26.1,PROVISÓRIO,46.99,60.73,5.64,12,7.35,5.37,11.4
+Broca widia 5pc + chave teste brinde,brinde,1x MLB5551044139 + 1x MLB5551082723,29.0,PROVISÓRIO,50.99,54.98,6.12,12,7.35,5.83,11.4
+Kit 3 Tekbond + estilete brinde,brinde,1x MLB7984386916 + 1x MLB7797132200,28.1,CONFIRMADO,48.99,62.43,5.63,11.5,7.35,5.3,10.8
+Disjuntor Steck 16A + chave teste brinde,brinde,1x MLB8072209102 + 1x MLB5551082723,13.09,PROVISÓRIO,28.99,32.98,3.33,11.5,7.45,3.31,11.4
+Tomada 2P+T Radial + detector tensão brinde,brinde,1x MLB8042187588 + 1x MLB5588827761,7.4,CONFIRMADO,20.99,36.54,2.52,12,7.35,2.23,10.6
+Spot 6W Blumenau x2 + chave teste brinde,brinde,2x MLB7796737748 + 1x MLB5551082723,18.5,PROVISÓRIO,35.99,53.49,4.14,11.5,7.45,3.81,10.6
+Alicate Emtop + estilete Emtop,brinde,1x MLB7991620812 + 1x MLB7797130366,26.5,CONFIRMADO,46.99,52.98,5.64,12,7.35,4.97,10.6
+Kit 3 Tekbond + estilete Emtop,brinde,1x MLB7984386916 + 1x MLB7797130366,32.8,CONFIRMADO,54.99,60.68,6.32,11.5,7.35,5.67,10.3
