@@ -17,14 +17,14 @@ Skill executada: ml-titulos-descricoes. Os 65 títulos foram conferidos com scri
 Kit para emendas e organização de fios: fita isolante para isolar emendas e abraçadeiras de nylon (enforca-gato) para prender e organizar cabos.
 
 Características
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 Especificações técnicas
 Conforme os itens acima. Medidas e dados não informados pelo fabricante: [CONFIRMAR].
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
 
@@ -44,7 +44,7 @@ Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Baruer
 - Tipo: kit de fitas e abraçadeiras
 - Material das abraçadeiras: nylon
 - Comprimento da fita isolante: 10 m
-- Cor da fita isolante: [CONFIRMAR]
+- Cor da fita isolante: preta
 - Quantidade de abraçadeiras: conforme o kit
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -65,7 +65,7 @@ Título: fita isolante, abraçadeira nylon, enforca gato. Descrição/ficha: abr
 Kit com fita isolante e 200 abraçadeiras de nylon em dois comprimentos, para isolar emendas e prender cabos finos e feixes maiores.
 
 Características
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 2,5 mm (pacote com 100)
 
@@ -73,7 +73,7 @@ Especificações técnicas
 Conforme os itens acima. Medidas e dados não informados pelo fabricante: [CONFIRMAR].
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 2,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
@@ -94,7 +94,7 @@ Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Baruer
 - Tipo: kit de fitas e abraçadeiras
 - Material das abraçadeiras: nylon
 - Comprimento da fita isolante: 10 m
-- Cor da fita isolante: [CONFIRMAR]
+- Cor da fita isolante: preta
 - Quantidade de abraçadeiras: conforme o kit
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -115,7 +115,7 @@ Título: fita isolante, abraçadeira nylon, enforca gato. Descrição/ficha: abr
 Kit de fixação para instalação: fita dupla face 3M VHB, fita isolante e abraçadeiras de nylon 200 x 3,5 mm.
 
 Características
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
@@ -123,7 +123,7 @@ Especificações técnicas
 Conforme os itens acima. Medidas e dados não informados pelo fabricante: [CONFIRMAR].
 
 O que vem na embalagem
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 - Acompanha: 1 estilete
@@ -144,7 +144,7 @@ Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Baruer
 - Tipo: kit de fitas e abraçadeiras
 - Material das abraçadeiras: nylon
 - Comprimento da fita isolante: 10 m
-- Cor da fita isolante: [CONFIRMAR]
+- Cor da fita isolante: preta
 - Quantidade de abraçadeiras: conforme o kit
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -165,7 +165,7 @@ Título: fita isolante, abraçadeira nylon, enforca gato. Descrição/ficha: abr
 Kit completo de fitas e abraçadeiras para o eletricista e para manutenção: 2 fitas isolantes, fita dupla face 3M VHB e 200 abraçadeiras de nylon.
 
 Características
-- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m, preta
 - 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
@@ -174,7 +174,7 @@ Especificações técnicas
 Conforme os itens acima. Medidas e dados não informados pelo fabricante: [CONFIRMAR].
 
 O que vem na embalagem
-- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m, preta
 - 1 fita dupla face 3M VHB transparente 12 mm x 5 m
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
@@ -196,7 +196,7 @@ Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Baruer
 - Tipo: kit de fitas e abraçadeiras
 - Material das abraçadeiras: nylon
 - Comprimento da fita isolante: 10 m
-- Cor da fita isolante: [CONFIRMAR]
+- Cor da fita isolante: preta
 - Quantidade de abraçadeiras: conforme o kit
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -217,7 +217,7 @@ Título: fita isolante, abraçadeira nylon, enforca gato. Descrição/ficha: abr
 Kit com 2 fitas isolantes e 200 abraçadeiras de nylon nos comprimentos 140 mm e 280 mm, para feixes de cabos de vários tamanhos.
 
 Características
-- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 140 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 280 x 3,5 mm (pacote com 100)
 
@@ -225,7 +225,7 @@ Especificações técnicas
 Conforme os itens acima. Medidas e dados não informados pelo fabricante: [CONFIRMAR].
 
 O que vem na embalagem
-- 2 fitas isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 2 fitas isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 140 x 2,5 mm (pacote com 100)
 - 1 pacote abraçadeiras de nylon Foxlux 280 x 3,5 mm (pacote com 100)
 - Acompanha: 1 jogo com 3 chaves
@@ -246,7 +246,7 @@ Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Baruer
 - Tipo: kit de fitas e abraçadeiras
 - Material das abraçadeiras: nylon
 - Comprimento da fita isolante: 10 m
-- Cor da fita isolante: [CONFIRMAR]
+- Cor da fita isolante: preta
 - Quantidade de abraçadeiras: conforme o kit
 - GTIN: [CONFIRMAR ou isento - kit]
 
@@ -270,7 +270,7 @@ Características
 - 1 quadro de distribuição Ilumi de sobrepor, branco, para 1 disjuntor NEMA ou 2 disjuntores DIN
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 Especificações técnicas
@@ -280,7 +280,7 @@ O que vem na embalagem
 - 1 quadro de distribuição Ilumi de sobrepor, branco, para 1 disjuntor NEMA ou 2 disjuntores DIN
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 
@@ -334,7 +334,7 @@ Características
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 
 Especificações técnicas
@@ -346,7 +346,7 @@ O que vem na embalagem
 - 1 disjuntor Steck monopolar 10A curva C
 - 1 disjuntor Steck monopolar 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 200 x 3,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 - Acompanha: 1 jogo com 3 chaves
@@ -400,7 +400,7 @@ Características
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 
 Especificações técnicas
@@ -411,7 +411,7 @@ O que vem na embalagem
 - 2 disjuntores Steck monopolares 10A curva C
 - 2 disjuntores Steck monopolares 16A curva C
 - 2 disjuntores Steck monopolares 20A curva C
-- 1 fita isolante Black+Decker 18 mm x 10 m (cor [CONFIRMAR])
+- 1 fita isolante Black+Decker 18 mm x 10 m, preta
 - 1 pacote abraçadeiras de nylon Foxlux 100 x 2,5 mm (pacote com 100)
 - Acompanha: 1 chave teste de tensão
 
