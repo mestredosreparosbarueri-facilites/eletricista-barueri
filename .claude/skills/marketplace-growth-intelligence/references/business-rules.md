@@ -1,0 +1,114 @@
+# Regras de negócio — Sinaleiro e rentabilidade
+
+Versão de referência: regra informada pelo usuário em 08/12/2026. Não alterar limites ou tarifas sem autorização expressa e validação da vigência.
+
+## 1. Sinaleiro por variação e canal
+
+| Cor | Margem de contribuição | Diretriz |
+|---|---:|---|
+| Vermelho | abaixo de 10% | Não escalar nem comprar estoque. Corrigir preço para sair do vermelho ou, somente por ordem do usuário, liquidar a 5%. |
+| Laranja | 10% a abaixo de 15% | Atenção; margem mínima aceitável, sem folga. |
+| Amarelo | 15% a abaixo de 20% | Margem mediana/regular. |
+| Verde | 20% ou mais | Margem boa; avaliar avanço e escala, condicionados à demanda comprovada. |
+
+A margem é calculada por variação/SKU, não apenas por anúncio. Ex.: cada amperagem de disjuntor deve ter seu próprio cálculo.
+
+Margem verde sem venda não autoriza compra de estoque: primeiro provar demanda.
+
+## 2. Validação de custo
+Custo só é confirmado após conferência em:
+- Nota fiscal.
+- XML da NF-e.
+- Etiqueta da prateleira.
+- Confirmação expressa do usuário.
+
+Todo custo deve carregar status `CONFIRMADO` ou `PROVISÓRIO`, fonte e data de conferência. Custo provisório não deve sustentar decisão definitiva de compra ou escala.
+
+Custo de kit nunca pode ser tratado como unitário. Custo do kit = soma de (quantidade de cada componente × custo unitário confirmado), mais custos adicionais aplicáveis.
+
+## 3. Mercado Livre — regra-base fornecida
+Margem em reais:
+`MC = preço - custo_produto - Simples - comissão_ML - custo_fixo - embalagem_etiqueta - frete_vendedor - outros_custos_variáveis`
+
+Premissas fornecidas:
+- Simples Nacional: 4% do preço.
+- Taxa ML: 13,5% do preço.
+- Embalagem: R$ 0,50.
+- Etiqueta: R$ 0,15.
+- Total embalagem + etiqueta: R$ 0,65.
+
+Custo fixo informado:
+- Preço abaixo de R$ 12,50: 50% do preço.
+- R$ 12,50 a R$ 28,99: R$ 6,25.
+- R$ 29,00 a R$ 49,99: R$ 6,50.
+- R$ 50,00 a R$ 78,99: R$ 6,75.
+- A partir de R$ 79,00: sem custo fixo nesta regra-base; frete grátis pago pelo vendedor deve ser considerado como custo variável real.
+
+Atenção: acima de R$ 79,00, não assumir frete igual a zero. Se o custo de frete suportado pelo vendedor não estiver disponível, informar que a margem é parcial e não classificar como definitiva.
+
+### Fórmulas de preço fornecidas para faixas com custo fixo fixo
+Para fechar 10%:
+`P = (C + F + 0,65) / 0,725`
+
+Para fechar 20%:
+`P = (C + F + 0,65) / 0,625`
+
+Onde:
+- `P` = preço de venda.
+- `C` = custo unitário confirmado do produto.
+- `F` = custo fixo aplicável à faixa.
+
+Essas fórmulas pressupõem Simples 4% + taxa ML 13,5% e margem percentual sobre o preço. Não se aplicam diretamente à faixa abaixo de R$ 12,50, porque nela o custo fixo é 50% do próprio preço.
+
+### Cálculo correto por faixa
+Para preço abaixo de R$ 12,50, com custo fixo igual a 50% do preço:
+`MC = P - C - 0,04P - 0,135P - 0,50P - 0,65`
+`MC = 0,325P - C - 0,65`
+
+Para as demais faixas com custo fixo fixo:
+`MC = 0,825P - C - F - 0,65`
+
+Para preço a partir de R$ 79:
+`MC = 0,825P - C - 0,65 - frete_vendedor - outros_custos_variáveis`
+
+A classificação percentual é `MC / P × 100`, desde que todos os custos necessários estejam contemplados. Se houver custo variável desconhecido, mostrar margem parcial e status `INCOMPLETA`.
+
+A fórmula de preço-alvo deve ser resolvida dentro da faixa correspondente e validada contra os limites da faixa. Se o preço calculado cair em outra faixa, recalcular com a regra dessa outra faixa.
+
+## 4. Shopee — regra-base fornecida
+Margem em reais:
+`MC = preço - custo_produto - comissão_Shopee - Simples - embalagem_etiqueta - outros_custos_variáveis`
+
+Premissas informadas pelo usuário, vigentes desde 01/10/2026 (validar antes de uso operacional):
+- Simples Nacional: 4%.
+- Embalagem + etiqueta: R$ 0,65.
+- Até R$ 79,99: 20% + R$ 4,50.
+- R$ 80,00 a R$ 99,99: 14% + R$ 16,00.
+- R$ 100,00 a R$ 199,99: 14% + R$ 20,00.
+- R$ 200,00 ou mais: 14% + R$ 26,00.
+
+Diretriz comercial informada:
+- Margem mínima de referência: 10%.
+- Teto de 14% somente com oportunidade de mercado contra a concorrência.
+- Margem entre 8,5% e 10%: não mexer.
+
+A regra de 8,5% a 10% deve ser tratada como exceção operacional específica da Shopee, não como alteração das cores gerais do Sinaleiro. Exibir as duas informações sem confundi-las.
+
+## 5. Dados que devem ser separados
+Sempre separar:
+- Canal.
+- SKU.
+- Variação.
+- Anúncio/catálogo.
+- Preço praticado.
+- Custo do produto.
+- Comissão percentual.
+- Tarifa fixa.
+- Imposto.
+- Frete efetivamente suportado.
+- Embalagem.
+- Etiqueta.
+- Publicidade atribuída.
+- Devoluções/perdas, quando disponíveis.
+
+Não incluir custo duas vezes. Não assumir que comissão, frete ou tarifa são constantes se a plataforma os variar por categoria, modalidade, preço ou campanha.
