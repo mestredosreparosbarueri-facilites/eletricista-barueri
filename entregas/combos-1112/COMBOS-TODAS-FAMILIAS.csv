@@ -1,0 +1,27 @@
+familia,combo,custo_total,custo_brindes,status_custo,preco,soma_avulsos,tarifa_ML,frete_API,margem_R$,margem_%
+Elétrica,Quadro 1 NEMA/2 DIN + 2 disjuntores Steck 16A + chave teste de tensão + jogo 3 chaves,38.05,9.07,PROVISÓRIO,63.99,69.97,7.68,8.45,6.6,10.3
+Elétrica,Quadro 1 NEMA/2 DIN + disjuntor Steck 10A + 20A + chave teste de tensão + jogo 3 chaves,36.95,9.07,PROVISÓRIO,62.99,69.85,7.56,8.45,6.86,10.9
+Elétrica,2 disjuntores Steck 16A + jogo 3 chaves,16.95,2.97,CONFIRMADO,32.99,39.98,3.79,6.85,3.43,10.4
+Elétrica,3 disjuntores Steck 10A+16A+20A + chave teste de tensão,25.97,6.1,CONFIRMADO,45.99,59.85,5.29,6.95,5.29,11.5
+Elétrica,DPS 12kA Lukma + disjuntor Steck 40A + chave teste de tensão,39.91,6.1,CONFIRMADO,65.99,70.72,7.59,8.15,7.05,10.7
+Elétrica,Ponto de tomada: 2 tomadas 2P+T 10A + 3 caixas 4x2 + fita isolante 10m + jogo 3 chaves,19.07,5.07,CONFIRMADO,36.99,44.97,4.44,6.95,4.4,11.9
+Elétrica,Interruptor simples + tomada 2P+T 10A + 3 caixas 4x2 + fita isolante 10m + jogo 3 chaves,18.69,5.07,CONFIRMADO,35.99,44.97,4.14,6.95,4.12,11.4
+Elétrica,2 tomadas 20A vermelhas Radial + fita isolante 10m,15.8,2.1,CONFIRMADO,31.99,35.48,3.84,6.85,3.57,11.2
+Elétrica,Abraçadeiras 100 un 100mm + 200mm + fita isolante 10m + estilete 18mm,16.53,5.3,CONFIRMADO,32.99,42.84,3.96,6.85,3.68,11.2
+Ferramentas,Alicate corte diagonal Emtop 6 + fita isolante 10m + chave teste de tensão,26.8,8.2,CONFIRMADO,46.99,35.99,5.64,6.85,5.17,11.0
+Ferramentas,Kit eletricista: alicate universal Eda 8 + alicate corte Eda 6 + fita isolante 10m + jogo 3 chaves,28.27,5.07,CONFIRMADO,48.99,46.31,5.88,7.15,5.08,10.4
+Ferramentas,Alicate amperímetro Foxlux + chave teste de tensão + fita isolante 10m,48.1,8.2,CONFIRMADO,77.99,71.99,9.36,8.25,8.51,10.9
+Ferramentas,Jogo chave fenda/Phillips Eda 6 peças + chave teste de tensão,29.6,6.1,CONFIRMADO,52.99,42.99,6.36,8.25,6.01,11.3
+Fixação,Broca widia Makita 5 peças + kit bucha 6mm + jogo 3 chaves,32.86,2.97,PROVISÓRIO,56.99,61.98,6.84,8.25,6.11,10.7
+Fixação,Broca widia Eda 8 peças + kit bucha 6mm + jogo 3 chaves,22.26,2.97,PROVISÓRIO,40.99,43.98,4.92,6.95,4.57,11.2
+Ferramentas,Martelete: 2 talhadeiras SDS + adaptador mandril + estilete 18mm,27.1,3.2,CONFIRMADO,47.99,56.97,5.76,7.15,5.41,11.3
+Ferramentas,Medição: trena Emtop 3m + nível Western 30cm + estilete 18mm,23.1,3.2,CONFIRMADO,41.99,41.98,5.04,6.95,4.57,10.9
+Vedação,2 silicones Orbived 240g + aplicador + estilete 18mm,32.42,3.2,CONFIRMADO,55.99,67.73,6.44,8.45,5.79,10.3
+Vedação,Aplicador + 2 PU40 + estilete 18mm + jogo 3 chaves,36.33,6.17,CONFIRMADO,61.99,66.97,7.44,8.45,6.64,10.7
+Vedação,Aplicador + 3 PU40 + estilete 18mm + jogo 3 chaves,46.46,6.17,CONFIRMADO,75.99,87.96,9.12,8.65,8.07,10.6
+Vedação,Fita dupla face VHB 5m + estilete 18mm,14.6,3.2,CONFIRMADO,29.99,26.59,3.45,6.85,3.24,10.8
+Colas,Unipega 3 unidades + estilete 18mm,14.6,3.2,CONFIRMADO,29.99,23.61,3.45,6.85,3.24,10.8
+Colas,Tekbond 793 3 unidades + estilete 18mm,28.1,3.2,CONFIRMADO,47.99,43.69,5.52,6.85,4.95,10.3
+Hidráulica,Sifão duplo Krona + 2 engates flexíveis 1/2 100cm + fita veda rosca (SEM CUSTO),31.88,0.0,CONFIRMADO,55.99,65.97,6.44,8.45,6.33,11.3
+Hidráulica,Torneira Green Faucet + engate flexível + fita veda rosca (SEM CUSTO),28.89,0.0,PROVISÓRIO,51.99,56.98,6.24,8.45,5.68,10.9
+Hidráulica,Chave torneira 8 em 1 Starfer + engate flexível + fita veda rosca (SEM CUSTO),25.89,0.0,CONFIRMADO,45.99,50.98,5.52,6.95,5.14,11.2
