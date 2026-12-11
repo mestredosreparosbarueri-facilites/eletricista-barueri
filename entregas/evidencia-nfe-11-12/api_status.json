@@ -1,5 +1,5 @@
 {
- "consultado_em_utc": "2026-12-11T18:40:58.502636Z",
+ "consultado_em_utc": "2026-12-11T19:11:05.893990Z",
  "fonte": "API Mercado Livre /users/3345968017/invoices/orders/{pedido} e /shipments/{id}",
  "pedidos": [
   {
@@ -13,7 +13,7 @@
    "protocolo": "635260003462217",
    "erros": [],
    "envio_status": "ready_to_ship",
-   "envio_substatus": "printed",
+   "envio_substatus": "dropped_off",
    "logistica": "xd_drop_off"
   },
   {
