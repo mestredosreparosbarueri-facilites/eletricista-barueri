@@ -91,12 +91,12 @@
 | Garantia | 185 de 186 anúncios corrigidos. Falta 1: MLB7796795868, que o ML recusa ("Repeated user-product") | `garantia_log.json` |
 | Descrição | 64 de 64 aplicadas. Texto lido de volta pela API e idêntico ao enviado. Skills: ml-titulos-descricoes + product-description-generator | pasta `descricoes/` |
 | Ficha técnica | 25 atributos preenchidos, todos conferidos pela API. Skill: ml-titulos-descricoes (bloco ficha) | `ts_put_log.json` |
-| Fotos | 75 de 75 anúncios atualizados: 67 com 6 fotos, 8 com 5 fotos. A 1ª foto não mudou em nenhum. Skills: amazon-listing-images (plano e avaliação final) + marketing:content-creation (gancho e CTA; a hooksmith não estava disponível nesta sessão) | pasta `fotos/`, `subir_log.json` |
+| Fotos | 75 de 75 anúncios atualizados: 74 com 6 fotos, 1 com 5 (silicone Orbi MLB8072251654). Em 11/12, a 6ª foto dos que só tinham 1 foto original: Steck = foto oficial do site Steck; espelho Radial = desenho de medidas do catálogo Radial 2024 (115 x 122 x 7 mm); outros 5 = foto de detalhe do próprio produto. A 1ª foto não mudou em nenhum. Skills: amazon-listing-images (plano e avaliação final) + marketing:content-creation (gancho e CTA; a hooksmith não estava disponível nesta sessão) | pasta `fotos/`, `subir_log.json` |
 
 Lista com link de cada anúncio para você conferir: `CONFERIR.md` (116 anúncios).
 
 ## 10. O que ainda falta e o que preciso de você
-- **8 anúncios ficaram com 5 fotos** porque cada um tinha só 1 foto original: MLB8072251654, MLB8072209442, MLB8069934826, MLB8069907988, MLB8042703000, MLB5626022135, MLB5601408633, MLB5549753293. Para chegar a 6 preciso de 1 foto real a mais de cada um.
+- **Silicone Orbi MLB8072251654 ficou com 5 fotos:** a foto oficial da Orbi mostra embalagem nova (diferente da do anúncio) e a foto original tem só 391 px (zoom reprovado pela skill).
 - **Ficha técnica, dados que faltam:** voltagem e isolamento dos alicates Eda; medidas das placas Radial; dados da chave Starfer MLB8069907988; diâmetros dos sifões; tamanhos das brocas Eda; polos do kit Radial; números INMETRO/OCP/Anatel.
 - **Conflitos dentro do próprio anúncio:**
   - MLB5626078323 (lâmpada): o título diz 2 unidades, a ficha diz 1.
