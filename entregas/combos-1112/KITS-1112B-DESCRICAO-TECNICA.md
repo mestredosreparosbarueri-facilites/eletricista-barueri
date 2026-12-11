@@ -304,7 +304,7 @@ O que vem na embalagem
 - Acompanha: 1 chave teste de tensão
 
 Instalação
-Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN e barramento do quadro: [CONFIRMAR].
+Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN não incluso neste kit.
 
 Perguntas frequentes
 P: Os disjuntores são de qual curva?
@@ -313,8 +313,8 @@ R: Curva C, marca Steck, fixação em trilho DIN.
 P: Quem deve instalar?
 R: Recomendamos instalação por profissional habilitado, com a energia desligada.
 
-P: O quadro já vem com trilho e barramento?
-R: [CONFIRMAR com o fabricante].
+P: O quadro vem com trilho DIN?
+R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
 Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
@@ -367,7 +367,7 @@ O que vem na embalagem
 - Acompanha: 1 jogo com 3 chaves
 
 Instalação
-Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN e barramento do quadro: [CONFIRMAR].
+Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN não incluso neste kit.
 
 Perguntas frequentes
 P: Os disjuntores são de qual curva?
@@ -376,8 +376,8 @@ R: Curva C, marca Steck, fixação em trilho DIN.
 P: Quem deve instalar?
 R: Recomendamos instalação por profissional habilitado, com a energia desligada.
 
-P: O quadro já vem com trilho e barramento?
-R: [CONFIRMAR com o fabricante].
+P: O quadro vem com trilho DIN?
+R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
 Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
@@ -427,7 +427,7 @@ O que vem na embalagem
 - Acompanha: 1 chave teste de tensão
 
 Instalação
-Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN e barramento do quadro: [CONFIRMAR].
+Desligue o disjuntor geral antes de instalar. Recomendamos instalação por profissional habilitado. Trilho DIN não incluso neste kit.
 
 Perguntas frequentes
 P: Os disjuntores são de qual curva?
@@ -436,8 +436,8 @@ R: Curva C, marca Steck, fixação em trilho DIN.
 P: Quem deve instalar?
 R: Recomendamos instalação por profissional habilitado, com a energia desligada.
 
-P: O quadro já vem com trilho e barramento?
-R: [CONFIRMAR com o fabricante].
+P: O quadro vem com trilho DIN?
+R: Não. O trilho DIN não faz parte deste kit.
 
 Observações
 Produto novo. Enviamos nota fiscal em todos os pedidos. Envio a partir de Barueri-SP. Garantia: [CONFIRMAR conforme o anúncio].
