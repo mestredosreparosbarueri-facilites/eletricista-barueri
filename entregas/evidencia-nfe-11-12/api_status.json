@@ -1,0 +1,48 @@
+{
+ "consultado_em_utc": "2026-12-11T17:54:18.035177Z",
+ "fonte": "API Mercado Livre /users/3345968017/invoices/orders/{pedido} e /shipments/{id}",
+ "pedidos": [
+  {
+   "pedido": "2000020139098082",
+   "nfe_status": "authorized",
+   "nfe_numero": 56,
+   "serie": "100",
+   "emissao_solicitada_utc": "2026-12-11T12:41:37.939Z",
+   "sefaz_codigo": 100,
+   "sefaz_msg": "Autorizado o uso da NF-e",
+   "protocolo": "635260003462217",
+   "erros": [],
+   "envio_status": "ready_to_ship",
+   "envio_substatus": "invoice_pending",
+   "logistica": "xd_drop_off"
+  },
+  {
+   "pedido": "2000020129881516",
+   "nfe_status": "pending_authorization",
+   "nfe_numero": 0,
+   "serie": "0",
+   "emissao_solicitada_utc": "2026-12-11T12:42:57.569Z",
+   "sefaz_codigo": null,
+   "sefaz_msg": null,
+   "protocolo": null,
+   "erros": [],
+   "envio_status": "ready_to_ship",
+   "envio_substatus": "invoice_pending",
+   "logistica": "xd_drop_off"
+  },
+  {
+   "pedido": "2000020122498830",
+   "nfe_status": "pending_authorization",
+   "nfe_numero": 0,
+   "serie": "0",
+   "emissao_solicitada_utc": "2026-12-11T12:44:22.251Z",
+   "sefaz_codigo": null,
+   "sefaz_msg": null,
+   "protocolo": null,
+   "erros": [],
+   "envio_status": "ready_to_ship",
+   "envio_substatus": "invoice_pending",
+   "logistica": "xd_drop_off"
+  }
+ ]
+}
