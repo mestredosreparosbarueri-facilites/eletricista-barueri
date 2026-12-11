@@ -26,9 +26,9 @@ As fotos vêm só dos nossos anúncios de cada componente. A lista de fotos foi 
 
 **Faltam fotos de dois itens:**
 - **Quadro Perlex 6/8 (2958SB):** não temos anúncio dele. Precisamos de foto do fabricante ou foto sua do produto.
-- **Jogo de 3 chaves:** não temos anúncio dele. Precisamos de foto sua.
+- **Jogo de 3 chaves:** não temos anúncio dele. Enquanto não houver foto, o slide 5 desses kits fica só com o texto "ACOMPANHA: JOGO DE 3 CHAVES".
 
-Sem essas duas fotos, os kits Q2, Q3, F1, F2, F5 e P1 a P5 não podem ser publicados.
+Sem a foto do Perlex, os kits Q2 e Q3 não podem ser publicados.
 
 ## Roteiro igual para os 3 grupos (F, Q, P)
 
