@@ -88,3 +88,23 @@ Os números estão em sinaleiro60.json, saida_analise.txt e catalogo_ptw.json.
 Nos anúncios em que o preço para ganhar fica abaixo do custo, o número é suspeito e não deve ser seguido.
 
 **IOC:** PARCIAL. Faltam tendência, publicidade e prazo de reposição. Não dei notas inventadas.
+
+## Plano de ação (etapa G), 11/12, sem nada executado
+
+Arquivos: plano2.py, tiers.py e plano_precos.json.
+
+O frete usado é o real dos pedidos de 1 unidade. As promoções foram lidas em `/items/{id}/prices`.
+
+1. **Painel 12W (MLB7790693568)**
+   - Preço cheio R$ 29,76, mas está numa promoção ativa a **R$ 18,68**.
+   - Nas 7 vendas de 1 unidade, o frete foi de 5,95 a 6,95. A R$ 18,68 dá cerca de **−6%**. A R$ 29,76 daria **27,7%**.
+   - Em 2 pedidos grandes (26 e 20 unidades), a unidade saiu a 15,74 e 14,43.
+   - **Proposta:** sair da promoção ou subir a promoção para **R$ 22,68 (10%)** ou **R$ 26,20 (20%)**, conferido na API.
+2. **Jogo Broca Widia (MLB5551044139):** R$ 41,99, com frete de 12,95 por pedido simples. Margem de **−2,9%**. Preço de 10% = **R$ 49,32**; de 20% = **R$ 57,03**. O custo de 22,90 é PROVISÓRIO.
+3. **Alicate EDA 6" (MLB7859928622):** promoção a R$ 20,89, com frete de 6,85 por unidade. Margem de cerca de **−1,7%**.
+4. **Spot 6W (MLB7796737748):** 4 unidades vendidas a 12,51, com frete de 23,80. Deu prejuízo.
+5. **Kit 3 Cola Tekbond (MLB7984386916):** baixar de 44,55 para **43,00** (o preço para ganhar). A margem fica perto de 18% com frete estimado de 6,85. É o único do catálogo que vale disputar.
+6. **Dados fiscais do SKU "1":** custo cadastrado de **19,90**, mas a NF diz **10,30**. Corrigir.
+7. **Sugestões de preço do ML e preço de atacado:** não aceitar.
+   - As 126 sugestões baixam o preço e só 1 mantém 10% de margem.
+   - O atacado é pedido em 79 anúncios, mas os pedidos grandes do painel saíram com margem baixa.
