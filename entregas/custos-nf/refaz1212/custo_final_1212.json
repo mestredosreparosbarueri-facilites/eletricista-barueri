@@ -643,11 +643,12 @@
   "sku": "MDR054",
   "gtin": null,
   "qtd": 1,
-  "custo": 2.2,
+  "custo": 1.68,
   "st": "NOTA",
-  "fonte": "1 x NF 1064948 (12/11): CHAVE TESTE FENDA 140MM STARF a 2.2",
+  "fonte": "Paulo 12/12 (confirmado_paulo.json): preço de compra 1,68. Antes: 2,20 da NF 1064948 (Starfer, 6 un, avulsa)",
   "alerta": "anúncio diz marca Sparta; a NF é Starfer 140 mm — conferir a peça",
-  "origem": "mapa"
+  "origem": "mapa",
+  "custo_antes": 2.2
  },
  {
   "id": "MLB5551044635",

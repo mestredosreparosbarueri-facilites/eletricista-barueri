@@ -12,5 +12,12 @@
   "ean": "7892379008267",
   "obs": "Paulo: sobrepor 11,40 = NF 1072761 e 1073269 (25 un cada)."
  },
- "_decisao_1212": "Steck: custo = NF Martins e estoque atual; nova cotacao quando acabar. Blumenau e Elitek: custo = etiqueta Barueri 12/12 (etiquetas_barueri_1212.json)."
+ "_decisao_1212": "Steck: custo = NF Martins e estoque atual; nova cotacao quando acabar. Blumenau e Elitek: custo = etiqueta Barueri 12/12 (etiquetas_barueri_1212.json).",
+ "chave_teste_140mm_mdr054": {
+  "custo": 1.68,
+  "data": "2026-12-12",
+  "sku": "MDR054",
+  "anuncio": "MLB5551082723",
+  "obs": "Paulo 12/12 18:37 ('preço de compra 1,68'), 18:45 ('O CUSTO E 1,68') e de novo à noite ('o custo e de 1,68, voce ainda esta errado'). O 2,20 que eu usava era da NF 1064948 (12/11, Barueri Atacadista): 6 chaves Starfer, compra avulsa e de outra marca; o anúncio é Sparta e tem 102 un. A NF do lote não está nos XMLs salvos."
+ }
 }
