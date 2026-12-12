@@ -1,0 +1,212 @@
+{
+ "MLB8079286006": {
+  "pid": "MLB23010876",
+  "raw": {
+   "id": "MLB8079286006",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118904976",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Minidisjuntor 2P 50A 3KA C SDD62C50 Steck"
+ },
+ "MLB8079225256": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB8079225256",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118828506",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB8079202562": {
+  "pid": "MLB52957711",
+  "raw": {
+   "id": "MLB8079202562",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118828716",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Elitek Bipolar ED3"
+ },
+ "MLB8079202368": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB8079202368",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6059567705",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB8079202344": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB8079202344",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6059571453",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB5634646781": {
+  "pid": "MLB52957711",
+  "raw": {
+   "id": "MLB5634646781",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118830102",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Elitek Bipolar ED3"
+ },
+ "MLB5634646689": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB5634646689",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118826694",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB5634646655": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB5634646655",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6118826630",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB5634646609": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB5634646609",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6059567771",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ },
+ "MLB5634642079": {
+  "pid": "MLB44817545",
+  "raw": {
+   "id": "MLB5634642079",
+   "site_id": "MLB",
+   "domain_id": "MLB-CIRCUIT_BREAKERS",
+   "user_product_id": "MLBU6059567877",
+   "buy_box_eligible": true,
+   "reason": null,
+   "status": "READY_FOR_OPTIN",
+   "site_items": []
+  },
+  "n": null,
+  "precos": [],
+  "bb": [
+   null,
+   null,
+   null
+  ],
+  "nome": "Disjuntor automático Diecast Disjuntor"
+ }
+}
