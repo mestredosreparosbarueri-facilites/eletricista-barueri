@@ -1,0 +1,32 @@
+[
+ {
+  "id": "MLB5372106907",
+  "antes": 42.1,
+  "depois": 43.15,
+  "http": 200,
+  "custo": 26.5,
+  "fonte": "NF 1061986 LUM.LED B D SOB ECO BR QDR 24W 3.0K",
+  "margem": {
+   "preco": 43.15,
+   "taxa": 4.96,
+   "frete": 7.15,
+   "mc": 2.16,
+   "m": 5.0
+  }
+ },
+ {
+  "id": "MLB5588827761",
+  "antes": 11.04,
+  "depois": 12.99,
+  "http": 200,
+  "custo": 2.2,
+  "fonte": "NF 1064948; piso R$12,99",
+  "margem": {
+   "preco": 12.99,
+   "taxa": 1.56,
+   "frete": 5.65,
+   "mc": 2.41,
+   "m": 18.6
+  }
+ }
+]
