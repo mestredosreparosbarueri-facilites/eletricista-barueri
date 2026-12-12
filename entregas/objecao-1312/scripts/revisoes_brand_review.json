@@ -1,11 +1,89 @@
 {
  "_fonte": "skill marketing:brand-review executada em 12/12/2026 sobre o texto das 8 imagens do piloto; aguarda aprovação do Paulo",
  "MLB8102798902": {
-  "Quantas peças vêm no kit?": ["Quantas peças vêm?", "100 buchas e 100 parafusos."],
-  "Qual a medida do parafuso?": ["Qual a medida do parafuso?", "4,0 mm de diâmetro por 35 mm de comprimento."],
-  "A bucha serve para gesso ou drywall?": ["A bucha serve para gesso ou drywall?", "Não. É bucha de expansão. Para drywall, use bucha própria."]
+  "Quantas peças vêm no kit?": [
+   "Quantas peças vêm?",
+   "100 buchas e 100 parafusos."
+  ],
+  "Qual a medida do parafuso?": [
+   "Qual a medida do parafuso?",
+   "4,0 mm de diâmetro por 35 mm de comprimento."
+  ],
+  "A bucha serve para gesso ou drywall?": [
+   "A bucha serve para gesso ou drywall?",
+   "Não. É bucha de expansão. Para drywall, use bucha própria."
+  ]
  },
  "MLB7790791294": {
-  "É recarregável?": ["É recarregável?", "Não. É alcalina, de uso único."]
- }
+  "É recarregável?": [
+   "É recarregável?",
+   "Não. É alcalina, de uso único."
+  ]
+ },
+ "_fonte_lote": "skill marketing:brand-review executada em 12/12/2026 sobre os 380 pares do lote (115 únicos); modelo aprovado pelo Paulo; subida aguarda o sim final",
+ "_global": [
+  {
+   "p": "corte no forro",
+   "r": "^\\d+ x \\d+ mm\\.$",
+   "novo": null,
+   "motivo": "medida de corte sem fonte (ficha não tem); aguarda a caixa"
+  },
+  {
+   "r": "bivolt \\(100-240 V\\)",
+   "novo": "Sim, é bivolt (127/220 V).",
+   "motivo": "ficha diz VOLTAGE=127/220V"
+  },
+  {
+   "r": "quantidade (do kit )?que você escolher",
+   "novo": null,
+   "motivo": "resposta evasiva"
+  },
+  {
+   "r": "jogo de chaves com 3 peças",
+   "id": "MLB5688149061",
+   "novo": null,
+   "motivo": "ficha (Kit H1) não tem jogo de chaves; aguarda o Paulo"
+  },
+  {
+   "r": "DN 38, 40, 48 e 50",
+   "novo": null,
+   "motivo": "diâmetros sem fonte; aguarda a caixa"
+  },
+  {
+   "r": "^100 buchas, 100 parafusos e 1 jogo de chaves com 3 peças\\.$",
+   "novo": "100 buchas, 100 parafusos e 1 jogo de chaves.",
+   "motivo": "nº de chaves sem fonte"
+  },
+  {
+   "r": "^50 buchas e 50 parafusos",
+   "novo": null,
+   "motivo": "quantidade sem fonte; aguarda o Paulo"
+  },
+  {
+   "p": "3M original",
+   "novo": null,
+   "motivo": "'original' e medidas sem fonte"
+  },
+  {
+   "r": "conforme a embalagem|embalagem indica",
+   "novo": null,
+   "motivo": "cita embalagem não conferida"
+  },
+  {
+   "r": "isolado para até 1000 V",
+   "novo": null,
+   "motivo": "segurança elétrica: aguarda o Paulo conferir na embalagem"
+  },
+  {
+   "r": ", conforme a etiqueta( da caixa)? (Newfix|Jomarca)",
+   "sub": "",
+   "motivo": "referência à etiqueta tirada; medida/rosca estão no título"
+  },
+  {
+   "p": "^Serve em trilho DIN\\?$",
+   "r": "^Sim\\.$",
+   "novo": "Sim, a montagem é em trilho DIN.",
+   "motivo": "padronizar com os outros disjuntores (título diz Trilho Din)"
+  }
+ ]
 }

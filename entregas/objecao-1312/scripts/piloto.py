@@ -31,14 +31,24 @@ TOP_D=re.compile(r'para que serve|serve para',re.I)
 REV=json.load(open(S+'/objecao_1312/revisoes_brand_review.json'))
 LOG=json.load(open(S+'/fotos_ml/subir_log.json')); M=json.load(open(S+'/fotos_ml/montados.json'))
 TEM1012={k for k,v in LOG.items() if v.get('ok')}; TEMD={k for k,v in M.items() if any(f.endswith('-D.jpg') for f in v)}
-def unid(t): return re.sub(r'(\d)(mm|cm|mAh|V|W|A)\b', r'\1 \2', t)
+def unid(t): return re.sub(r'(\d)(mm|cm|mAh|V|W|A|K)\b', r'\1 \2', t)
 def seleciona(iid,faq):
     usados=[]; fora=[]
     for q,a in faq:
         q,a=REV.get(iid,{}).get(q,[q,a])
+        q,a=unid(q).replace(' no kit?','?'),unid(a).replace(' no kit.','.')
+        tirar=None
+        for g in REV.get('_global',[]):
+            if g.get('id') and g['id']!=iid: continue
+            if g.get('p') and not re.search(g['p'],q): continue
+            if g.get('r') and not re.search(g['r'],a): continue
+            if 'sub' in g: a=re.sub(g['r'],g['sub'],a); continue
+            if g['novo'] is None: tirar=g['motivo']; break
+            a=g['novo']
+        if tirar: fora.append((q,a,'revisão (brand-review): '+tirar)); continue
         if NAO_RESPONDE.match(a.strip()): fora.append((q,a,'não responde a pergunta')); continue
         if NF.search(q): fora.append((q,a,'nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo')); continue
-        if RISCO.search(a): fora.append((q,a,'alegação sem prova')); continue
+        if RISCO.search(q+' '+a): fora.append((q,a,'alegação sem prova')); continue
         cob=iid in TEM1012 and bool(TOP_A.search(q) or TOP_B.search(q) or (iid in TEMD and TOP_D.search(q)))
         usados.append((unid(q),unid(a),cob))
     novos=[x for x in usados if not x[2]]; cob=[x for x in usados if x[2]]
