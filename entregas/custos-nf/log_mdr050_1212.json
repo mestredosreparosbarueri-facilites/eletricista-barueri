@@ -1,0 +1,18 @@
+[
+ {
+  "acao": "MDR050 próprio igual ao catálogo (Paulo, entrevista 12/12: opção 2)",
+  "id": "MLB7796737740",
+  "sku": "MDR050",
+  "antes": 15.83,
+  "novo": 18.35,
+  "lucro_novo": 2.46,
+  "margem_nova": 38.1,
+  "tarifa": 2.11,
+  "frete": 5.95,
+  "custo": 6.45,
+  "desfazer": "PUT /items/MLB7796737740 price=15.83",
+  "http": 200,
+  "preco_conferido": 18.35,
+  "ok": true
+ }
+]
