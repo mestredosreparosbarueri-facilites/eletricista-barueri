@@ -1,0 +1,155 @@
+[
+ {
+  "id": "MLB5372140791",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 1,
+  "preco": [
+   47.72
+  ]
+ },
+ {
+  "id": "MLB5372144435",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 1,
+  "preco": [
+   24.99
+  ]
+ },
+ {
+  "id": "MLB5372395643",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 2,
+  "preco": [
+   28.19
+  ]
+ },
+ {
+  "id": "MLB5378062123",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 3,
+  "preco": [
+   47.76
+  ]
+ },
+ {
+  "id": "MLB5378171081",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 2,
+  "preco": [
+   47.76
+  ]
+ },
+ {
+  "id": "MLB5549914973",
+  "http": 200,
+  "resp": "{\"id\":\"MLB5549914973\",\"prices\":[{\"id\":\"13\",\"type\":\"standard\",\"amount\":33.04,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:54Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   33.04
+  ]
+ },
+ {
+  "id": "MLB5550003203",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 4,
+  "preco": [
+   63.27
+  ]
+ },
+ {
+  "id": "MLB5551044139",
+  "http": 200,
+  "resp": "{\"id\":\"MLB5551044139\",\"prices\":[{\"id\":\"14\",\"type\":\"standard\",\"amount\":41.99,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-11-29T03:13:30Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   41.99
+  ]
+ },
+ {
+  "id": "MLB5611819887",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 4,
+  "preco": [
+   18.11
+  ]
+ },
+ {
+  "id": "MLB7790689746",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 1,
+  "preco": [
+   40.39
+  ]
+ },
+ {
+  "id": "MLB7790693568",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 1,
+  "preco": [
+   23.9
+  ]
+ },
+ {
+  "id": "MLB7790910310",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 2,
+  "preco": [
+   13.99
+  ]
+ },
+ {
+  "id": "MLB7796737748",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 1,
+  "preco": [
+   18.35
+  ]
+ },
+ {
+  "id": "MLB7796891330",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 3,
+  "preco": [
+   37.99
+  ]
+ },
+ {
+  "id": "MLB7797123272",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 2,
+  "preco": [
+   61.77
+  ]
+ },
+ {
+  "id": "MLB7984362000",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 2,
+  "preco": [
+   129.99
+  ]
+ },
+ {
+  "id": "MLB7984386916",
+  "http": 409,
+  "resp": "{\"status\":409,\"code\":\"item.version\",\"error\":\"The version provided is not the current one. Please fetch the item again\"}",
+  "ppq_depois": 5,
+  "preco": [
+   41.81
+  ]
+ }
+]

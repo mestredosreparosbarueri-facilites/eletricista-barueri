@@ -1,0 +1,152 @@
+[
+ {
+  "id": "MLB5372140791",
+  "version": 17,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5372140791\",\"prices\":[{\"id\":\"16\",\"type\":\"standard\",\"amount\":47.72,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-09T12:53:16Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   47.72
+  ]
+ },
+ {
+  "id": "MLB5372144435",
+  "version": 31,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5372144435\",\"prices\":[{\"id\":\"31\",\"type\":\"standard\",\"amount\":24.99,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-11T20:31:28Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   24.99
+  ]
+ },
+ {
+  "id": "MLB5372395643",
+  "version": 21,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5372395643\",\"prices\":[{\"id\":\"21\",\"type\":\"standard\",\"amount\":28.19,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-08T21:08:34Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   28.19
+  ]
+ },
+ {
+  "id": "MLB5378062123",
+  "version": 23,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5378062123\",\"prices\":[{\"id\":\"24\",\"type\":\"standard\",\"amount\":47.76,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-08T17:47:24Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   47.76
+  ]
+ },
+ {
+  "id": "MLB5378171081",
+  "version": 23,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5378171081\",\"prices\":[{\"id\":\"24\",\"type\":\"standard\",\"amount\":47.76,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-08T17:44:38Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   47.76
+  ]
+ },
+ {
+  "id": "MLB5550003203",
+  "version": 9,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5550003203\",\"prices\":[{\"id\":\"12\",\"type\":\"standard\",\"amount\":63.27,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:52Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   63.27
+  ]
+ },
+ {
+  "id": "MLB5611819887",
+  "version": 16,
+  "http": 200,
+  "resp": "{\"id\":\"MLB5611819887\",\"prices\":[{\"id\":\"19\",\"type\":\"standard\",\"amount\":18.11,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-07T23:32:13Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   18.11
+  ]
+ },
+ {
+  "id": "MLB7790689746",
+  "version": 20,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7790689746\",\"prices\":[{\"id\":\"19\",\"type\":\"standard\",\"amount\":40.39,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:38Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   40.39
+  ]
+ },
+ {
+  "id": "MLB7790693568",
+  "version": 33,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7790693568\",\"prices\":[{\"id\":\"32\",\"type\":\"standard\",\"amount\":23.9,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:37Z\",\"conditions\":{\"context_restrictions\":[],\"star",
+  "ppq_depois": 0,
+  "preco": [
+   23.9
+  ]
+ },
+ {
+  "id": "MLB7790910310",
+  "version": 11,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7790910310\",\"prices\":[{\"id\":\"12\",\"type\":\"standard\",\"amount\":13.99,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:34Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   13.99
+  ]
+ },
+ {
+  "id": "MLB7796737748",
+  "version": 21,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7796737748\",\"prices\":[{\"id\":\"21\",\"type\":\"standard\",\"amount\":18.35,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:41Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   18.35
+  ]
+ },
+ {
+  "id": "MLB7796891330",
+  "version": 25,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7796891330\",\"prices\":[{\"id\":\"27\",\"type\":\"standard\",\"amount\":37.99,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:40Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   37.99
+  ]
+ },
+ {
+  "id": "MLB7797123272",
+  "version": 16,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7797123272\",\"prices\":[{\"id\":\"17\",\"type\":\"standard\",\"amount\":61.77,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T12:30:39Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   61.77
+  ]
+ },
+ {
+  "id": "MLB7984362000",
+  "version": 13,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7984362000\",\"prices\":[{\"id\":\"16\",\"type\":\"standard\",\"amount\":129.99,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-11T12:15:35Z\",\"conditions\":{\"context_restrictions\":[],\"st",
+  "ppq_depois": 0,
+  "preco": [
+   129.99
+  ]
+ },
+ {
+  "id": "MLB7984386916",
+  "version": 15,
+  "http": 200,
+  "resp": "{\"id\":\"MLB7984386916\",\"prices\":[{\"id\":\"18\",\"type\":\"standard\",\"amount\":41.81,\"regular_amount\":null,\"currency_id\":\"BRL\",\"last_updated\":\"2026-12-12T14:46:47Z\",\"conditions\":{\"context_restrictions\":[],\"sta",
+  "ppq_depois": 0,
+  "preco": [
+   41.81
+  ]
+ }
+]
