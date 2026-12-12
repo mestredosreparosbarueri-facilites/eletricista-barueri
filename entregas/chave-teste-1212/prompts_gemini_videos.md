@@ -21,6 +21,7 @@ O anúncio do pacote ainda não existe. Ele precisa sair com a mesma garantia e 
 
 ## Antes de gerar
 
+- Troque "cor prata" em todos os clipes pela cor real do corpo e da tampa, vista na foto real, e anexe essa foto. No primeiro teste (12/12, Vídeo 2, clipe 1), feito sem foto, o Gemini desenhou tampa amarela; a foto do anúncio tem tampa vermelha. A skill marketing:brand-review reprovou o clipe por isso.
 - Confira na peça se a marca é Sparta. O anúncio diz Sparta; a nota de 2,20 que estava no sistema era Starfer.
 - Se o Gemini aceitar foto, anexe em todos os clipes a mesma foto real da nossa chave teste.
 - Se o texto na tela sair com letra errada, gere sem texto e escreva o texto no editor.
@@ -72,7 +73,7 @@ Texto na tela: primeiro "CHAVE TESTE 10 UNIDADES", no fim "COMPRE AQUI NO ANÚNC
 
 ```text
 Vídeo vertical 9:16, realista, 8 segundos, luz natural. Produto: chave teste de fenda de 140 mm, cor prata (igual à foto anexada, se houver). Sem preço, sem logotipo ou nome de outras marcas, sem outro texto na tela.
-Cena: close de uma pessoa segurando o produto e olhando, em dúvida, para o celular.
+Cena: close de uma pessoa segurando o produto e olhando, em dúvida, para um celular genérico, sem marca.
 Narração em português do Brasil, voz masculina, tom calmo e direto: "Dúvida antes de comprar a chave teste? Veja as respostas."
 Texto na tela: "CHAVE TESTE DE FASE: TIRE SUAS DÚVIDAS"
 ```

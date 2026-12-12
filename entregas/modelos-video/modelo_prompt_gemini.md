@@ -20,8 +20,10 @@ Por isso cada vídeo tem 4 clipes de 8 s, cerca de 32 s no total. Gere um clipe 
    - Jeito rápido: cole no Gemini, em modo texto, a ficha preenchida e os clipes, com a frase: "Troque cada [CAMPO] pelo valor da ficha, sem mudar nenhuma outra palavra, e me devolva os 8 prompts."
 3. Gere um clipe por vez. Se o Gemini aceitar foto, anexe a mesma foto real do produto em todos os clipes.
 4. Junte os clipes 1, 2, 3 e 4 de cada vídeo no editor.
-5. Se o texto na tela sair com letra errada, gere o clipe sem texto e escreva o texto no editor.
-6. Antes de ir para o anúncio, o vídeo passa por uma skill e pela aprovação do Paulo.
+5. Texto na tela: o Gemini pode errar letra ou cortar palavra (no teste de 12/12 saiu "CHAVE TESTE" sem "DE FASE"). O mais seguro é gerar o clipe sem texto e escrever o texto no editor.
+6. Se o clipe tiver sobra sem fala no fim, corte essa parte no editor.
+7. [PEÇA] tem que descrever a peça REAL (cor do corpo e da tampa) e ir com a foto real anexada. No teste de 12/12, sem foto, o Gemini desenhou uma chave de tampa amarela, diferente da nossa.
+8. Antes de ir para o anúncio, o vídeo passa por uma skill e pela aprovação do Paulo.
 
 ## Nunca colocar no vídeo
 
@@ -40,7 +42,7 @@ Por isso cada vídeo tem 4 clipes de 8 s, cerca de 32 s no total. Gere um clipe 
 
 | Campo | O que pôr | De onde vem | Exemplo: chave teste |
 |---|---|---|---|
-| [PEÇA] | como a peça é, para o Gemini desenhar certo | anúncio e embalagem | chave teste de fenda de 140 mm, cor prata |
+| [PEÇA] | como a peça REAL é, com a cor do corpo e da tampa | foto real da peça | chave teste de fenda de 140 mm, corpo transparente, tampa [cor da peça real] |
 | [PRODUTO] | nome falado, com "a" ou "o" na frente | anúncio | a chave teste |
 | [NOME E MARCA] | nome e marca escrita na peça | embalagem | Chave teste Sparta |
 | [O QUE VEM] | o que vem no anúncio, para a cena | anúncio | dez chaves teste prata |
@@ -111,7 +113,7 @@ Texto na tela: primeiro "[TERMO QUANTIDADE]", no fim "COMPRE AQUI NO ANÚNCIO"
 
 ```text
 Vídeo vertical 9:16, realista, 8 segundos, luz natural. Produto: [PEÇA] (igual à foto anexada, se houver). Sem preço, sem logotipo ou nome de outras marcas, sem outro texto na tela.
-Cena: close de uma pessoa segurando o produto e olhando, em dúvida, para o celular.
+Cena: close de uma pessoa segurando o produto e olhando, em dúvida, para um celular genérico, sem marca.
 Narração em português do Brasil, voz masculina, tom calmo e direto: "Dúvida antes de comprar [PRODUTO]? Veja as respostas."
 Texto na tela: "[TERMO PRINCIPAL]: TIRE SUAS DÚVIDAS"
 ```
