@@ -1,5 +1,16 @@
 {
  "_regra": "Custo confirmado pelo Paulo vale por cima do registro automatico. Fonte: mensagem do Paulo.",
- "plafon_12w_embutir_play_6500k": {"custo": 10.30, "data": "2026-12-12", "obs": "Paulo: embutir 10,30. Nas NF so existe o codigo 28453 SOB.QD.12W (10,30 em 21/08 NF 1040274; 11,40 em 09/12 e 10/12)."},
- "plafon_12w_sobrepor_play_6500k": {"custo": 11.40, "data": "2026-12-12", "ean": "7892379008267", "obs": "Paulo: sobrepor 11,40 = NF 1072761 e 1073269 (25 un cada)."}
+ "plafon_12w_embutir_play_6500k": {
+  "custo": 10.8,
+  "data": "2026-12-12",
+  "ean": "7892379008250",
+  "obs": "Paulo 12/12: 'Blumenau e Elitek, os precos atuais sao os das etiquetas'. Etiqueta Barueri LUM.LED PLAY EMB.QD.12W 6.5K cod 28452 = 10,80 (substitui o 10,30 anterior)."
+ },
+ "plafon_12w_sobrepor_play_6500k": {
+  "custo": 11.4,
+  "data": "2026-12-12",
+  "ean": "7892379008267",
+  "obs": "Paulo: sobrepor 11,40 = NF 1072761 e 1073269 (25 un cada)."
+ },
+ "_decisao_1212": "Steck: custo = NF Martins e estoque atual; nova cotacao quando acabar. Blumenau e Elitek: custo = etiqueta Barueri 12/12 (etiquetas_barueri_1212.json)."
 }

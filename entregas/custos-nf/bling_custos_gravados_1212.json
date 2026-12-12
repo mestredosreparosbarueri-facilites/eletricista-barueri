@@ -1,0 +1,212 @@
+[
+ {
+  "acao": "PUT",
+  "link": 829566344,
+  "produto": 16734789266,
+  "nome": "MDR075 plafon 12W sob 6500K",
+  "antes": 10.3,
+  "depois": 11.4,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 829566344
+   }
+  }
+ },
+ {
+  "acao": "PUT",
+  "link": 829566592,
+  "produto": 16734788402,
+  "nome": "MDR005 painel 24W sob 6500K",
+  "antes": 22,
+  "depois": 24.3,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 829566592
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16742454209,
+  "nome": "Steck 2P 32A",
+  "antes": 0,
+  "depois": 19.91,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050864
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16742454215,
+  "nome": "Steck 2P 50A",
+  "antes": 0,
+  "depois": 19.47,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050865
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278620,
+  "nome": "Elitek ED31 1P",
+  "antes": 0,
+  "depois": 6.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050866
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278634,
+  "nome": "Elitek ED31 1P",
+  "antes": 0,
+  "depois": 6.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050867
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278641,
+  "nome": "Elitek ED31 1P",
+  "antes": 0,
+  "depois": 6.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050868
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278658,
+  "nome": "Elitek ED31 1P",
+  "antes": 0,
+  "depois": 6.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050869
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278666,
+  "nome": "Elitek ED31 1P 40/50/63",
+  "antes": 0,
+  "depois": 7.2,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050870
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278672,
+  "nome": "Elitek ED31 1P 40/50/63",
+  "antes": 0,
+  "depois": 7.2,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050871
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278677,
+  "nome": "Elitek ED31 1P 40/50/63",
+  "antes": 0,
+  "depois": 7.2,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050872
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278729,
+  "nome": "Elitek ED32 2P 16A",
+  "antes": 0,
+  "depois": 22.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050874
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278770,
+  "nome": "Elitek ED32 2P 20A",
+  "antes": 0,
+  "depois": 22.7,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050876
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16743278807,
+  "nome": "Elitek ED32 2P 50A",
+  "antes": 0,
+  "depois": 24.2,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050879
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16744611683,
+  "nome": "PLAY24E65",
+  "antes": 0,
+  "depois": 21.4,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050884
+   }
+  }
+ },
+ {
+  "acao": "POST",
+  "produto": 16744611706,
+  "nome": "PLAY18S65",
+  "antes": 0,
+  "depois": 16.3,
+  "ok": true,
+  "resp": {
+   "data": {
+    "id": 833050885
+   }
+  }
+ }
+]
