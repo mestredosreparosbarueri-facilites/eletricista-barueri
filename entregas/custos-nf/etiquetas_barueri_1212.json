@@ -1,0 +1,591 @@
+[
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 06A C 3KA",
+  "ean": "7893401194705",
+  "etiqueta": 71.2,
+  "vigencia": "20/10/26",
+  "foto": "foto_01.jpg",
+  "nf": 23.28,
+  "nf_num": "5832529",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 6A Curva C 3kA T",
+    23.28,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.1P 20A C 3KA",
+  "ean": "7893401194590",
+  "etiqueta": 8.2,
+  "vigencia": "27/11/26",
+  "foto": "foto_02.jpg",
+  "nf": 6.99,
+  "nf_num": "3055276",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Monopolar Steck 20A Curva C 3k",
+    6.99,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.1P 25A C 3KA",
+  "ean": "7893401194606",
+  "etiqueta": 8.2,
+  "vigencia": "27/11/26",
+  "foto": "foto_03.jpg",
+  "nf": 6.99,
+  "nf_num": "3055276",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Monopolar Steck 25A Curva C 3k",
+    6.99,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.1P 40A C 3KA",
+  "ean": "7893401194620",
+  "etiqueta": 9.6,
+  "vigencia": "27/11/26",
+  "foto": "foto_04.jpg",
+  "nf": 8.31,
+  "nf_num": "3055276",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Monopolar Steck 40A Curva C 3k",
+    8.31,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 16A C 3KA",
+  "ean": "7893401194712",
+  "etiqueta": 30.5,
+  "vigencia": "27/11/26",
+  "foto": "foto_05.jpg",
+  "nf": 19.91,
+  "nf_num": "5832529",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 16A Curva C 3kA ",
+    19.91,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 20A C 3KA",
+  "ean": "7893401194729",
+  "etiqueta": 30.5,
+  "vigencia": "27/11/26",
+  "foto": "foto_06.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 20A Curva C 3kA ",
+    19.91,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 25A C 3KA",
+  "ean": "7893401198277",
+  "etiqueta": 30.5,
+  "vigencia": "27/11/26",
+  "foto": "foto_07.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 50A C 3KA",
+  "ean": "7893401194750",
+  "etiqueta": 34.2,
+  "vigencia": "27/11/26",
+  "foto": "foto_08.jpg",
+  "nf": 19.47,
+  "nf_num": "5832529",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 50A Curva C 3kA ",
+    34.2,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 32A C 3KA",
+  "ean": "7893401194736",
+  "etiqueta": 30.5,
+  "vigencia": "27/11/26",
+  "foto": "foto_09.jpg",
+  "nf": 19.91,
+  "nf_num": "5832529",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 32A Curva C 3kA ",
+    30.5,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR STECK DIN.2P 40A C 3KA",
+  "ean": "7893401194743",
+  "etiqueta": 34.2,
+  "vigencia": "27/11/26",
+  "foto": "foto_10.jpg",
+  "nf": 19.47,
+  "nf_num": "5832529",
+  "nf_forn": "MARTINS",
+  "fp": [
+   [
+    "Disjuntor Bipolar Steck 40A Curva C 3kA ",
+    19.47,
+    300
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 10A CURVA C 3KA",
+  "ean": "7898641157978",
+  "etiqueta": 6.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_11.jpg",
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 10A curv",
+    7.99,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 20A CURVA C 3KA",
+  "ean": "7898641157992",
+  "etiqueta": 6.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_12.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 20A curv",
+    7.99,
+    15.0
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 25A CURVA C 3KA",
+  "ean": "7898641158005",
+  "etiqueta": 6.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_13.jpg",
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 25A curv",
+    7.99,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED061.1P 70A CURV.C 10KA",
+  "ean": "7898641152461",
+  "etiqueta": 13.1,
+  "vigencia": "18/09/25",
+  "foto": "foto_14.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 63A CURVA C 3KA",
+  "ean": "7898641158043",
+  "etiqueta": 7.2,
+  "vigencia": "29/05/25",
+  "foto": "foto_15.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 63A curv",
+    7.99,
+    15.0
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 50A CURVA C 3KA",
+  "ean": "7898641158036",
+  "etiqueta": 7.2,
+  "vigencia": "29/05/25",
+  "foto": "foto_16.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 50A curv",
+    7.99,
+    15.0
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 40A CURVA C 3KA",
+  "ean": "7898641158029",
+  "etiqueta": 7.2,
+  "vigencia": "29/05/25",
+  "foto": "foto_17.jpg",
+  "nf": 7.2,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 40A curv",
+    7.99,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED31.1P 32A CURVA C 3KA",
+  "ean": "7898641158012",
+  "etiqueta": 6.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_18.jpg",
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor monopolar Elitek ED31 32A curv",
+    7.99,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 10A CURVA C 3KA",
+  "ean": "7898641158081",
+  "etiqueta": 22.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_19.jpg",
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 10A curva ",
+    22,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 16A CURVA C 3KA",
+  "ean": "7898641158098",
+  "etiqueta": 22.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_20.jpg",
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 16A curva ",
+    22,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 20A CURVA C 3KA",
+  "ean": "7898641158104",
+  "etiqueta": 22.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_21.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 20A curva ",
+    22,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 25A CURVA C 3KA",
+  "ean": "7898641158111",
+  "etiqueta": 22.7,
+  "vigencia": "29/05/25",
+  "foto": "foto_22.jpg",
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 25A curva ",
+    22,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 50A CURVA C 3KA",
+  "ean": "7898641158142",
+  "etiqueta": 24.2,
+  "vigencia": "29/05/25",
+  "foto": "foto_23.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 50A curva ",
+    25.0,
+    15.0
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED32.2P 40A CURVA C 3KA",
+  "ean": "7898641158135",
+  "etiqueta": 24.2,
+  "vigencia": "29/05/25",
+  "foto": "foto_24.jpg",
+  "nf": 24.2,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": [
+   [
+    "Disjuntor bipolar Elitek ED32 40A curva ",
+    22,
+    15
+   ]
+  ]
+ },
+ {
+  "desc": "DISJUNTOR ED103.3P.125A CURV.C 10KA",
+  "ean": "7898641150351",
+  "etiqueta": 128.9,
+  "vigencia": "18/09/25",
+  "foto": "foto_25.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ELITEK ED102.2P.100A 10KA",
+  "ean": "7898641150214",
+  "etiqueta": 76.4,
+  "vigencia": "26/12/25",
+  "foto": "foto_26.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED102.2P 125A CURV.C 10KA",
+  "ean": "7898641150221",
+  "etiqueta": 76.4,
+  "vigencia": "18/09/25",
+  "foto": "foto_27.jpg",
+  "nf": 76.4,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED102.2P 80A CURV.C 10KA",
+  "ean": "7898641150207",
+  "etiqueta": 76.4,
+  "vigencia": "18/09/25",
+  "foto": "foto_28.jpg",
+  "nf": 76.4,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED063.3P 70A CURV.C 10KA",
+  "ean": "7898641150320",
+  "etiqueta": 53.6,
+  "vigencia": "18/09/25",
+  "foto": "foto_29.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED33.3P 63A CURVA C 3KA",
+  "ean": "7898641158265",
+  "etiqueta": 37.4,
+  "vigencia": "29/05/25",
+  "foto": "foto_30.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED33.3P 50A CURVA C 3KA",
+  "ean": "7898641158258",
+  "etiqueta": 37.4,
+  "vigencia": "29/05/25",
+  "foto": "foto_31.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED33.3P 40A CURVA C 3KA",
+  "ean": "7898641158241",
+  "etiqueta": 37.4,
+  "vigencia": "29/05/25",
+  "foto": "foto_32.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "DISJUNTOR ED33.3P 32A CURVA C 3KA",
+  "ean": "7898641158234",
+  "etiqueta": 34.9,
+  "vigencia": "29/05/25",
+  "foto": "foto_33.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "LUM.LED PLAY EMB.QD.12W 6,5K BCA",
+  "ean": "7892379008250",
+  "etiqueta": 10.8,
+  "vigencia": "02/09/26",
+  "foto": "foto_34.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": null
+ },
+ {
+  "desc": "LUM.LED PLAY SOB.QD.12W 6,5K BCA",
+  "ean": "7892379008267",
+  "etiqueta": 11.4,
+  "vigencia": "02/09/26",
+  "foto": "foto_35.jpg",
+  "nf": 11.4,
+  "nf_num": "1073269",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "LUM.LED PLAY SOB.QD.24W 6,5K BCA",
+  "ean": "7899269593100",
+  "etiqueta": 24.3,
+  "vigencia": "02/09/26",
+  "foto": "foto_36.jpg",
+  "nf": 22.0,
+  "nf_num": "1040274",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "LUM.LED PLAY EMB.QD.24W 6,5K BCA",
+  "ean": "7899269593087",
+  "etiqueta": 21.4,
+  "vigencia": "02/09/26",
+  "foto": "foto_37.jpg",
+  "nf": 21.4,
+  "nf_num": "1060392",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "LUM.LED PLAY SOB.QD.18W 6,5K BCA",
+  "ean": "7899269593094",
+  "etiqueta": 16.3,
+  "vigencia": "02/09/26",
+  "foto": "foto_38.jpg",
+  "nf": null,
+  "nf_num": null,
+  "nf_forn": null,
+  "fp": [
+   [
+    "Painel Led Play Sobrepor 18W 6500K 21x21",
+    14.6,
+    1000.0
+   ]
+  ]
+ },
+ {
+  "desc": "LUM.LED PLAY EMB.QD.18W 6,5K BCA",
+  "ean": "7899269593070",
+  "etiqueta": 14.6,
+  "vigencia": "02/09/26",
+  "foto": "foto_39.jpg",
+  "nf": 14.6,
+  "nf_num": "1055379",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "SPOT LED EMB RD BR.BLUMENAU 6W 3,0K",
+  "ean": "7899269526641",
+  "etiqueta": 6.45,
+  "vigencia": "02/09/26",
+  "foto": "foto_42.jpg",
+  "nf": 6.45,
+  "nf_num": "1067663",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ },
+ {
+  "desc": "SPOT LED EMB RD BR.BLUMENAU 8W 6,5K",
+  "ean": "7899269539672",
+  "etiqueta": 9.95,
+  "vigencia": "02/09/26",
+  "foto": "foto_43.jpg",
+  "nf": 9.95,
+  "nf_num": "1067663",
+  "nf_forn": "BARUERI ATACADISTA",
+  "fp": null
+ }
+]
