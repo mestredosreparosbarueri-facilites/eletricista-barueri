@@ -1,0 +1,215 @@
+[
+ {
+  "id": "MLB5634676291",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
+  "status": "gerado",
+  "pares": 2,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
+   [
+    "Qual amperagem devo usar?",
+    "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+    "novo"
+   ],
+   [
+    "Serve em trilho DIN?",
+    "Sim.",
+    "novo"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, produto novo, original, com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8102798902",
+  "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": true,
+  "texto": [
+   [
+    "A bucha serve para gesso ou drywall?",
+    "Não. É bucha de expansão. Para drywall, use bucha própria.",
+    "novo"
+   ],
+   [
+    "Quantas peças vêm?",
+    "100 buchas e 100 parafusos.",
+    "repete foto de 10/12"
+   ],
+   [
+    "Qual a medida do parafuso?",
+    "4,0 mm de diâmetro por 35 mm de comprimento.",
+    "repete foto de 10/12"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim. Produto novo, com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB7790791294",
+  "titulo": "Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker",
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
+   [
+    "Quantas pilhas vêm?",
+    "4 pilhas.",
+    "novo"
+   ],
+   [
+    "É AA ou AAA?",
+    "AAA, a pilha palito fina.",
+    "novo"
+   ],
+   [
+    "É recarregável?",
+    "Não. É alcalina, de uso único.",
+    "novo"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5372360149",
+  "titulo": "Conjunto 4x2 Interruptor Paralelo + Tomada 10a Radial Pollar",
+  "status": "gerado",
+  "pares": 2,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": true,
+  "texto": [
+   [
+    "O que é interruptor paralelo?",
+    "É o que liga e desliga a mesma lâmpada de dois pontos. Para isso, são usados dois interruptores paralelos.",
+    "novo"
+   ],
+   [
+    "Serve na caixa 4x2?",
+    "Sim, é no padrão 4x2.",
+    "repete foto de 10/12"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5372208763",
+  "titulo": "Bateria Black & Decker High Ultra Alkaline - 9v 6lr61",
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
+   [
+    "Quantas baterias vêm?",
+    "1 unidade.",
+    "novo"
+   ],
+   [
+    "É recarregável?",
+    "Não. É alcalina, de uso único.",
+    "novo"
+   ],
+   [
+    "Serve no meu aparelho?",
+    "Serve em aparelhos que usam bateria 9 V (código 6LR61). Confira no compartimento do seu aparelho.",
+    "novo"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5372144435",
+  "titulo": "Painel Led De Sobrepor Quadrado 12w Branco Frio Para Teto 127/220v Branco",
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
+   [
+    "Precisa de recorte no gesso?",
+    "Não, é de sobrepor: fixa por fora, no teto ou na parede.",
+    "novo"
+   ],
+   [
+    "Serve em 127 V e 220 V?",
+    "Sim, é bivolt.",
+    "novo"
+   ],
+   [
+    "Qual o tamanho?",
+    "16,1 x 16,1 cm.",
+    "novo"
+   ]
+  ],
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5372106907",
+  "titulo": "Luminária Led Painel 24w Quadrado Parede Luz Amarela Branco",
+  "status": "pulado",
+  "motivo": "menos de 2 respostas válidas no FAQ",
+  "fora": [
+   [
+    "Qual a voltagem?",
+    "Confira a voltagem com a gente pelas perguntas do anúncio antes de comprar.",
+    "não responde a pergunta"
+   ],
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ },
+ {
+  "id": "MLB7797132200",
+  "titulo": "Estilete Profissional Emborrachado 18mm Trava - 1 Lâmina",
+  "status": "pulado",
+  "motivo": "nada novo: as fotos de 10/12 já mostram essas respostas",
+  "fora": [
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+   ]
+  ]
+ }
+]
