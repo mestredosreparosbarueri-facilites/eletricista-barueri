@@ -1,0 +1,123 @@
+[
+ {
+  "ean": "7893401194750",
+  "fp_id": "6b0d76560ca89bc941c29526",
+  "fp_nome": "Disjuntor Bipolar Steck 50A Curva C 3kA Trilho DIN",
+  "fp_custo": 34.2,
+  "custo_nf": 19.47,
+  "nf": "5832529",
+  "data": "2026-11-24",
+  "forn": "MARTINS",
+  "regra": "lote_maior (ultima foi compra avulsa de 2)"
+ },
+ {
+  "ean": "7893401194736",
+  "fp_id": "6b0d76560ca89bc941c29525",
+  "fp_nome": "Disjuntor Bipolar Steck 32A Curva C 3kA Trilho DIN",
+  "fp_custo": 30.5,
+  "custo_nf": 19.91,
+  "nf": "5832529",
+  "data": "2026-11-24",
+  "forn": "MARTINS",
+  "regra": "lote_maior (ultima foi compra avulsa de 1)"
+ },
+ {
+  "ean": "7898195645013",
+  "fp_id": "6a9719e1654c20ecb048dae5",
+  "fp_nome": "Tomada sistema X sobrepor 10A Radial",
+  "fp_custo": 4.65,
+  "custo_nf": 6.5,
+  "nf": "1064948",
+  "data": "2026-11-12",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7891040364183",
+  "fp_id": "6ac2b479614b2dd47995c744",
+  "fp_nome": "Fita dupla face 3m vhb rolo 12m",
+  "fp_custo": 13.9,
+  "custo_nf": 11.4,
+  "nf": "1071177",
+  "data": "2026-12-03",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7894061002065",
+  "fp_id": "6af608bac2dba7bdc7c8112e",
+  "fp_nome": "Sifão copo Luconi sanfonado universal com anel PVC",
+  "fp_custo": 8.9,
+  "custo_nf": 11.2,
+  "nf": "1072761",
+  "data": "2026-12-09",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898641158012",
+  "fp_id": "6ac2a0c4f7045d7ed5cc7c87",
+  "fp_nome": "Disjuntor monopolar Elitek ED31 32A curva C 3kA",
+  "fp_custo": 7.99,
+  "custo_nf": 6.7,
+  "nf": "1040274",
+  "data": "2026-08-21",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898641158005",
+  "fp_id": "6ac2a07333a7a7fca1160308",
+  "fp_nome": "Disjuntor monopolar Elitek ED31 25A curva C 3kA",
+  "fp_custo": 7.99,
+  "custo_nf": 6.7,
+  "nf": "1040274",
+  "data": "2026-08-21",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898641157978",
+  "fp_id": "6ac2a09a64483ae2becd33df",
+  "fp_nome": "Disjuntor monopolar Elitek ED31 10A curva C 3kA",
+  "fp_custo": 7.99,
+  "custo_nf": 6.7,
+  "nf": "1040274",
+  "data": "2026-08-21",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898638308628",
+  "fp_id": "6ac2b30dc3258454091844a0",
+  "fp_nome": "Estilete ranger",
+  "fp_custo": 2.8,
+  "custo_nf": 3.2,
+  "nf": "1055379",
+  "data": "2026-10-13",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898641158029",
+  "fp_id": "6ac2a042af047038de573a6b",
+  "fp_nome": "Disjuntor monopolar Elitek ED31 40A curva C 3kA",
+  "fp_custo": 7.99,
+  "custo_nf": 7.2,
+  "nf": "1040274",
+  "data": "2026-08-21",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ },
+ {
+  "ean": "7898641158135",
+  "fp_id": "6ac29f954003ebf74957b5e8",
+  "fp_nome": "Disjuntor bipolar Elitek ED32 40A curva C 3kA",
+  "fp_custo": 22,
+  "custo_nf": 24.2,
+  "nf": "1040274",
+  "data": "2026-08-21",
+  "forn": "BARUERI ATACADISTA",
+  "regra": "ultima_nf"
+ }
+]
