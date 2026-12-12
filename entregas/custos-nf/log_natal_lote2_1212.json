@@ -1,0 +1,92 @@
+[
+ {
+  "id": "MLB5556462627",
+  "sku": "MDR031",
+  "preco_base": 22.15,
+  "deal_price": 20.78,
+  "lucro_unit": -0.04,
+  "margem": -0.4,
+  "custo": 10.0,
+  "natal_min": 4.43,
+  "natal_max": 20.78,
+  "desfazer": "DELETE /seller-promotions/items/MLB5556462627?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 20.78
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5549935975",
+  "sku": "MDR058",
+  "preco_base": 115.72,
+  "deal_price": 108.74,
+  "lucro_unit": -0.12,
+  "margem": -0.2,
+  "custo": 76.4,
+  "natal_min": 23.15,
+  "natal_max": 108.74,
+  "desfazer": "DELETE /seller-promotions/items/MLB5549935975?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 108.74
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5679175519",
+  "sku": "MDR9078",
+  "preco_base": 22.28,
+  "deal_price": 20.78,
+  "lucro_unit": -0.14,
+  "margem": -1.4,
+  "custo": 10.1,
+  "natal_min": 4.46,
+  "natal_max": 20.78,
+  "desfazer": "DELETE /seller-promotions/items/MLB5679175519?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 20.78
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5551044139",
+  "sku": "MDR035",
+  "preco_base": 41.99,
+  "deal_price": 39.89,
+  "lucro_unit": 3.1,
+  "margem": 13.6,
+  "custo": 22.9,
+  "natal_min": 11.78,
+  "natal_max": 39.89,
+  "desfazer": "DELETE /seller-promotions/items/MLB5551044139?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 39.89
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7790840900",
+  "sku": "MDR004",
+  "preco_base": 24.81,
+  "deal_price": 23.34,
+  "lucro_unit": 0.01,
+  "margem": 0.1,
+  "custo": 12.0,
+  "natal_min": 4.97,
+  "natal_max": 23.56,
+  "desfazer": "DELETE /seller-promotions/items/MLB7790840900?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 23.34
+  },
+  "ok": true
+ }
+]

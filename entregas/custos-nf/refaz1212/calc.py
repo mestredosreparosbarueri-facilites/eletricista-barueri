@@ -44,7 +44,7 @@ def frete(iid, p, fg):
     return FR[k]
 
 BOUNDS = [12.51, 19.00, 49.00, 79.00, 100.00, 120.00, 150.00, 200.00, 300.00, 500.00, 1000.00, 5000.00, 100000.00]
-PISO = 12.99   # regra do Paulo de 28/11 (agente-comercial.md): piso de R$ 12,99
+PISO = 12.51   # Paulo 12/12/2026: piso R$ 12,51 (API: tarifa fixa 0 a partir de 12,51); antes 12,99 (regra de 28/11)
 
 def conta(p, C, iid, lt, cat, fg):
     fgx = bool(fg or p >= 79)          # a partir de R$ 79 o frete gratis e obrigatorio
