@@ -374,6 +374,27 @@
    "WITH_INTERCHANGEABLE_TIP=Não",
    "WITH_MAGNETIC_TIP=Não"
   ],
+  "MLB5556546475": [
+   "Alicate Universal Emtop Universal",
+   "BRAND=Emtop",
+   "COLOR=Azul e Vermelho",
+   "HANDLE_MATERIALS=Borracha",
+   "HEAD_MATERIAL=Aço",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=8 \"",
+   "MAX_SUPPORTED_VOLTAGE=1000V",
+   "MODEL=Universal",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=23 cm",
+   "SELLER_PACKAGE_LENGTH=3 cm",
+   "SELLER_PACKAGE_WEIGHT=448 g",
+   "SELLER_PACKAGE_WIDTH=11 cm",
+   "SELLER_SKU=MDR017",
+   "UNITS_PER_PACK=1",
+   "WITH_ERGONOMIC_HANDLE=Sim",
+   "WITH_NON_SLIP_HANDLE=Sim",
+   "WITH_THERMAL_INSULATION=Sim"
+  ],
   "MLB8042703000": [
    "Adaptador De Tomada Luster 3 Pinos 3 Saídas 10a Unidade",
    "BRAND=Luster",
@@ -4286,6 +4307,24 @@
    "titulo": "Jogo De Chave De Fenda E Phillips Eda 7pz 6 Peças",
    "pergunta": "Quantas chaves vêm?",
    "resposta": "6 chaves, com pontas fenda e Phillips.",
+   "repete_1012": true,
+   "alertas": []
+  },
+  {
+   "id": "MLB5556546475",
+   "titulo": "Alicate Universal Emtop Universal",
+   "pergunta": "O cabo é isolado?",
+   "resposta": "Sim, isolado para até 1000 V.",
+   "repete_1012": false,
+   "alertas": [
+    "alegação: isolad"
+   ]
+  },
+  {
+   "id": "MLB5556546475",
+   "titulo": "Alicate Universal Emtop Universal",
+   "pergunta": "Qual o tamanho?",
+   "resposta": "8 polegadas.",
    "repete_1012": true,
    "alertas": []
   },

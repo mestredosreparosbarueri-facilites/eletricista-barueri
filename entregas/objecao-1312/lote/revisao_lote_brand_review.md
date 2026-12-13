@@ -79,6 +79,6 @@ Observação fora da imagem (não mexi): os 4 anúncios de prego têm o mesmo t�
 2. **Kit H1:** a 3ª foto publicada diz "Saída para DN 38, 40, 48, 50"; não há fonte para essas medidas.
 3. **Painéis de embutir 18 W e 24 W:** medida do corte no forro.
 4. **Luminária 24 W MLB5372106907:** voltagem.
-5. **Alicates Emtop:** as notas de compra dizem "ALIC PVC UNIVERSAL EMTOP 8" (NF 1049854) e "ALIC CORTE LAT.PVC 6 EMTOP" (NF 1071177), sem 1000 V.
-   - O universal MLB5556546475 tem MAX_SUPPORTED_VOLTAGE=1000V na ficha.
-   - O de corte MLB7991620812 (pausado) diz "Isolado 1000v" no título, e o pedido 2000019992572604 é dele.
+5. **Alicates Emtop:** resolvido em 13/12. O Paulo confirmou: "a embalagem está 1000v".
+   - A resposta "O cabo é isolado? Sim, isolado para até 1000 V." voltou no alicate universal MLB5556546475, que foi publicado (166º anúncio).
+   - Ficha e título dos alicates não mudam.

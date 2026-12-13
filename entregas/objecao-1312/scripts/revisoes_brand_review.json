@@ -59,11 +59,6 @@
    "motivo": "cita embalagem não conferida"
   },
   {
-   "r": "isolado para até 1000 V",
-   "novo": null,
-   "motivo": "segurança elétrica: aguarda o Paulo conferir na embalagem"
-  },
-  {
    "r": ", conforme a etiqueta( da caixa)? (Newfix|Jomarca)",
    "sub": "",
    "motivo": "referência à etiqueta tirada; medida/rosca estão no título"
@@ -130,5 +125,6 @@
    "Fita dupla face 3M VHB transparente, 12 mm x 5 m."
   ]
  },
- "_fonte_1312c": "13/12: marketing:brand-review com fonte nova (fotos publicadas dos kits H1/H2, NF 1064948 e 1071177, ficha UNITS_PER_PACK)"
+ "_fonte_1312c": "13/12: marketing:brand-review com fonte nova (fotos publicadas dos kits H1/H2, NF 1064948 e 1071177, ficha UNITS_PER_PACK)",
+ "_fonte_1312d": "13/12: Paulo confirmou \"a embalagem está 1000v\" (alicates Emtop); a regra que segurava \"isolado para até 1000 V\" saiu"
 }

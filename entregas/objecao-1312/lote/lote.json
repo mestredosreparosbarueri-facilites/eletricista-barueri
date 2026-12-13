@@ -571,14 +571,23 @@
  {
   "id": "MLB5556546475",
   "titulo": "Alicate Universal Emtop Universal",
-  "status": "pulado",
-  "motivo": "menos de 2 respostas válidas no FAQ",
-  "fora": [
+  "status": "gerado",
+  "pares": 2,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": true,
+  "texto": [
    [
     "O cabo é isolado?",
     "Sim, isolado para até 1000 V.",
-    "revisão (brand-review): segurança elétrica: aguarda o Paulo conferir na embalagem"
+    "novo"
    ],
+   [
+    "Qual o tamanho?",
+    "8 polegadas.",
+    "repete foto de 10/12"
+   ]
+  ],
+  "fora": [
    [
     "Vem com nota fiscal?",
     "Sim, todo pedido sai com nota fiscal.",
