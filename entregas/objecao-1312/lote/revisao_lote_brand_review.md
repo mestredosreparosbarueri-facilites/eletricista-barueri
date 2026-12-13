@@ -64,7 +64,7 @@ Observação fora da imagem (não mexi): os 4 anúncios de prego têm o mesmo t�
 ## Precisa do Paulo (confere na caixa ou na embalagem)
 1. **Kits sifão H1 (MLB5688149061) e H2 (MLB5688149685):** as 3 chaves vão na caixa? Os nossos registros dizem que sim, mas a ficha não confirma:
    - criação do kit (`entregas/combos-1112/H1` e `H2`): "jogo de 3 chaves";
-   - custo por nota: 3 chaves do saldão a R$ 0,99 cada, NF 1071177 de 03/12.
+   - mapa de custo (`refaz1212/match3.py`): "3 chaves 2,97 têm nota" nos 2 kits. O número da NF não está escrito ali.
 
    Se o Paulo confirmar, a resposta volta nos 2 kits. No H1 falta ainda: serve para quais tubos?
 2. **Kit nível MLB5688134881:** quantas buchas e parafusos vêm? A fita é a 3M VHB 4910 de 12 mm x 5 m?
