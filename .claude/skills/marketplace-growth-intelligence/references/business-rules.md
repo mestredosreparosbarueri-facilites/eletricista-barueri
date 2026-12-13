@@ -27,6 +27,8 @@ Todo custo deve carregar status `CONFIRMADO` ou `PROVISÓRIO`, fonte e data de c
 Custo de kit nunca pode ser tratado como unitário. Custo do kit = soma de (quantidade de cada componente × custo unitário confirmado), mais custos adicionais aplicáveis.
 
 ## 3. Mercado Livre — regra-base fornecida
+
+**PRIORIDADE (Paulo, 13/12/2026): a margem é sempre sobre mercadoria + imposto + embalagem/etiqueta.** "A margem tem que ser sempre sobre a mercadoria + impostos + embalagem e etiqueta, taxas das plataformas não interessa". Margem = MC ÷ (custo_produto + Simples + embalagem_etiqueta), não MC ÷ preço. Comissão, tarifa fixa e frete entram no MC, mas não na base. Preço para a margem m: P = ((C + 0,65) × (1 + m) + frete + tarifa_fixa) ÷ (1 − %comissão − 4% × (1 + m)). As fórmulas de MC/P abaixo ficam só como histórico.
 Margem em reais:
 `MC = preço - custo_produto - Simples - comissão_ML - custo_fixo - embalagem_etiqueta - frete_vendedor - outros_custos_variáveis`
 

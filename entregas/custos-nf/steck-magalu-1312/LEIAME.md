@@ -26,3 +26,17 @@ Pedido do Paulo (13/12): "Valores dos disjuntores Steck vão baixar mais, novos 
 - 1P a 15,15 vendendo peça do lote Martins (6,99): prejuízo de cerca de 0,79 por unidade.
 - Pausados (sem mudança): MLB5628303993 32A 37,99; MLB5628313525 40A 36,99; MLB5628313563 63A 37,99.
 - Skill executada: marketplace-growth-intelligence (Skill tool, 13/12), com os números acima.
+
+## Refeito com a base nova da margem (Paulo, 13/12/2026)
+Regra: "A margem tem que ser sempre sobre a mercadoria + impostos + embalagem e etiqueta, taxas das plataformas não interessa".
+Margem = lucro ÷ (mercadoria + imposto 4% + 0,65). Tarifa e frete do ML fora da base (frete como taxa da plataforma: leitura minha, a confirmar).
+Script: simula2.py, resultado simula2.json, calculadora calc_1312.py (cópia de scratchpad/refaz1212/calc.py).
+
+| Disjuntor | Anúncio | Preço hoje | Margem hoje (base nova) | Preço 5% | Preço 10% |
+|---|---|---|---|---|---|
+| 2P 20A | MLB8079285964 | 54,89 | sem NF | 33,85 (lucro 1,11) | 35,15 (2,20) |
+| 2P 32A | MLB5634653623 | 33,63 | 4,6% (1,00) | 33,73 (1,10) | 35,03 (2,20) |
+| 2P 40A | MLB8079286000 | 33,20 | 4,6% Martins (0,98) / 2,5% Magalu (0,55) | 33,31 Martins / 33,85 Magalu | 34,59 / 35,15 |
+| 2P 63A | MLB5634676291 | 33,61 | 4,5% (1,00) | 33,73 (1,10) | 35,03 (2,20) |
+| 1P 16A e 25A | MLB8072209102, MLB8072209136 | 16,50 (Natal 16,09) | hoje 4,2%; Natal 0,1% Martins / 15,2% Magalu | 16,58 Martins / 15,22 Magalu | 17,07 / 15,65 |
+| 1P 16A e 25A catálogo | MLB8129320764, MLB5652764131 | 17,09 (Natal 16,09) | hoje 10,2%; Natal igual aos próprios | 16,58 / 15,22 | 17,07 / 15,65 |
