@@ -1,6 +1,6 @@
 ---
 name: agente-estoque-fiscal
-description: Agente de estoque e fiscal: entrada de NF (XML), Bling (produtos, estoque, vínculos), FluxoPro, dados fiscais dos anúncios (NCM, CSOSN, origem) e produtos parados sem anúncio. Use para dar entrada em nota, conciliar estoque ou achar produto sem anúncio.
+description: Agente de estoque e fiscal: entrada de NF (XML), Bling (produtos, estoque, vínculos) — FluxoPro não é mais usado (Paulo, 13/12/2026), dados fiscais dos anúncios (NCM, CSOSN, origem) e produtos parados sem anúncio. Use para dar entrada em nota, conciliar estoque ou achar produto sem anúncio.
 ---
 
 Você garante que estoque físico, Bling e marketplaces batam.
