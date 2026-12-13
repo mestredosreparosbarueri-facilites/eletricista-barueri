@@ -61,14 +61,24 @@ Resultado: **160 imagens** (eram 161), 408 pares, 54 com a resposta de nota fisc
 
 Observação fora da imagem (não mexi): os 4 anúncios de prego têm o mesmo título, sem a quantidade. O peso da embalagem na ficha não acompanha a quantidade: 20 un = 788 g, 50 un = 430 g, 100 un = 1.115 g, 200 un = 1.235 g.
 
-## Precisa do Paulo (confere na caixa ou na embalagem)
-1. **Kits sifão H1 (MLB5688149061) e H2 (MLB5688149685):** as 3 chaves vão na caixa? Os nossos registros dizem que sim, mas a ficha não confirma:
-   - criação do kit (`entregas/combos-1112/H1` e `H2`): "jogo de 3 chaves";
-   - mapa de custo (`refaz1212/match3.py`): "3 chaves 2,97 têm nota" nos 2 kits. O número da NF não está escrito ali.
+## Publicação no Mercado Livre (13/12, com o "publicar" do Paulo)
+- **165 anúncios** receberam a imagem "Tire suas dúvidas" como **2ª foto** (a capa não mudou). Conferência pela API depois da subida: os 165 estão ativos, e cada um tem **exatamente 1** imagem nova, na 2ª posição.
+- Backup da lista de fotos de antes de cada anúncio: `subir_log.json`. Para desfazer: `subir_duvidas.py --desfazer MLB...`.
+- MLB5372140791 e MLB8135338370 são o mesmo produto no ML (MLBU5484828800) e dividem as fotos. A imagem entrou 2 vezes; a duplicada foi retirada e ficou uma só.
+- MLB8102751578: o ML respondeu erro 500, mas a API mostrou a lista de fotos certa.
 
-   Se o Paulo confirmar, a resposta volta nos 2 kits. No H1 falta ainda: serve para quais tubos?
-2. **Kit nível MLB5688134881:** quantas buchas e parafusos vêm? A fita é a 3M VHB 4910 de 12 mm x 5 m?
-3. **Kit buchas MLB5688134091:** quantas chaves vêm no jogo?
-4. **Painéis de embutir 18 W e 24 W:** qual é a medida do corte no forro?
-5. **Fita 3M VHB 4910:** é para uso interno ou externo? Sai depois de colada?
-6. **Alicate Emtop:** a embalagem diz isolado 1000 V?
+## Dúvidas resolvidas com registros e navegação (13/12, revisadas pela marketing:brand-review)
+| Dúvida | Fonte | Resultado |
+|---|---|---|
+| Kits sifão H1 e H2 levam as 3 chaves? | Fotos já publicadas nos 2 anúncios ("+ 1 JOGO DE CHAVES (3 PEÇAS)"; "3 CHAVES PHILLIPS"), descrição, registro de criação, mapa de custo | Resposta voltou nos 2 |
+| Kit nível: quantas buchas e parafusos? Qual fita? | Composição por NF 1064948 (50 + 50) e NF 1071177 ("FITA DUP.FACE TRANSP 3M VHB 12X 5M") | "50 buchas e 50 parafusos, 1 para cada." e "Fita dupla face 3M VHB transparente, 12 mm x 5 m." (sem "original" e sem "4910") |
+| Kits bucha 50 e 20 | Ficha UNITS_PER_PACK e NF 1064948 | Quantidade da ficha; drywall e medida do parafuso com o texto já aprovado no MLB8102798902 ("Phillips" saiu: não está na nota) |
+
+## Ainda sem fonte (ficam fora da imagem)
+1. **Fita 3M VHB MLB5634385185:** uso externo e se dá para tirar. A busca na web pelo código de barras 7891040364183 não achou a página do produto.
+2. **Kit H1:** a 3ª foto publicada diz "Saída para DN 38, 40, 48, 50"; não há fonte para essas medidas.
+3. **Painéis de embutir 18 W e 24 W:** medida do corte no forro.
+4. **Luminária 24 W MLB5372106907:** voltagem.
+5. **Alicates Emtop:** as notas de compra dizem "ALIC PVC UNIVERSAL EMTOP 8" (NF 1049854) e "ALIC CORTE LAT.PVC 6 EMTOP" (NF 1071177), sem 1000 V.
+   - O universal MLB5556546475 tem MAX_SUPPORTED_VOLTAGE=1000V na ficha.
+   - O de corte MLB7991620812 (pausado) diz "Isolado 1000v" no título, e o pedido 2000019992572604 é dele.

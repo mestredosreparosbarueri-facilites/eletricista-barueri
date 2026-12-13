@@ -3625,19 +3625,28 @@
  {
   "id": "MLB8102751578",
   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
-  "status": "pulado",
-  "motivo": "menos de 2 respostas válidas no FAQ",
-  "fora": [
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": true,
+  "texto": [
+   [
+    "A bucha serve para gesso ou drywall?",
+    "Não. É bucha de expansão. Para drywall, use bucha própria.",
+    "novo"
+   ],
    [
     "Quantas peças vêm?",
     "50 buchas e 50 parafusos.",
-    "revisão (brand-review): quantidade sem fonte; aguarda o Paulo"
+    "repete foto de 10/12"
    ],
    [
-    "A bucha serve para gesso ou drywall?",
-    "Não. Esta bucha USAF UB é indicada pelo fabricante para bases sólidas.",
-    "alegação sem prova"
-   ],
+    "Qual a medida do parafuso?",
+    "4,0 mm de diâmetro por 35 mm de comprimento.",
+    "repete foto de 10/12"
+   ]
+  ],
+  "fora": [
    [
     "Vem com nota fiscal?",
     "Sim. Produto novo, com nota fiscal.",
@@ -3674,14 +3683,28 @@
  {
   "id": "MLB5654944921",
   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
-  "status": "pulado",
-  "motivo": "nada novo: as fotos de 10/12 já mostram essas respostas",
-  "fora": [
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": true,
+  "texto": [
    [
     "A bucha serve para gesso ou drywall?",
-    "Não. Esta bucha USAF UB é indicada pelo fabricante para bases sólidas.",
-    "alegação sem prova"
+    "Não. É bucha de expansão. Para drywall, use bucha própria.",
+    "novo"
    ],
+   [
+    "Quantas peças vêm?",
+    "20 buchas e 20 parafusos.",
+    "repete foto de 10/12"
+   ],
+   [
+    "Qual a medida do parafuso?",
+    "4,0 mm de diâmetro por 35 mm de comprimento.",
+    "repete foto de 10/12"
+   ]
+  ],
+  "fora": [
    [
     "Vem com nota fiscal?",
     "Sim. Produto novo, com nota fiscal.",
@@ -4690,14 +4713,23 @@
  {
   "id": "MLB5688149685",
   "titulo": "Kit Sifão Sanfonado Universal Veda Rosca E Chave Lavatório Branco",
-  "status": "pulado",
-  "motivo": "menos de 2 respostas válidas no FAQ",
-  "fora": [
+  "status": "gerado",
+  "pares": 2,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
    [
     "Quantas peças vêm?",
     "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças.",
-    "revisão (brand-review): ficha (Kit H2) não tem jogo de chaves; aguarda o Paulo conferir a caixa"
+    "novo"
    ],
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "novo"
+   ]
+  ],
+  "fora": [
    [
     "Qual a medida da saída do sifão?",
     "Pergunte aqui no anúncio antes de comprar que conferimos para você.",
@@ -4708,38 +4740,55 @@
  {
   "id": "MLB5688149061",
   "titulo": "Kit Sifão Copo Universal Luconi Veda Rosca E Chave Lavatório Branco",
-  "status": "pulado",
-  "motivo": "menos de 2 respostas válidas no FAQ",
+  "status": "gerado",
+  "pares": 2,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
+   [
+    "Quantas peças vêm?",
+    "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças.",
+    "novo"
+   ],
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "novo"
+   ]
+  ],
   "fora": [
    [
     "O sifão serve no meu cano?",
     "A saída é para tubos DN 38, 40, 48 e 50. Confira a medida do seu cano antes de comprar.",
     "revisão (brand-review): diâmetros sem fonte; aguarda a caixa"
-   ],
-   [
-    "Quantas peças vêm?",
-    "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças.",
-    "revisão (brand-review): ficha (Kit H1) não tem jogo de chaves; aguarda o Paulo"
    ]
   ]
  },
  {
   "id": "MLB5688134881",
   "titulo": "Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso",
-  "status": "pulado",
-  "motivo": "menos de 2 respostas válidas no FAQ",
-  "fora": [
+  "status": "gerado",
+  "pares": 3,
+  "fonte_pergunta": 46,
+  "ja_tem_fotos_1012": false,
+  "texto": [
    [
     "Vem quantas buchas e parafusos?",
     "50 buchas e 50 parafusos, 1 para cada.",
-    "revisão (brand-review): quantidade sem fonte; aguarda o Paulo"
+    "novo"
    ],
    [
-    "A fita é 3M original?",
-    "Sim, fita 3M VHB 4910 transparente, 12 mm x 5 m.",
-    "revisão (brand-review): 'original' e medidas sem fonte"
+    "Qual é a fita?",
+    "Fita dupla face 3M VHB transparente, 12 mm x 5 m.",
+    "novo"
+   ],
+   [
+    "Vem com nota fiscal?",
+    "Sim, todo pedido sai com nota fiscal.",
+    "novo"
    ]
-  ]
+  ],
+  "fora": []
  },
  {
   "id": "MLB5688134091",

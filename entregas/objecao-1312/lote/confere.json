@@ -3229,6 +3229,23 @@
    "UNITS_PER_PACK=100",
    "WALL_ANCHOR_PLUG_TYPE=Expansor"
   ],
+  "MLB8102751578": [
+   "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "ITEM_CONDITION=Novo",
+   "SELLER_PACKAGE_HEIGHT=17 cm",
+   "SELLER_PACKAGE_LENGTH=3 cm",
+   "SELLER_PACKAGE_WEIGHT=315 g",
+   "SELLER_PACKAGE_WIDTH=15 cm",
+   "BRAND=Mestre dos Reparos",
+   "DIAMETER=6 mm",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "MATERIAL=Plástico",
+   "MODEL=Kit bucha UB 6mm + parafuso 4,0x35",
+   "SALE_FORMAT=Pack",
+   "SELLER_SKU=MDR-K6BP-50",
+   "UNITS_PER_PACK=50",
+   "WALL_ANCHOR_PLUG_TYPE=Expansor"
+  ],
   "MLB8100355296": [
    "Kit 3 Chaves De Fenda Haste Longa Cabo Verde",
    "SELLER_PACKAGE_HEIGHT=17 cm",
@@ -3242,6 +3259,23 @@
    "SELLER_SKU=CHSALDAO-FE3",
    "TIP_SHAPE=Plana",
    "UNITS_PER_PACK=3"
+  ],
+  "MLB5654944921": [
+   "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "ITEM_CONDITION=Novo",
+   "SELLER_PACKAGE_HEIGHT=16 cm",
+   "SELLER_PACKAGE_LENGTH=3 cm",
+   "SELLER_PACKAGE_WEIGHT=103 g",
+   "SELLER_PACKAGE_WIDTH=15 cm",
+   "BRAND=Mestre dos Reparos",
+   "DIAMETER=6 mm",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "MATERIAL=Plástico",
+   "MODEL=Kit bucha UB 6mm + parafuso 4,0x35",
+   "SALE_FORMAT=Pack",
+   "SELLER_SKU=MDR-K6BP-20",
+   "UNITS_PER_PACK=20",
+   "WALL_ANCHOR_PLUG_TYPE=Expansor"
   ],
   "MLB5653126003": [
    "Jogo Chave Phillips 3 Peças Ponta Cruz Cabo Amarelo",
@@ -3843,6 +3877,70 @@
    "SELLER_SKU=KIT-S5-1112",
    "WITH_ELECTRICAL_OUTLET=Sim",
    "WITH_WI_FI=Não"
+  ],
+  "MLB5688149685": [
+   "Kit Sifão Sanfonado Universal Veda Rosca E Chave Lavatório Branco",
+   "ACCESSORIES_INCLUDED=Porca de redução",
+   "BRAND=Flex Brasil",
+   "COLOR=Branco",
+   "DRAIN_TRAP_SHAPE=Redondo extensível",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "HEIGHT=72 cm",
+   "INSTALLATION_PLACEMENTS=Lavatório,Pia,Tanque",
+   "IS_DOUBLE=Não",
+   "IS_EXTENSIBLE=Sim",
+   "IS_FLEXIBLE=Sim",
+   "ITEM_CONDITION=Novo",
+   "MAIN_COLOR=Branco",
+   "MATERIAL=PVC flexível.",
+   "MATERIALS=PVC",
+   "MODEL=Kit H2 Sifão Sanfonado Universal + veda rosca + chave 8 em 1",
+   "SELLER_PACKAGE_HEIGHT=30 cm",
+   "SELLER_PACKAGE_LENGTH=7 cm",
+   "SELLER_PACKAGE_WEIGHT=500 g",
+   "SELLER_PACKAGE_WIDTH=21 cm",
+   "SELLER_SKU=KIT-H2-1112",
+   "WIDTH=2 cm"
+  ],
+  "MLB5688149061": [
+   "Kit Sifão Copo Universal Luconi Veda Rosca E Chave Lavatório Branco",
+   "ACCESSORIES_INCLUDED=Acople",
+   "BRAND=Luconi",
+   "COLOR=Branco",
+   "DRAIN_TRAP_SHAPE=U",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "HEIGHT=15 cm",
+   "INSTALLATION_PLACEMENTS=Lavatório,Pia,Tanque",
+   "IS_DOUBLE=Não",
+   "IS_EXTENSIBLE=Sim",
+   "IS_FLEXIBLE=Sim",
+   "ITEM_CONDITION=Novo",
+   "MAIN_COLOR=Branco",
+   "MATERIAL=Polipropileno",
+   "MATERIALS=PVC,Polipropileno",
+   "MODEL=Kit H1 Sifão Universal + veda rosca + chave 8 em 1",
+   "SELLER_PACKAGE_HEIGHT=30 cm",
+   "SELLER_PACKAGE_LENGTH=8 cm",
+   "SELLER_PACKAGE_WEIGHT=650 g",
+   "SELLER_PACKAGE_WIDTH=22 cm",
+   "SELLER_SKU=KIT-H1-1112",
+   "WIDTH=50 cm"
+  ],
+  "MLB5688134881": [
+   "Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso",
+   "BRAND=Western",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "IS_MAGNETIC=Não",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=30 cm",
+   "MATERIAL=Plástico",
+   "MODEL=Kit N1 HT-12 30cm + fixação",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=2 cm",
+   "SELLER_PACKAGE_WEIGHT=395 g",
+   "SELLER_PACKAGE_WIDTH=13 cm",
+   "SELLER_SKU=KIT-N1-1112",
+   "VIALS_NUMBER=3"
   ],
   "MLB5688134091": [
    "Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves",
@@ -6410,6 +6508,30 @@
    "alertas": []
   },
   {
+   "id": "MLB8102751578",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "A bucha serve para gesso ou drywall?",
+   "resposta": "Não. É bucha de expansão. Para drywall, use bucha própria.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8102751578",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "Quantas peças vêm?",
+   "resposta": "50 buchas e 50 parafusos.",
+   "repete_1012": true,
+   "alertas": []
+  },
+  {
+   "id": "MLB8102751578",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "Qual a medida do parafuso?",
+   "resposta": "4,0 mm de diâmetro por 35 mm de comprimento.",
+   "repete_1012": true,
+   "alertas": []
+  },
+  {
    "id": "MLB8100355296",
    "titulo": "Kit 3 Chaves De Fenda Haste Longa Cabo Verde",
    "pergunta": "As chaves são iguais às da foto?",
@@ -6434,6 +6556,30 @@
    "alertas": [
     "alegação: isolad"
    ]
+  },
+  {
+   "id": "MLB5654944921",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "A bucha serve para gesso ou drywall?",
+   "resposta": "Não. É bucha de expansão. Para drywall, use bucha própria.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5654944921",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "Quantas peças vêm?",
+   "resposta": "20 buchas e 20 parafusos.",
+   "repete_1012": true,
+   "alertas": []
+  },
+  {
+   "id": "MLB5654944921",
+   "titulo": "Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",
+   "pergunta": "Qual a medida do parafuso?",
+   "resposta": "4,0 mm de diâmetro por 35 mm de comprimento.",
+   "repete_1012": true,
+   "alertas": []
   },
   {
    "id": "MLB5653126003",
@@ -7208,6 +7354,70 @@
   {
    "id": "MLB8139499030",
    "titulo": "Kit 5 Interruptores Simples E 5 Tomadas 10a Radial Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5688149685",
+   "titulo": "Kit Sifão Sanfonado Universal Veda Rosca E Chave Lavatório Branco",
+   "pergunta": "Quantas peças vêm?",
+   "resposta": "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças.",
+   "repete_1012": false,
+   "alertas": [
+    "número fora da ficha/título: 3"
+   ]
+  },
+  {
+   "id": "MLB5688149685",
+   "titulo": "Kit Sifão Sanfonado Universal Veda Rosca E Chave Lavatório Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5688149061",
+   "titulo": "Kit Sifão Copo Universal Luconi Veda Rosca E Chave Lavatório Branco",
+   "pergunta": "Quantas peças vêm?",
+   "resposta": "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças.",
+   "repete_1012": false,
+   "alertas": [
+    "número fora da ficha/título: 3"
+   ]
+  },
+  {
+   "id": "MLB5688149061",
+   "titulo": "Kit Sifão Copo Universal Luconi Veda Rosca E Chave Lavatório Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5688134881",
+   "titulo": "Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso",
+   "pergunta": "Vem quantas buchas e parafusos?",
+   "resposta": "50 buchas e 50 parafusos, 1 para cada.",
+   "repete_1012": false,
+   "alertas": [
+    "número fora da ficha/título: 50, 50"
+   ]
+  },
+  {
+   "id": "MLB5688134881",
+   "titulo": "Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso",
+   "pergunta": "Qual é a fita?",
+   "resposta": "Fita dupla face 3M VHB transparente, 12 mm x 5 m.",
+   "repete_1012": false,
+   "alertas": [
+    "número fora da ficha/título: 5"
+   ]
+  },
+  {
+   "id": "MLB5688134881",
+   "titulo": "Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso",
    "pergunta": "Vem com nota fiscal?",
    "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
