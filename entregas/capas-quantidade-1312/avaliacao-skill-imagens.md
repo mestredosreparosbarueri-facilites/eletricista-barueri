@@ -65,7 +65,7 @@ Comparar visitas e vendas de cada anúncio 14 dias antes e 14 dias depois da tro
 
 ## 4. O que depende do Paulo
 
-1. **Aprovação** para subir 22 anúncios (73 fotos). A lâmpada fica de fora.
+1. **Aprovação** para subir 22 anúncios (72 fotos novas). A lâmpada fica de fora.
 2. **Lâmpada MLB5626078323:**
    - O anúncio vende 2 lâmpadas? (A ficha diz 1; o título e a descrição dizem 2.)
    - Elas vão em 2 caixas, uma por lâmpada?
