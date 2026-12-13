@@ -40,3 +40,8 @@ Script: simula2.py, resultado simula2.json, calculadora calc_1312.py (cópia de 
 | 2P 63A | MLB5634676291 | 33,61 | 4,5% (1,00) | 33,73 (1,10) | 35,03 (2,20) |
 | 1P 16A e 25A | MLB8072209102, MLB8072209136 | 16,50 (Natal 16,09) | hoje 4,2%; Natal 0,1% Martins / 15,2% Magalu | 16,58 Martins / 15,22 Magalu | 17,07 / 15,65 |
 | 1P 16A e 25A catálogo | MLB8129320764, MLB5652764131 | 17,09 (Natal 16,09) | hoje 10,2%; Natal igual aos próprios | 16,58 / 15,22 | 17,07 / 15,65 |
+
+## Decisões do Paulo (13/12/2026)
+- "Deixe tudo com 5": 4 Steck 2P gravados a 5% na base nova (log ../log_steck_5pct_1312.json).
+- "Deixe os monopolares na promoção de natal": 4 Steck 1P ficam a 16,09 no Natal, sem mudança.
+- 108 anúncios da escala (comparacao_5pct_108_1312.xlsx): "Não existe diferença que justifique está mexida, deixa como está". Nada alterado.
