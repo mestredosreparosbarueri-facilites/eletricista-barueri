@@ -33,7 +33,7 @@ LOG=json.load(open(S+'/fotos_ml/subir_log.json')); M=json.load(open(S+'/fotos_ml
 TEM1012={k for k,v in LOG.items() if v.get('ok')}; TEMD={k for k,v in M.items() if any(f.endswith('-D.jpg') for f in v)}
 def unid(t): return re.sub(r'(\d)(mm|cm|mAh|V|W|A|K)\b', r'\1 \2', t)
 def seleciona(iid,faq):
-    usados=[]; fora=[]
+    usados=[]; fora=[]; nf=None  # 12/12: Paulo confirmou que todo pedido sai com nota fiscal
     for q,a in faq:
         q,a=REV.get(iid,{}).get(q,[q,a])
         q,a=unid(q).replace(' no kit?','?'),unid(a).replace(' no kit.','.')
@@ -47,14 +47,18 @@ def seleciona(iid,faq):
             a=g['novo']
         if tirar: fora.append((q,a,'revisão (brand-review): '+tirar)); continue
         if NAO_RESPONDE.match(a.strip()): fora.append((q,a,'não responde a pergunta')); continue
-        if NF.search(q): fora.append((q,a,'nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo')); continue
+        if NF.search(q):
+            if iid in TEM1012: fora.append((q,a,'nota: já está na foto GARANTIA E NOTA de 10/12')); continue
+            if re.search(r'^(vem com|tem) nota fiscal\?$',q,re.I): nf=('Vem com nota fiscal?','Sim, todo pedido sai com nota fiscal.',False); continue
+            fora.append((q,a,'nota/garantia fora do padrão')); continue
         if RISCO.search(q+' '+a): fora.append((q,a,'alegação sem prova')); continue
         cob=iid in TEM1012 and bool(TOP_A.search(q) or TOP_B.search(q) or (iid in TEMD and TOP_D.search(q)))
         usados.append((unid(q),unid(a),cob))
     novos=[x for x in usados if not x[2]]; cob=[x for x in usados if x[2]]
-    if len(usados)<2: return None,fora,'menos de 2 respostas válidas no FAQ'
+    lista=novos+cob+([nf] if nf and usados else [])
+    if len(lista)<2: return None,fora,'menos de 2 respostas válidas no FAQ'
     if iid in TEM1012 and not novos: return None,fora,'nada novo: as fotos de 10/12 já mostram essas respostas'
-    return novos+cob,fora,None
+    return lista,fora,None
 def slide(iid, faq0):
     faq,fora,motivo=seleciona(iid,faq0)
     if faq is None: return dict(id=iid,titulo=C[iid]['titulo'],status='pulado',motivo=motivo,fora=fora)

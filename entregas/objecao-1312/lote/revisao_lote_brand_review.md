@@ -42,8 +42,31 @@
 - **Segurança elétrica:** isolamento de ferramenta só entra com prova na embalagem.
 - **Descrições publicadas:** as mesmas frases tiradas daqui continuam nas descrições desses anúncios. Corrigir as descrições é outra mudança, que precisa de aprovação própria.
 
+## Atualização 12/12 (noite): nota fiscal confirmada
+- O Paulo confirmou: **"Sim todo pedido sai com nota fiscal"**. A revisão do piloto (achado 1) pedia exatamente essa confirmação.
+- A pergunta "Vem com nota fiscal?" volta com o texto único "Sim, todo pedido sai com nota fiscal.":
+  - entra só nos anúncios **sem** a foto "GARANTIA E NOTA" de 10/12 (nos outros seria repetição);
+  - fica sempre como a **última** resposta, para não tirar o lugar de uma dúvida do produto.
+- Os textos com "original" e "Sim." seco **não** voltam: a resposta é sempre a padrão.
+
+## Atualização 13/12: 2 pares inéditos (marketing:brand-review)
+Com a nota fiscal de volta, 12 anúncios que antes ficavam de fora passaram a ter 2 respostas. Desses, 8 são disjuntores Steck com textos já revisados. Só 2 pares eram inéditos e passaram pela skill **marketing:brand-review**, com a ficha da API ao lado:
+
+| Par | Anúncios | Decisão da skill | Motivo |
+|---|---|---|---|
+| "Vende por peso?" / "Não. O kit é por unidade, contado um a um: vem exatamente a quantidade escolhida." | 4 pregos 18x27 | **Reescrito:** "Não. É vendido por quantidade: este anúncio vem com N pregos." | "a quantidade escolhida": cada anúncio é um pacote fixo (regra já usada no lote). "Contado um a um" não tem prova. N vem da ficha (UNITS_PER_PACK): 20 (MLB5685297311), 50 (MLB5685333793), 100 (MLB5685308027), 200 (MLB5685308049) |
+| "Quantas peças vêm?" / "1 sifão, 1 fita veda rosca, 1 chave 8 em 1 e 1 jogo de chaves com 3 peças." | Kit sifão H2 MLB5688149685 | **Tirado** (o anúncio fica sem imagem) | A ficha (MODEL "Kit H2 ... + chave 8 em 1") não mostra o jogo de chaves. É o mesmo caso do kit H1 |
+
+Resultado: **160 imagens** (eram 161), 408 pares, 54 com a resposta de nota fiscal. Conferências refeitas: nota só em anúncio sem a foto de 10/12 e sempre por último; nenhum texto tirado voltou.
+
+Observação fora da imagem (não mexi): os 4 anúncios de prego têm o mesmo título, sem a quantidade. O peso da embalagem na ficha não acompanha a quantidade: 20 un = 788 g, 50 un = 430 g, 100 un = 1.115 g, 200 un = 1.235 g.
+
 ## Precisa do Paulo (confere na caixa ou na embalagem)
-1. **Kit sifão MLB5688149061:** vem jogo de chaves? Serve para quais tubos?
+1. **Kits sifão H1 (MLB5688149061) e H2 (MLB5688149685):** as 3 chaves vão na caixa? Os nossos registros dizem que sim, mas a ficha não confirma:
+   - criação do kit (`entregas/combos-1112/H1` e `H2`): "jogo de 3 chaves";
+   - custo por nota: 3 chaves do saldão a R$ 0,99 cada, NF 1071177 de 03/12.
+
+   Se o Paulo confirmar, a resposta volta nos 2 kits. No H1 falta ainda: serve para quais tubos?
 2. **Kit nível MLB5688134881:** quantas buchas e parafusos vêm? A fita é a 3M VHB 4910 de 12 mm x 5 m?
 3. **Kit buchas MLB5688134091:** quantas chaves vêm no jogo?
 4. **Painéis de embutir 18 W e 24 W:** qual é a medida do corte no forro?

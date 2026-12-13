@@ -939,6 +939,29 @@
    "UNITS_PER_PACKAGE=100",
    "WIDTH=2.5 mm"
   ],
+  "MLB8072251732": [
+   "Disjuntor Monopolar Steck 40a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_MAX_RATED_OPERATIONAL_VOLTAGE_UE=400V",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=40 A",
+   "GTIN=7893401194620",
+   "ITEM_CONDITION=Novo",
+   "LINE=SD",
+   "MODEL=Sd61c40a",
+   "PRODUCT_TYPE=Automático",
+   "RATED_FREQUENCY=60 Hz",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=325 g",
+   "SELLER_PACKAGE_WIDTH=12 cm",
+   "SELLER_SKU=MRT-4203880",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1",
+   "WEIGHT=100 g"
+  ],
   "MLB8072251654": [
    "Silicone Acético Orbived Uso Geral Branco 240g Orbi",
    "AMBIENTS=Interior,Exterior",
@@ -960,6 +983,52 @@
    "SELLER_SKU=MRT-410434",
    "UNITS_PER_PACK=1",
    "UNIT_WEIGHT=240 g"
+  ],
+  "MLB8072209490": [
+   "Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=2",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=16 A",
+   "GTIN=7893401194712",
+   "ITEM_CONDITION=Novo",
+   "LINE=SD",
+   "MODEL=SDD62C16",
+   "PRODUCT_TYPE=Automático",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=21 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=450 g",
+   "SELLER_PACKAGE_WIDTH=12 cm",
+   "SELLER_SKU=MRT-4203885",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1"
+  ],
+  "MLB8072209474": [
+   "Disjuntor Monopolar Steck 10a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_MAX_RATED_OPERATIONAL_VOLTAGE_UE=220V",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=10 A",
+   "GTIN=7893401194576",
+   "HEIGHT=8 cm",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=7.3 cm",
+   "LINE=SD",
+   "MODEL=SDD61C10",
+   "PRODUCT_TYPE=Automático",
+   "RATED_FREQUENCY=60 Hz",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=90 g",
+   "SELLER_PACKAGE_WIDTH=12 cm",
+   "SELLER_SKU=MRT-4203875",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1",
+   "WEIGHT=102 g",
+   "WIDTH=1.77 cm"
   ],
   "MLB8072209424": [
    "Abraçadeira Nylon Foxlux 280x4,8mm Branca 100 Unidades Branco",
@@ -1040,6 +1109,84 @@
    "UNITS_PER_PACKAGE=100",
    "WIDTH=2.5 mm"
   ],
+  "MLB8072209136": [
+   "Disjuntor Monopolar Steck 25a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_MAX_RATED_OPERATIONAL_VOLTAGE_UE=220V",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=25 A",
+   "GTIN=7893401194606",
+   "HEIGHT=8 cm",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=7.3 cm",
+   "LINE=SD",
+   "MODEL=SDD61C25",
+   "PRODUCT_TYPE=Automático",
+   "RATED_FREQUENCY=60 Hz",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=8 cm",
+   "SELLER_PACKAGE_LENGTH=2 cm",
+   "SELLER_PACKAGE_WEIGHT=325 g",
+   "SELLER_PACKAGE_WIDTH=7 cm",
+   "SELLER_SKU=MRT-4203878",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1",
+   "WEIGHT=102 g",
+   "WIDTH=1.77 cm"
+  ],
+  "MLB8072209120": [
+   "Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_MAX_RATED_OPERATIONAL_VOLTAGE_UE=400V",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=20 A",
+   "GTIN=7893401194590",
+   "HEIGHT=7.88 cm",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=6.6 mm",
+   "LINE=SD",
+   "MODEL=SD",
+   "PRODUCT_TYPE=Automático",
+   "RATED_FREQUENCY=60 Hz",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=338 g",
+   "SELLER_PACKAGE_WIDTH=12 cm",
+   "SELLER_SKU=MRT-4203877",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1",
+   "WEIGHT=120 g",
+   "WIDTH=1.8 cm"
+  ],
+  "MLB8072209102": [
+   "Disjuntor Monopolar Steck 16a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_MAX_RATED_OPERATIONAL_VOLTAGE_UE=220V",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=16 A",
+   "GTIN=7893401194583",
+   "HEIGHT=7 cm",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=9 cm",
+   "LINE=SD",
+   "MODEL=SDD61C16",
+   "PRODUCT_TYPE=Automático",
+   "RATED_FREQUENCY=60 Hz",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=350 g",
+   "SELLER_PACKAGE_WIDTH=12 cm",
+   "SELLER_SKU=MRT-4203876",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1",
+   "WEIGHT=220 g",
+   "WIDTH=2 cm"
+  ],
   "MLB8072201836": [
    "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 127/220v",
    "LINE=Play",
@@ -1083,6 +1230,26 @@
    "SELLER_PACKAGE_WIDTH=15 cm",
    "SELLER_SKU=MRT-4201864",
    "WIDTH=3.5 mm"
+  ],
+  "MLB5628303653": [
+   "Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din",
+   "BRAND=Steck",
+   "CIRCUIT_BREAKERS_NUMBER_OF_POLES=1",
+   "CIRCUIT_BREAKERS_RATED_CURRENT_IN=32 A",
+   "GTIN=7893401194613",
+   "ITEM_CONDITION=Novo",
+   "LINE=SD",
+   "MODEL=SD",
+   "PRODUCT_TYPE=Automático",
+   "SALE_FORMAT=Unidade",
+   "SELLER_PACKAGE_HEIGHT=9 cm",
+   "SELLER_PACKAGE_LENGTH=2 cm",
+   "SELLER_PACKAGE_WEIGHT=350 g",
+   "SELLER_PACKAGE_WIDTH=8 cm",
+   "SELLER_SKU=MRT-4203879",
+   "TRIP_CURVE=C",
+   "TRIP_UNIT_TECHNOLOGY=Termomagnético",
+   "UNITS_PER_PACK=1"
   ],
   "MLB5628192601": [
    "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 127/220v",
@@ -3139,6 +3306,24 @@
    "WIDTH=28.3 cm",
    "WITH_WI_FI=Não"
   ],
+  "MLB5685333793": [
+   "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "BRAND=Mestre dos Reparos",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=6.35 cm",
+   "MATERIAL=Aço",
+   "MODEL=Prego 18x27 com cabeça",
+   "NAIL_BODY_TYPE=Liso",
+   "NAIL_HEAD_TYPE=Chata",
+   "SALE_FORMAT=Pack",
+   "SELLER_PACKAGE_HEIGHT=20 cm",
+   "SELLER_PACKAGE_LENGTH=4 cm",
+   "SELLER_PACKAGE_WEIGHT=430 g",
+   "SELLER_PACKAGE_WIDTH=13 cm",
+   "SELLER_SKU=MDR9091-K50",
+   "UNITS_PER_PACK=50"
+  ],
   "MLB5685333697": [
    "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
    "BRAND=Mestre dos Reparos",
@@ -3264,6 +3449,60 @@
    "SELLER_SKU=MDR9087-K50",
    "TIGHTENING_SYSTEM=Phillips",
    "UNITS_PER_PACK=50"
+  ],
+  "MLB5685308049": [
+   "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "BRAND=Mestre dos Reparos",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=6.35 cm",
+   "MATERIAL=Aço",
+   "MODEL=Prego 18x27 com cabeça",
+   "NAIL_BODY_TYPE=Liso",
+   "NAIL_HEAD_TYPE=Chata",
+   "SALE_FORMAT=Pack",
+   "SELLER_PACKAGE_HEIGHT=18 cm",
+   "SELLER_PACKAGE_LENGTH=6 cm",
+   "SELLER_PACKAGE_WEIGHT=1235 g",
+   "SELLER_PACKAGE_WIDTH=13 cm",
+   "SELLER_SKU=MDR9091-K200",
+   "UNITS_PER_PACK=200"
+  ],
+  "MLB5685308027": [
+   "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "BRAND=Mestre dos Reparos",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=6.35 cm",
+   "MATERIAL=Aço",
+   "MODEL=Prego 18x27 com cabeça",
+   "NAIL_BODY_TYPE=Liso",
+   "NAIL_HEAD_TYPE=Chata",
+   "SALE_FORMAT=Pack",
+   "SELLER_PACKAGE_HEIGHT=17 cm",
+   "SELLER_PACKAGE_LENGTH=5 cm",
+   "SELLER_PACKAGE_WEIGHT=1115 g",
+   "SELLER_PACKAGE_WIDTH=10 cm",
+   "SELLER_SKU=MDR9091-K100",
+   "UNITS_PER_PACK=100"
+  ],
+  "MLB5685297311": [
+   "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "BRAND=Mestre dos Reparos",
+   "EMPTY_GTIN_REASON=O produto é um kit ou pack",
+   "ITEM_CONDITION=Novo",
+   "LENGTH=6.35 cm",
+   "MATERIAL=Aço",
+   "MODEL=Prego 18x27 com cabeça",
+   "NAIL_BODY_TYPE=Liso",
+   "NAIL_HEAD_TYPE=Chata",
+   "SALE_FORMAT=Pack",
+   "SELLER_PACKAGE_HEIGHT=24 cm",
+   "SELLER_PACKAGE_LENGTH=8 cm",
+   "SELLER_PACKAGE_WEIGHT=788 g",
+   "SELLER_PACKAGE_WIDTH=17 cm",
+   "SELLER_SKU=MDR9091-K20",
+   "UNITS_PER_PACK=20"
   ],
   "MLB5685297083": [
    "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
@@ -3769,6 +4008,14 @@
    "alertas": []
   },
   {
+   "id": "MLB7796737740",
+   "titulo": "Spot Led Embutir Redondo 6w 6500k Branco Blumenau 127/220v Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5378232699",
    "titulo": "Quadro De Distribuição Para Disjuntores Branco",
    "pergunta": "Os disjuntores vêm junto?",
@@ -3781,6 +4028,14 @@
    "titulo": "Quadro De Distribuição Para Disjuntores Branco",
    "pergunta": "Qual o tamanho?",
    "resposta": "12 x 9 x 8 cm.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5378232699",
+   "titulo": "Quadro De Distribuição Para Disjuntores Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -3913,6 +4168,14 @@
    "alertas": []
   },
   {
+   "id": "MLB7991444234",
+   "titulo": "Nível Western Ht-12 30cm 3 Bolhas Plástico Construção Civil",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5556634463",
    "titulo": "Jogo De Chave De Fenda E Phillips Eda 7pz 6 Peças",
    "pergunta": "A ponta é imantada?",
@@ -4001,6 +4264,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8069935732",
+   "titulo": "Super Cola Instantânea Unipega 20g 10 Unidades Transparente",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8069934836",
    "titulo": "Talhadeira Sds Plus 250mm Mtx Para Martelete",
    "pergunta": "Serve na minha furadeira comum?",
@@ -4061,6 +4332,14 @@
    "titulo": "Engate Flexível 1/2 100cm Pvc Krona 3 Unidades",
    "pergunta": "Qual o comprimento?",
    "resposta": "100 cm (1 metro), rosca de 1/2 polegada.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8069907944",
+   "titulo": "Engate Flexível 1/2 100cm Pvc Krona 3 Unidades",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -4155,6 +4434,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5626052037",
+   "titulo": "Engate Flexível 1/2 100cm Pvc Krona Pia E Vaso",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5626051911",
    "titulo": "Super Cola Instantânea Tekbond 793 20g 3 Unidades Água",
    "pergunta": "Quantas colas vêm?",
@@ -4171,6 +4458,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5626051911",
+   "titulo": "Super Cola Instantânea Tekbond 793 20g 3 Unidades Água",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5626051863",
    "titulo": "Interruptor Simples Sobrepor Sistema X Ilumi 5 Unidades 6 A 220v Branco",
    "pergunta": "Quantos vêm?",
@@ -4183,6 +4478,14 @@
    "titulo": "Interruptor Simples Sobrepor Sistema X Ilumi 5 Unidades 6 A 220v Branco",
    "pergunta": "Precisa de caixa na parede?",
    "resposta": "Não, é de sobrepor: vai por fora da parede.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5626051863",
+   "titulo": "Interruptor Simples Sobrepor Sistema X Ilumi 5 Unidades 6 A 220v Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -4219,6 +4522,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5626022577",
+   "titulo": "Super Cola Instantânea Unipega 20g 3 Unidades Transparente",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5626022551",
    "titulo": "Super Cola Instantânea Unipega 20g 5 Unidades Transparente",
    "pergunta": "Quantas colas vêm?",
@@ -4231,6 +4542,14 @@
    "titulo": "Super Cola Instantânea Unipega 20g 5 Unidades Transparente",
    "pergunta": "Quanto tempo para secar?",
    "resposta": "Cerca de 7 segundos.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5626022551",
+   "titulo": "Super Cola Instantânea Unipega 20g 5 Unidades Transparente",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -4379,6 +4698,22 @@
    "alertas": []
   },
   {
+   "id": "MLB8072251732",
+   "titulo": "Disjuntor Monopolar Steck 40a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072251732",
+   "titulo": "Disjuntor Monopolar Steck 40a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8072251654",
    "titulo": "Silicone Acético Orbived Uso Geral Branco 240g Orbi",
    "pergunta": "Precisa de aplicador?",
@@ -4400,6 +4735,38 @@
    "pergunta": "Quanto tempo para secar?",
    "resposta": "1 dia.",
    "repete_1012": true,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209490",
+   "titulo": "Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209490",
+   "titulo": "Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209474",
+   "titulo": "Disjuntor Monopolar Steck 10a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209474",
+   "titulo": "Disjuntor Monopolar Steck 10a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
    "alertas": []
   },
   {
@@ -4499,6 +4866,54 @@
    "alertas": []
   },
   {
+   "id": "MLB8072209136",
+   "titulo": "Disjuntor Monopolar Steck 25a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209136",
+   "titulo": "Disjuntor Monopolar Steck 25a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209120",
+   "titulo": "Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209120",
+   "titulo": "Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209102",
+   "titulo": "Disjuntor Monopolar Steck 16a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8072209102",
+   "titulo": "Disjuntor Monopolar Steck 16a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8072201836",
    "titulo": "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 127/220v",
    "pergunta": "Precisa recortar o forro?",
@@ -4539,6 +4954,22 @@
    "alertas": []
   },
   {
+   "id": "MLB5628303653",
+   "titulo": "Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din",
+   "pergunta": "Qual amperagem devo usar?",
+   "resposta": "Depende da bitola do fio e da carga do circuito. Confirme com um eletricista antes de instalar.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5628303653",
+   "titulo": "Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5628192601",
    "titulo": "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 127/220v",
    "pergunta": "Precisa recortar o forro?",
@@ -4571,6 +5002,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8079286006",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 50a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8079286000",
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 40a",
    "pergunta": "Qual amperagem devo usar?",
@@ -4587,6 +5026,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8079286000",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 40a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8079285964",
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a",
    "pergunta": "Qual amperagem devo usar?",
@@ -4599,6 +5046,14 @@
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a",
    "pergunta": "Serve em trilho DIN?",
    "resposta": "Sim, a montagem é em trilho DIN.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8079285964",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -4779,6 +5234,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5634712157",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 10a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5634676291",
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
    "pergunta": "Qual amperagem devo usar?",
@@ -4791,6 +5254,14 @@
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
    "pergunta": "Serve em trilho DIN?",
    "resposta": "Sim, a montagem é em trilho DIN.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5634676291",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -4827,6 +5298,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5634653623",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 32a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5634653587",
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a",
    "pergunta": "Qual amperagem devo usar?",
@@ -4839,6 +5318,14 @@
    "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a",
    "pergunta": "Serve em trilho DIN?",
    "resposta": "Sim, a montagem é em trilho DIN.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5634653587",
+   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6025,6 +6512,22 @@
    "alertas": []
   },
   {
+   "id": "MLB5685333793",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vende por peso?",
+   "resposta": "Não. É vendido por quantidade: este anúncio vem com 50 pregos.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685333793",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685333697",
    "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6041,6 +6544,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5685333697",
+   "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685333671",
    "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6053,6 +6564,14 @@
    "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
    "pergunta": "Vem porca e arruela?",
    "resposta": "Não, só o parafuso.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685333671",
+   "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6075,6 +6594,14 @@
    ]
   },
   {
+   "id": "MLB5685333363",
+   "titulo": "Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685333111",
    "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
    "pergunta": "A medida é 3,5 x 45 mm mesmo?",
@@ -6093,6 +6620,14 @@
    ]
   },
   {
+   "id": "MLB5685333111",
+   "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685321069",
    "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6109,6 +6644,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5685321069",
+   "titulo": "Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685320949",
    "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6121,6 +6664,14 @@
    "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
    "pergunta": "Vem porca e arruela?",
    "resposta": "Não, só o parafuso.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685320949",
+   "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6143,6 +6694,62 @@
    ]
   },
   {
+   "id": "MLB5685320535",
+   "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685308049",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vende por peso?",
+   "resposta": "Não. É vendido por quantidade: este anúncio vem com 200 pregos.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685308049",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685308027",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vende por peso?",
+   "resposta": "Não. É vendido por quantidade: este anúncio vem com 100 pregos.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685308027",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685297311",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vende por peso?",
+   "resposta": "Não. É vendido por quantidade: este anúncio vem com 20 pregos.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685297311",
+   "titulo": "Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685297083",
    "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6159,6 +6766,14 @@
    "alertas": []
   },
   {
+   "id": "MLB5685297083",
+   "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685297077",
    "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
    "pergunta": "A rosca é métrica?",
@@ -6171,6 +6786,14 @@
    "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
    "pergunta": "Vem porca e arruela?",
    "resposta": "Não, só o parafuso.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5685297077",
+   "titulo": "Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6193,6 +6816,14 @@
    ]
   },
   {
+   "id": "MLB5685296969",
+   "titulo": "Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685296945",
    "titulo": "Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",
    "pergunta": "A medida é 3,5 x 25 mm mesmo?",
@@ -6211,6 +6842,14 @@
    ]
   },
   {
+   "id": "MLB5685296945",
+   "titulo": "Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685296695",
    "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
    "pergunta": "A medida é 3,5 x 45 mm mesmo?",
@@ -6229,6 +6868,14 @@
    ]
   },
   {
+   "id": "MLB5685296695",
+   "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5685296665",
    "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
    "pergunta": "A medida é 3,5 x 45 mm mesmo?",
@@ -6245,6 +6892,14 @@
    "alertas": [
     "número fora da ficha/título: 25"
    ]
+  },
+  {
+   "id": "MLB5685296665",
+   "titulo": "Parafuso Drywall 3,5x45 Ponta Broca Jomarca",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
   },
   {
    "id": "MLB5685056979",
@@ -6281,6 +6936,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139536922",
+   "titulo": "Kit 3 Interruptores E 3 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139524088",
    "titulo": "Kit 5 Interruptores E 5 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6293,6 +6956,14 @@
    "titulo": "Kit 5 Interruptores E 5 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
    "pergunta": "As placas já vêm junto?",
    "resposta": "Sim, interruptor e tomada vêm montados em conjunto com placa 4x2.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8139524088",
+   "titulo": "Kit 5 Interruptores E 5 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6311,6 +6982,14 @@
    "titulo": "Kit 3 Interruptores Simples E 3 Tomadas 10a Radial Caixa 4x2 Branco",
    "pergunta": "As placas já vêm junto?",
    "resposta": "Sim, interruptor e tomada vêm montados em conjunto com placa 4x2.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8139523984",
+   "titulo": "Kit 3 Interruptores Simples E 3 Tomadas 10a Radial Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6331,6 +7010,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139523962",
+   "titulo": "Kit Interruptor Simples E Tomada 10a Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139511476",
    "titulo": "Kit 10 Interruptores Duplos E 10 Tomadas Duplas Radial 4x2 Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6343,6 +7030,14 @@
    "titulo": "Kit 10 Interruptores Duplos E 10 Tomadas Duplas Radial 4x2 Branco",
    "pergunta": "As placas já vêm junto?",
    "resposta": "Sim, interruptor e tomada vêm montados em conjunto com placa 4x2.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8139511476",
+   "titulo": "Kit 10 Interruptores Duplos E 10 Tomadas Duplas Radial 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6365,6 +7060,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139511446",
+   "titulo": "Kit 3 Interruptores Duplos E 3 Tomadas Duplas Radial Caixa Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139511408",
    "titulo": "Kit 10 Interruptores E 10 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6381,6 +7084,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139511408",
+   "titulo": "Kit 10 Interruptores E 10 Tomadas 20a Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139511330",
    "titulo": "Kit 10 Interruptores Simples E 10 Tomadas 10a Radial Caixa Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6393,6 +7104,14 @@
    "titulo": "Kit 10 Interruptores Simples E 10 Tomadas 10a Radial Caixa Branco",
    "pergunta": "As placas já vêm junto?",
    "resposta": "Sim, interruptor e tomada vêm montados em conjunto com placa 4x2.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8139511330",
+   "titulo": "Kit 10 Interruptores Simples E 10 Tomadas 10a Radial Caixa Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6415,6 +7134,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139499208",
+   "titulo": "Kit 5 Interruptores Duplos E 5 Tomadas Duplas Radial Caixa Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139499166",
    "titulo": "Kit Interruptor Duplo E Tomada Dupla Radial Ouro Caixa 4x2 Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6431,6 +7158,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139499166",
+   "titulo": "Kit Interruptor Duplo E Tomada Dupla Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB8139499080",
    "titulo": "Kit Interruptor Simples E Tomada 20a Radial Ouro Caixa 4x2 Branco",
    "pergunta": "Quantas caixinhas vêm?",
@@ -6443,6 +7178,14 @@
    "titulo": "Kit Interruptor Simples E Tomada 20a Radial Ouro Caixa 4x2 Branco",
    "pergunta": "As placas já vêm junto?",
    "resposta": "Sim, interruptor e tomada vêm montados em conjunto com placa 4x2.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB8139499080",
+   "titulo": "Kit Interruptor Simples E Tomada 20a Radial Ouro Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   },
@@ -6463,6 +7206,14 @@
    "alertas": []
   },
   {
+   "id": "MLB8139499030",
+   "titulo": "Kit 5 Interruptores Simples E 5 Tomadas 10a Radial Caixa 4x2 Branco",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
    "id": "MLB5688134091",
    "titulo": "Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves",
    "pergunta": "Vem quantas peças?",
@@ -6477,6 +7228,14 @@
    "titulo": "Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves",
    "pergunta": "O parafuso 4,0x35 serve na bucha de 6 mm?",
    "resposta": "Sim, o kit fixação parede é montado com o parafuso 4,0 x 35 mm para a bucha de 6 mm.",
+   "repete_1012": false,
+   "alertas": []
+  },
+  {
+   "id": "MLB5688134091",
+   "titulo": "Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves",
+   "pergunta": "Vem com nota fiscal?",
+   "resposta": "Sim, todo pedido sai com nota fiscal.",
    "repete_1012": false,
    "alertas": []
   }

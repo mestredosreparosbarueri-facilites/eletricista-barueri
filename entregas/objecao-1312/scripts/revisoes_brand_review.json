@@ -84,6 +84,37 @@
    "r": "^Sim\\.$",
    "novo": "Sim, a montagem é em trilho DIN.",
    "motivo": "padronizar com os outros disjuntores (título diz Trilho Din)"
+  },
+  {
+   "r": "jogo de chaves com 3 peças",
+   "id": "MLB5688149685",
+   "novo": null,
+   "motivo": "ficha (Kit H2) não tem jogo de chaves; aguarda o Paulo conferir a caixa"
   }
- ]
+ ],
+ "MLB5685297311": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 20 pregos."
+  ]
+ },
+ "MLB5685333793": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 50 pregos."
+  ]
+ },
+ "MLB5685308027": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 100 pregos."
+  ]
+ },
+ "MLB5685308049": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 200 pregos."
+  ]
+ },
+ "_fonte_1312b": "13/12: marketing:brand-review nos 2 pares inéditos (prego: número da ficha UNITS_PER_PACK; kit H2: mesmo caso do H1)"
 }

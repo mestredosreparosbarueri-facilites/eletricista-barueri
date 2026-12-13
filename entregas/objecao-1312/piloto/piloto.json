@@ -3,7 +3,7 @@
   "id": "MLB5634676291",
   "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
   "status": "gerado",
-  "pares": 2,
+  "pares": 3,
   "fonte_pergunta": 46,
   "ja_tem_fotos_1012": false,
   "texto": [
@@ -16,15 +16,14 @@
     "Serve em trilho DIN?",
     "Sim, a montagem é em trilho DIN.",
     "novo"
-   ]
-  ],
-  "fora": [
+   ],
    [
     "Vem com nota fiscal?",
-    "Sim, produto novo, original, com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+    "Sim, todo pedido sai com nota fiscal.",
+    "novo"
    ]
-  ]
+  ],
+  "fora": []
  },
  {
   "id": "MLB8102798902",
@@ -54,7 +53,7 @@
    [
     "Vem com nota fiscal?",
     "Sim. Produto novo, com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+    "nota: já está na foto GARANTIA E NOTA de 10/12"
    ]
   ]
  },
@@ -82,13 +81,7 @@
     "novo"
    ]
   ],
-  "fora": [
-   [
-    "Vem com nota fiscal?",
-    "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
-   ]
-  ]
+  "fora": []
  },
  {
   "id": "MLB5372360149",
@@ -113,7 +106,7 @@
    [
     "Vem com nota fiscal?",
     "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+    "nota: já está na foto GARANTIA E NOTA de 10/12"
    ]
   ]
  },
@@ -141,13 +134,7 @@
     "novo"
    ]
   ],
-  "fora": [
-   [
-    "Vem com nota fiscal?",
-    "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
-   ]
-  ]
+  "fora": []
  },
  {
   "id": "MLB5372144435",
@@ -173,13 +160,7 @@
     "novo"
    ]
   ],
-  "fora": [
-   [
-    "Vem com nota fiscal?",
-    "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
-   ]
-  ]
+  "fora": []
  },
  {
   "id": "MLB5372106907",
@@ -195,7 +176,7 @@
    [
     "Vem com nota fiscal?",
     "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+    "nota: já está na foto GARANTIA E NOTA de 10/12"
    ]
   ]
  },
@@ -208,7 +189,7 @@
    [
     "Vem com nota fiscal?",
     "Sim, todo pedido sai com nota fiscal.",
-    "nota/garantia: fica na foto GARANTIA E NOTA; frase aguarda confirmação do Paulo"
+    "nota: já está na foto GARANTIA E NOTA de 10/12"
    ]
   ]
  }
