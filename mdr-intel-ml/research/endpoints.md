@@ -21,7 +21,7 @@ Regra do projeto: o código só pode usar endpoint e campo que estejam nesta lis
 | 5 | `/item/{id}/performance` | .../qualidade-das-publicacoes (substitui /health) | score 0–100, level, calculated_at, buckets/variables/rules (status PENDING/COMPLETED) | Orgânico |
 | 6 | `/items/{id}/price_to_win?siteId=MLB&version=v2` | .../concorrencia-em-catalogo | current_price, price_to_win, boosts, status, winner. Anúncio fora de catálogo: status `not_listed`, motivo `item_not_opted_in` | Catálogo |
 | 7 | `/products/search?status=active&site_id=MLB&q=` | não procurada | keywords, paging, results, query_type | Catálogo |
-| 8 | `/products/{id}` | não procurada | inclui buy_box_winner | Catálogo |
+| 8 | `/products/{id}` | .../concorrencia-em-catalogo | name, attributes (BRAND), status. **`buy_box_winner` veio null em 497 de 497 produtos (20/12)** | Catálogo |
 | 9 | `/highlights/MLB/category/{cat}` | .../mais-vendidos-no-mercado-livre | query_data, content (até 20: id, position, type ITEM/PRODUCT/USER_PRODUCT) | Catálogo/Orgânico |
 | 10 | `/trends/MLB/{cat}` e `/trends/MLB` | .../autenticacao-e-autorizacao/tendencias | lista de {keyword, url}: 42 na categoria testada e 50 no site | Orgânico |
 | 11 | `/categories/{cat}` e `/categories/{cat}/attributes` | não procurada | 66 atributos na categoria testada | Orgânico |
@@ -46,7 +46,9 @@ Base das URLs de documentação: `https://developers.mercadolivre.com.br/pt_br/`
 |---|---|---|
 | `/sites/MLB/search` (busca pública) | 403 forbidden | Não dá para ler o top 20 da busca nem contar vendedores fortes, Full ou dono do catálogo pela busca |
 | `/products/{id}/items` | 403 PolicyAgent | Não dá para listar todos os vendedores de um catálogo |
-| `/items?ids=a,b` (multiget) | 403 "Resource deprecated" | Uma chamada por anúncio |
+| `/items?ids=a,b` (multiget) | 403 "Resource deprecated" | Substituto oficial `/items/bulk?ids=` (até 20, `attributes=body.campo`) → 200 em 20/12, **só para anúncios nossos**; anúncio de outro vendedor volta 403 dentro do bulk |
+| `/items/{id}` de outro vendedor | 403 access_denied | Não dá para ler preço/envio/vendedor de concorrente |
+| `/user-products/{id}` de outro vendedor | 403 "caller is not allowed" | idem |
 | `/visits/items?ids=a,b` | 400 (máximo 1 item) | Uma chamada por anúncio |
 | `/items/{id}/health` e `/health/actions` | 404 | Usar `/item/{id}/performance` |
 | `/marketplace/benchmarks/...` | 403 | Sem benchmark de categoria |
@@ -72,3 +74,7 @@ Fonte: .../autenticacao-e-autorizacao.
 - O access token dura 6 h (`expires_in` 21600).
 - O refresh token é de uso único: cada renovação devolve um refresh novo, que precisa ser gravado na hora. Se a gravação falhar, a integração cai.
 - É a única chamada não-GET permitida: `POST /oauth/token`.
+
+## 5. Acréscimos de 20/12/2026 (F0 reaberta)
+
+Ver `research/bloqueios.md` (corpos completos e escopos) e `docs/relatorio-dominio-nicho.md`. `/items/bulk?ids=` e `/users/bulk?ids=` documentados em .../autenticacao-e-autorizacao/itens-e-buscas (migração do multiget até 25/10/2026).
