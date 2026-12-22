@@ -11,6 +11,8 @@ Versão de referência: regra informada pelo usuário em 08/12/2026. Não altera
 | Amarelo | 15% a abaixo de 20% | Margem mediana/regular. |
 | Verde | 20% ou mais | Margem boa; avaliar avanço e escala, condicionados à demanda comprovada. |
 
+**ATUALIZAÇÃO (Paulo, 22/12/2026) — Sinaleiro sem ACOS.** Texto do Paulo: "quando criamos o sinaleiro ele não levava em conta acos". As cores desta tabela usam a margem SEM ACOS (lucro ÷ custo, sem descontar publicidade). Mostrar sempre, em linha separada, o ACOS (padrão 10% do preço para itens no Ads) e a margem depois do Ads. Fórmula de preço vigente desde 19/12: P = (custo × (1 + m) + frete da API + 1,50 + tarifa fixa) ÷ (1 − 10% ACOS − %tarifa ML − 4%); fora do Ads, sem os 10%. Pendente com o Paulo: se piso de 15% e teto de 20% são sem ACOS ou com ACOS.
+
 A margem é calculada por variação/SKU, não apenas por anúncio. Ex.: cada amperagem de disjuntor deve ter seu próprio cálculo.
 
 Margem verde sem venda não autoriza compra de estoque: primeiro provar demanda.
