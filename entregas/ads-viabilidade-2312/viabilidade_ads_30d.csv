@@ -1,0 +1,247 @@
+grupo,id,titulo,campanha,preco,custo_bling,gasto_ads,cliques,vendas_ads_un,receita_ads,receita_total,roas,acos,tacos,lucro_un_sem_ads,margem_sem_ads_pct,lucro_un_com_ads,motivo
+1-viavel,MLB8150653744,Detector Tensão Luminoso Starfer Chave Teste 500v 10 Peças,MDR6 Ferramentas Manuais 2,45.48,SEM CUSTO,1.66,3,1,45.48,45.48,27.4,3.6,3.6,,,,"ROAS 27.4x, ACOS 3.6%, TACOS 3.6%"
+1-viavel,MLB8027075746,Chave Phillips Nº1 3/16'' X 4'' (5 X 100mm) St61373 Crv Sata,MDR6 Ferramentas Manuais 2,23.57,SEM CUSTO,0.52,2,1,22.83,22.83,43.9,2.3,2.3,,,,"ROAS 43.9x, ACOS 2.3%, TACOS 2.3%"
+2-nao viavel,MLB5634653587,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a,MDR11 Materiais Elétricos 3,41.95,SEM CUSTO,41.18,62,4,147.71,181.45,3.59,27.9,22.7,,,,ROAS 3.6x (meta 10x); ACOS 27.9% = +17.9 p.p. acima de 10%; TACOS 22.7% = +17.7 p.p. acima de 5%
+2-nao viavel,MLB7984386916,Kit 3 Cola Adesivo Instantâneo Tekbond 793 20g Água,Campanha Mercado Livre,43.1,SEM CUSTO,23.97,54,2,87.38,175.59,3.65,27.4,13.7,,,,ROAS 3.6x (meta 10x); ACOS 27.4% = +17.4 p.p. acima de 10%; TACOS 13.7% = +8.7 p.p. acima de 5%
+2-nao viavel,MLB5695040667,Disjuntor Din 63a Bifasico Curva C - Steck Sdd62c63,MDR11 Materiais Elétricos 3,39.89,SEM CUSTO,23.43,37,1,39.34,751.96,1.68,59.6,3.1,,,,ROAS 1.7x (meta 10x); ACOS 59.6% = +49.6 p.p. acima de 10%
+2-nao viavel,MLB5634712157,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 10a,MDR11 Materiais Elétricos 3,48.35,SEM CUSTO,16.08,24,8,214.59,214.59,13.35,7.5,7.5,,,,TACOS 7.5% = +2.5 p.p. acima de 5%
+2-nao viavel,MLB8079286006,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 50a,MDR11 Materiais Elétricos 3,69.99,19.47,11.34,24,0,0.0,298.8,,,3.8,30.02,154.2,30.02,gastou R$11.34 sem venda por Ads
+2-nao viavel,MLB5679175493,Kit 3 Cola Adesivo Instantâneo Tekbond 793 20g Água,Campanha Mercado Livre,43.1,SEM CUSTO,9.81,24,2,86.2,86.2,8.79,11.4,11.4,,,,ROAS 8.8x (meta 10x); ACOS 11.4% = +1.4 p.p. acima de 10%; TACOS 11.4% = +6.4 p.p. acima de 5%
+2-nao viavel,MLB8079285964,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a,MDR11 Materiais Elétricos 3,43.41,SEM CUSTO,5.82,12,2,67.59,67.7,11.61,8.6,8.6,,,,TACOS 8.6% = +3.6 p.p. acima de 5%
+2-nao viavel,MLB8102798902,"Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",Campanha Mercado Livre,22.14,SEM CUSTO,4.2,11,1,22.14,42.13,5.27,19.0,10.0,,,,ROAS 5.3x (meta 10x); ACOS 19.0% = +9.0 p.p. acima de 10%; TACOS 10.0% = +5.0 p.p. acima de 5%
+2-nao viavel,MLB5556437983,Alicate Universal Emtop  8'' Cabeça De Aço E Cabo De Borrach,MDR3,51.88,SEM CUSTO,3.81,13,1,33.2,33.2,8.71,11.5,11.5,,,,ROAS 8.7x (meta 10x); ACOS 11.5% = +1.5 p.p. acima de 10%; TACOS 11.5% = +6.5 p.p. acima de 5%
+3-sem dados,MLB8079286000,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 40a,MDR11 Materiais Elétricos 3,43.41,SEM CUSTO,8.81,24,0,0.0,79.98,,,11.0,,,,gasto R$8.81 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139499166,Kit Interruptor Duplo E Tomada Dupla Radial Ouro Caixa 4x2 B,MDR17 Materiais Elétricos 9,56.99,SEM CUSTO,4.49,8,0,0.0,44.32,,,10.1,,,,gasto R$4.49 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985509164,Sifão Copo Extensivo Universal Luconi Branco,MDR3,34.99,SEM CUSTO,2.49,9,0,0.0,20.39,,,12.2,,,,gasto R$2.49 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8211042414,Kit Mala Ferramentas Emtop Completo Eletricista 15 Itens Ver,MDR32 Kits Mala Emtop,539.99,SEM CUSTO,2.07,1,0,0.0,0,,,,,,,gasto R$2.07 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072209120,Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din,MDR13 Materiais Elétricos 5,22.14,SEM CUSTO,1.94,2,0,0.0,33.0,,,5.9,,,,gasto R$1.94 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5733853113,Martelete Rotativo Emtop 950w 220v 4 Funções Sds Plus Maleta,MDR2,896.27,SEM CUSTO,0.79,2,0,0.0,0,,,,,,,gasto R$0.79 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027075766,Chave De Fenda 3/16 X 5 Sata St61340,MDR5 Ferramentas Manuais 1,21.86,SEM CUSTO,0.74,2,0,0.0,0,,,,,,,gasto R$0.74 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644160679,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,94.49,SEM CUSTO,0.72,1,0,0.0,0,,,,,,,gasto R$0.72 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549914973,Alicate De Corte Lateral Diagonal 6  Emtop Cabo Ergonômico A,MDR3,40.33,18.6,0.72,2,0,0.0,125.68,,,0.6,6.83,36.7,6.83,gasto R$0.72 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139042318,Kit Quadro Perlex 6/8 Sobrepor Com 5 Disjuntores Steck,MDR17 Materiais Elétricos 9,188.65,SEM CUSTO,0.61,3,0,0.0,0,,,,,,,gasto R$0.61 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5733741073,Esmerilhadeira Angular Emtop 4-1/2 750w 12000rpm Industrial ,MDR2,279.99,SEM CUSTO,0.52,2,0,0.0,0,,,,,,,gasto R$0.52 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5753168701,Kit Ferramentas 18 Itens Martelete Esmerilhadeira Mala Verme,MDR32 Kits Mala Emtop,2129.71,SEM CUSTO,0.5,1,0,0.0,0,,,,,,,gasto R$0.50 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069788954,Kit 5 Caixa De Embutir 4x2 Amarela Tramontina,MDR16 Materiais Elétricos 8,20.88,SEM CUSTO,0.35,1,0,0.0,0,,,,,,,gasto R$0.35 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320698,Spot Led De Embutir Black+decker Redondo 3w Branco Quente,MDR25 Iluminação 6,19.49,SEM CUSTO,0.34,2,0,0.0,0,,,,,,,gasto R$0.34 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8150464798,2 Jogos Chave Phillips 3 Peças Ponta Cruz Cabo Amarelo,MDR5 Ferramentas Manuais 1,20.52,SEM CUSTO,0.32,2,0,0.0,0,,,,,,,gasto R$0.32 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634653623,Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 32a,MDR11 Materiais Elétricos 3,43.41,19.91,0.3,3,0,0.0,0,,,,8.42,42.3,8.42,gasto R$0.30 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7790693568,Painel Led De Sobrepor Quadrado 12w Branco Frio Para Teto 12,MDR24 Iluminação 5,23.74,19.9,0.26,3,0,0.0,922.0,,,0.0,-8.29,-41.7,-8.29,gasto R$0.26 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549915929,10 Rolos Fita Isolante 10m X 18mm Branca Black+decker Branco,MDR3,47.74,21,0.22,1,0,0.0,0,,,,10.69,50.9,10.69,gasto R$0.22 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8042086116,Spot De Led Blumenau Mr16 Quadrado 6w 6500k 127/220v Branco,MDR25 Iluminação 6,21.17,6.45,0.19,2,0,0.0,0,,,,3.09,47.9,3.09,gasto R$0.19 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022345,Tomada 20a 2p+t Vermelha 4x2 Radial Ouro Conjunto Branco,MDR19 Materiais Elétricos 11,21.93,6.85,0.18,1,0,0.0,0,,,,3.22,47.0,3.22,gasto R$0.18 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8165973356,Parafusadeira Furadeira Sem Fio 21v 2 Baterias Maleta Vermel,MDR2,119.99,SEM CUSTO,0.15,1,0,0.0,0,,,,,,,gasto R$0.15 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139040658,Kit Fita Isolante 10m Black Decker E 100 Abraçadeiras Nylon ,MDR17 Materiais Elétricos 9,24.69,SEM CUSTO,0.14,1,0,0.0,0,,,,,,,gasto R$0.14 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069907988,Chave Apertar Torneira Lavatório 8 Em 1 Starfer Vermelho,MDR3,37.96,SEM CUSTO,0.13,1,0,0.0,0,,,,,,,gasto R$0.13 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5625906603,Kit 10 Caixa De Embutir 4x2 Amarela Tramontina Amarelo,MDR15 Materiais Elétricos 7,30.34,SEM CUSTO,0.1,1,0,0.0,0,,,,,,,gasto R$0.10 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5625906573,Kit 3 Caixa De Embutir 4x2 Amarela Tramontina,MDR16 Materiais Elétricos 8,15.16,SEM CUSTO,0.09,1,0,0.0,14.99,,,0.6,,,,gasto R$0.09 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027088716,Chave Torx T20 100mm Crhomo Vanadium Eda 8jn Resistência Alt,MDR6 Ferramentas Manuais 2,19.99,5.6,0.07,1,0,0.0,0,,,,2.84,50.7,2.84,gasto R$0.07 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551634303,Placa Cega 4x4 Radial Branca Tampa Para Caixa Elétrica,MDR18 Materiais Elétricos 10,17.31,SEM CUSTO,0.07,1,0,0.0,0,,,,,,,gasto R$0.07 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8102751578,"Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix",Campanha Mercado Livre,15.41,SEM CUSTO,0.05,1,0,0.0,0,,,,,,,gasto R$0.05 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8211227198,Kit Ferramentas 17 Itens Martelete Parafusadeira Mala Vermel,MDR32 Kits Mala Emtop,1766.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8174176688,Antena Digital Tv Lelong Le-3094-3 Uhf Vhf Cabo 5m 4k Preto,MDR9 Materiais Elétricos 1,39.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8165295628,Fechadura Digital Inteligente Biometria Cartão Maçaneta Pret,MDR2,319.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8160357620,Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Vermelho,MDR14 Materiais Elétricos 6,47.33,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8159509694,10 Rolos Fita Isolante 10m X 18mm Branca Black+decker Branco,MDR3,47.74,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8150464972,Estilete Profissional Emborrachado 18mm Trava 3 Peças,MDR7 Ferramentas Manuais 3,26.03,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8150464794,6 Chaves De Fenda Haste Longa Cabo Verde 2 Jogos De 3,MDR5 Ferramentas Manuais 1,18.9,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8150464782,Placa Cega 4x2 Radial Branca Tampa Caixa Elétrica 3 Peças,MDR18 Materiais Elétricos 10,23.4,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8150428806,Detector De Tensão Luminoso Starfer Chave Teste 500v 3 Peças,MDR6 Ferramentas Manuais 2,21.55,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8149990976,Disjuntor Bipolar 50a Curva C 3ka Din Steck Sdd62c50,MDR11 Materiais Elétricos 3,78.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139536922,Kit 3 Interruptores E 3 Tomadas 20a Radial Ouro Caixa 4x2 Br,MDR16 Materiais Elétricos 8,89.83,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139524088,Kit 5 Interruptores E 5 Tomadas 20a Radial Ouro Caixa 4x2 Br,MDR16 Materiais Elétricos 8,139.46,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139523984,Kit 3 Interruptores Simples E 3 Tomadas 10a Radial Caixa 4x2,MDR16 Materiais Elétricos 8,82.19,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139523962,Kit Interruptor Simples E Tomada 10a Radial Ouro Caixa 4x2 B,MDR17 Materiais Elétricos 9,40.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139511476,Kit 10 Interruptores Duplos E 10 Tomadas Duplas Radial 4x2 B,MDR15 Materiais Elétricos 7,338.4,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139511446,Kit 3 Interruptores Duplos E 3 Tomadas Duplas Radial Caixa B,MDR16 Materiais Elétricos 8,119.34,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139511408,Kit 10 Interruptores E 10 Tomadas 20a Radial Ouro Caixa 4x2 ,MDR15 Materiais Elétricos 7,251.95,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139511330,Kit 10 Interruptores Simples E 10 Tomadas 10a Radial Caixa B,MDR15 Materiais Elétricos 7,226.82,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139499208,Kit 5 Interruptores Duplos E 5 Tomadas Duplas Radial Caixa B,MDR16 Materiais Elétricos 8,183.89,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139499080,Kit Interruptor Simples E Tomada 20a Radial Ouro Caixa 4x2 B,MDR17 Materiais Elétricos 9,44.36,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139499030,Kit 5 Interruptores Simples E 5 Tomadas 10a Radial Caixa 4x2,MDR17 Materiais Elétricos 9,126.72,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139055478,Kit Aplicador De Silicone Durax E 3 Pu40 Pratik 360g Branco,MDR29 Armarinho 3,93.54,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139055378,Kit Quadro Perlex 6/8 Sobrepor Com 6 Disjuntores Steck Branc,MDR17 Materiais Elétricos 9,164.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139053694,Kit 2 Fitas Isolantes 10m E 200 Abraçadeiras 140mm E 280mm P,MDR16 Materiais Elétricos 8,65.97,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139053664,"Kit 2 Fitas Isolantes, Fita Vhb 3m E 200 Abraçadeiras Nylon ",MDR16 Materiais Elétricos 8,76.63,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139042372,Kit Aplicador De Silicone Durax E 2 Pu40 Pratik Branco 360g,MDR28 Armarinho 2,72.96,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139040724,"Kit Dupla Face 3m Vhb, Fita Isolante E 100 Abraçadeiras Pret",MDR17 Materiais Elétricos 9,63.26,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139040702,Kit Fita Isolante 10m E 200 Abraçadeiras Nylon 100mm E 200mm,MDR17 Materiais Elétricos 9,44.56,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139029478,Kit Aplicador De Silicone Durax E 5 Pu40 Pratik Branco 360g,MDR29 Armarinho 3,126.18,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8139029418,Kit Aplicador De Silicone Durax E 3 Pu40 Pratik Branco 360g,MDR29 Armarinho 3,88.6,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320846,"Abracadeira Nylon Foxlux Branca 3,5mmx280mm Com 100 Pecas Br",MDR27 Armarinho 1,37.35,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320810,"Abraçadeira Nylon 280 X 4,8mm Foxlux Branca 100 Unidades Bra",MDR27 Armarinho 1,42.82,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320764,Disjuntor Din Monopolar Curva C 16a Steck,MDR12 Materiais Elétricos 4,20.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320742,Disjuntor Bipolar Elitek 80a 415v Curva C 6ka Automático,MDR9 Materiais Elétricos 1,144.32,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320620,Disjuntor Monopolar Steck Serie 6ka Curva C 40a - Sdzd61c40,MDR14 Materiais Elétricos 6,29.08,SEM CUSTO,0.0,0,0,0.0,23.28,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8129320576,Jogo De Chave De Fenda E Philips 6 7pz Eda Peças,MDR7 Ferramentas Manuais 3,47.94,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8100355296,Kit 3 Chaves De Fenda Haste Longa Cabo Verde,MDR7 Ferramentas Manuais 3,14.28,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090606658,Silicone Orbived Uso Geral Acético 240g Branco,MDR31 Armarinho 5,26.12,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090606578,Fita Dupla Face 3m Uso Interno 5 Metros 12mm Quadro Espelho ,Campanha Mercado Livre,29.99,SEM CUSTO,0.0,0,0,0.0,100.9,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090538742,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,214.3,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537656,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,185.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537638,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,306.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537622,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,263.7,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537600,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,306.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537590,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,263.7,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537164,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,117.88,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537112,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,242.09,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537100,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,432.72,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537070,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,236.53,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537064,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,166.84,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537054,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,432.72,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537034,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,368.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090537010,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,166.84,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090525618,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,131.73,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090525598,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,289.94,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090525570,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,131.73,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090525504,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,169.92,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090525016,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,170.54,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090513254,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,289.94,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090513240,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,185.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090513226,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,338.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090512686,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,443.83,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090512644,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,443.83,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090512600,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,368.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090511552,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,117.88,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090500234,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,170.54,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8090500222,Painel Led Blumenau 127/220v Branco 18w Embutir,MDR23 Iluminação 4,169.92,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079225344,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 16a,MDR10 Materiais Elétricos 2,46.25,22.7,0.0,0,0,0.0,0,,,,8.03,35.4,8.03,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079225324,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 10a,MDR10 Materiais Elétricos 2,46.25,22.7,0.0,0,0,0.0,0,,,,8.03,35.4,8.03,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079225256,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 32a,MDR12 Materiais Elétricos 4,21.56,6.7,0.0,0,0,0.0,0,,,,3.17,47.3,3.17,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202562,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 25a,MDR10 Materiais Elétricos 2,46.25,22.7,0.0,0,0,0.0,0,,,,8.03,35.4,8.03,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202542,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 20a,MDR10 Materiais Elétricos 2,46.25,22.7,0.0,0,0,0.0,0,,,,8.03,35.4,8.03,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202418,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 25a,MDR12 Materiais Elétricos 4,21.56,6.7,0.0,0,0,0.0,0,,,,3.17,47.3,3.17,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202388,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 16a,MDR12 Materiais Elétricos 4,22.0,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202368,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 10a,MDR12 Materiais Elétricos 4,21.56,6.7,0.0,0,0,0.0,0,,,,3.17,47.3,3.17,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8079202344,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 6a,MDR12 Materiais Elétricos 4,22.0,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072252916,Adesivo Selante Pu40 Pratik Branco 360g,MDR27 Armarinho 1,27.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072251822,"Abraçadeira Nylon Foxlux 100x2,5mm 100 Unidades Branco",MDR27 Armarinho 1,15.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072251752,Disjuntor Bipolar Steck 10a Curva C 3ka Trilho Din,MDR10 Materiais Elétricos 2,48.49,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072209490,Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din,MDR11 Materiais Elétricos 3,42.08,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072209356,"Abraçadeira Nylon Foxlux 200x2,5mm Branca 100 Unidades Branc",MDR27 Armarinho 1,23.06,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072209344,"Abraçadeira Nylon Foxlux 140x2,5mm Branca 100 Unidades Branc",MDR27 Armarinho 1,20.02,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072209318,"Abraçadeira Nylon Foxlux 100x2,5mm 100 Unidades Preto",MDR27 Armarinho 1,15.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8072201836,Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k ,MDR25 Iluminação 6,215.38,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069935732,Super Cola Instantânea Unipega 20g 10 Unidades Transparente,MDR31 Armarinho 5,71.75,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069934826,Espelho De Tomada 4x4 3+3 Módulos Radial Pollar Branco,MDR14 Materiais Elétricos 6,17.09,4.63,0.0,0,0,0.0,0,,,,2.4,51.9,2.4,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069934676,Tomada Dupla 10a 4x2 Radial Ouro Distanciada Conjunto Branco,MDR19 Materiais Elétricos 11,26.21,9.6,0.0,0,0,0.0,0,,,,4.07,42.4,4.07,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069934598,Disjuntor Curva C Bipolar 20a 3ka Din Elitek Ed3,MDR12 Materiais Elétricos 4,46.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069908216,Disjuntor Curva C Bipolar 16a 3ka Din Elitek Ed3,MDR11 Materiais Elétricos 3,46.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8069907944,Engate Flexível 1/2 100cm Pvc Krona 3 Unidades,MDR28 Armarinho 2,39.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8054236564,Conj Placa 4x4 P/ 2 Módulos Horizontais Linha Sleek Branco,MDR9 Materiais Elétricos 1,29.06,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8042187588,Tomada 2p+t 10a Radial Ouro Branca Conjunto 4x2 Branco,MDR19 Materiais Elétricos 11,19.37,5.2,0.0,0,0,0.0,0,,,,2.72,52.3,2.72,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8042096046,Spot De Led De Embutir Redondo Branca Eco 3w Black + Decker ,MDR25 Iluminação 6,19.22,5.1,0.0,0,0,0.0,0,,,,2.69,52.8,2.69,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8042085610,Tomada 3 Pólos 10a Branco Radial Linha Pérola Bivolt,MDR19 Materiais Elétricos 11,16.96,4.69,0.0,0,0,0.0,0,,,,2.41,51.3,2.41,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027088750,Chave De Fenda Isolada Sata 1/4 X6  Para 1000v Com Cabo Ergo,MDR6 Ferramentas Manuais 2,37.56,16.9,0.0,0,0,0.0,0,,,,6.3,37.3,6.3,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027088630,Chave Torx T25 X 100mm Eda Ponta Magnética Aço Carbono,MDR6 Ferramentas Manuais 2,21.24,6.4,0.0,0,0,0.0,0,,,,3.09,48.3,3.09,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027075780,Jogo Chave Fenda Phillips Eda 6 Peças Cabo Borracha Imantado,MDR7 Ferramentas Manuais 3,58.52,29,0.0,0,0,0.0,42.92,,,,10.21,35.2,10.21,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB8027063686,Chave De Fenda - Isolada - 1/8 X6 - Sata,MDR5 Ferramentas Manuais 1,27.76,SEM CUSTO,0.0,0,0,0.0,20.88,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7986182086,Placa 4x4 Para 6 Módulos Radial Branca Espelho,MDR18 Materiais Elétricos 10,17.31,4.77,0.0,0,0,0.0,0,,,,2.45,51.3,2.45,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985532436,Antena Digital Pix 4k Ultra Hd Interna Externa Cabo 1.8m Pre,MDR9 Materiais Elétricos 1,38.81,17.36,0.0,0,0,0.0,27.16,,,,6.5,37.5,6.5,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985509644,Caixa Tomada Externa 10a Radial Sistema X Branco,MDR9 Materiais Elétricos 1,21.39,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985509578,Chave Teste Digital 12-220v Display Lcd Lampada 1pc Sparta P,MDR6 Ferramentas Manuais 2,20.77,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985509276,Jogo De Chave De Fenda E Philips 6 7pz Eda Peças,MDR7 Ferramentas Manuais 3,47.94,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7985509070,Adaptador Sds Plus Para Mandril 1/2 Pol. Starfer,MDR4 Ferramentas Elétricas 1,15.82,3.7,0.0,0,0,0.0,0,,,,2.14,57.8,2.14,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7984313078,Disjuntor Bipolar Elitek 80a 415v Curva C 6ka Automático,MDR9 Materiais Elétricos 1,144.32,76.4,0.0,0,0,0.0,0,,,,25.9,33.9,25.9,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7984303866,Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 22cm 1,MDR24 Iluminação 5,33.75,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7796891330,Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3,MDR17 Materiais Elétricos 9,58.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7796737748,Spot Led Embutir Redondo 6w 6500k Branco Blumenau 127/220v,MDR26 Iluminação 7,21.3,SEM CUSTO,0.0,0,0,0.0,50.04,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7790910310,Interruptor Simples Linha Ouro Branca Modular Radial 10 A 25,MDR15 Materiais Elétricos 7,17.04,4.82,0.0,0,0,0.0,0,,,,2.43,50.4,2.43,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7790840900,Bateria Black & Decker High Ultra Alkaline - 9v 6lr61,MDR4 Ferramentas Elétricas 1,30.07,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7790791300,Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker,MDR18 Materiais Elétricos 10,26.65,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB7790689746,Painel Led Quadrado Blumenau 24w 6500k Branco Frio Bivolt 12,MDR24 Iluminação 5,41.63,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5753140845,Kit Mala Ferramentas Emtop Completo Eletricista 15 Itens Ver,MDR32 Kits Mala Emtop,639.16,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5753073151,Kit Mala Ferramentas Emtop Parafusadeira 21v Completo,MDR32 Kits Mala Emtop,784.62,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5753024259,Kit Mala Ferramentas Emtop Parafusadeira 21v Completo,MDR32 Kits Mala Emtop,679.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5734043667,Martelete Perfurador Rompedor Ranger 2000w 220v 12j Sds Plus,MDR2,1199.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5733938735,Furadeira Impacto Emtop 680w 220v Mandril 13mm Reversível Ve,MDR2,239.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5712193739,Parafusadeira Furadeira Sem Fio 12v Bateria Carregador Azul ,MDR2,109.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5711526823,Fechadura Digital Inteligente Biometria Cartão Maçaneta Pret,MDR2,299.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5707461901,Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Azul,MDR14 Materiais Elétricos 6,47.33,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5707389161,Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Verde,MDR14 Materiais Elétricos 6,47.33,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5688152531,Kit Aplicador De Silicone Durax E 5 Pu40 Pratik 360g Branco,MDR29 Armarinho 3,131.12,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5688134881,Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso,MDR7 Ferramentas Manuais 3,64.4,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5688134091,"Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves",MDR28 Armarinho 2,26.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685333793,Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ,MDR30 Armarinho 4,14.95,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685333697,Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix,MDR29 Armarinho 3,57.24,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685333671,Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix,MDR29 Armarinho 3,33.73,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685333111,"Parafuso Drywall 3,5x45 Ponta Broca Jomarca",MDR30 Armarinho 4,22.93,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685321069,Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix,MDR29 Armarinho 3,20.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685320949,Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix,MDR30 Armarinho 4,19.6,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685320535,"Parafuso Drywall 3,5x45 Ponta Broca Jomarca",MDR30 Armarinho 4,15.83,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685308049,Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ,MDR30 Armarinho 4,31.64,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685308027,Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  ,MDR30 Armarinho 4,21.76,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685297083,Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix,MDR30 Armarinho 4,54.73,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685297077,Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix,MDR30 Armarinho 4,32.4,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685296969,"Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",MDR30 Armarinho 4,23.04,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685296945,"Parafuso Drywall 3,5x25 Ponta Agulha Jomarca",MDR30 Armarinho 4,15.34,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685296695,"Parafuso Drywall 3,5x45 Ponta Broca Jomarca",MDR30 Armarinho 4,34.44,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5685056979,Aplicador De Silicone Durax 9 Polegadas Aço Carbono Preto,MDR3,26.81,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5679175665,Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 22cm 1,MDR24 Iluminação 5,33.75,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5679175571,Disjuntor Unipolar Trilho Din Steck Sd61c40a Curva C 40a,MDR14 Materiais Elétricos 6,24.18,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5679175519,Talhadeira Sds Plus 250 Mm 7032055 Mtx,MDR8 Ferramentas Manuais 4,26.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5679175475,Interruptor Simples Linha Ouro Branca Modular Radial 10 A 25,MDR15 Materiais Elétricos 7,17.04,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5679175369,Disjuntor Automático Monopolar Steck De 10a Para Trilho Din,MDR9 Materiais Elétricos 1,20.3,SEM CUSTO,0.0,0,0,0.0,28.86,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5653126003,Jogo Chave Phillips 3 Peças Ponta Cruz Cabo Amarelo,MDR7 Ferramentas Manuais 3,14.28,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5652764131,Disjuntor Mono 1p 25a 3ka Steck Sdd61c25,MDR12 Materiais Elétricos 4,20.99,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5652638969,Kit 4 Chaves Phillips Cabo Verde Tamanhos Variados,MDR7 Ferramentas Manuais 3,15.82,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644177061,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,94.49,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644165119,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,214.3,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644165101,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,136.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644160717,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,247.48,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644160695,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,136.67,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644152569,Painel Led Blumenau 127/220v Branco 12w Sobrepor,MDR23 Iluminação 4,247.48,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644135607,Painel Led Blumenau 127/220v Branco 18w Sobrepor,MDR23 Iluminação 4,338.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644135065,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,377.92,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644135051,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,242.09,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644135015,Painel Led Blumenau 127/220v Branco 24w Sobrepor,MDR23 Iluminação 4,377.92,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5644134941,Painel Led Blumenau 127/220v Branco 24w Embutir,MDR23 Iluminação 4,236.53,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634712235,Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 50,MDR14 Materiais Elétricos 6,66.72,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634653697,Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 63,MDR14 Materiais Elétricos 6,89.24,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646839,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 63a,MDR10 Materiais Elétricos 2,46.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646815,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 50a,MDR10 Materiais Elétricos 2,46.25,24.2,0.0,0,0,0.0,0,,,,6.53,27.0,6.53,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646781,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 32a,MDR10 Materiais Elétricos 2,46.25,22.7,0.0,0,0,0.0,0,,,,8.03,35.4,8.03,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646709,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 6a,MDR10 Materiais Elétricos 2,46.25,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646689,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 63a,MDR12 Materiais Elétricos 4,22.0,7.2,0.0,0,0,0.0,0,,,,3.04,42.2,3.04,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646655,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 40a,MDR12 Materiais Elétricos 4,22.33,7.2,0.0,0,0,0.0,0,,,,3.32,46.1,3.32,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634646609,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 20a,MDR12 Materiais Elétricos 4,21.56,6.7,0.0,0,0,0.0,67.08,,,,3.17,47.3,3.17,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634642207,Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 40a,MDR10 Materiais Elétricos 2,48.57,24.2,0.0,0,0,0.0,0,,,,8.49,35.1,8.49,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5634642079,Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 50a,MDR12 Materiais Elétricos 4,22.0,7.2,0.0,0,0,0.0,0,,,,3.04,42.2,3.04,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5628303909,"Abraçadeira Nylon Foxlux 200x3,5mm Branca 100 Unidades Branc",MDR27 Armarinho 1,28.27,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5628303653,Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din,MDR14 Materiais Elétricos 6,22.14,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5628192601,Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k ,MDR25 Iluminação 6,89.74,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626052633,Caixa 4x2 De Tomada Embutir Amarela Tramontina 25 Unidades A,MDR9 Materiais Elétricos 1,60.48,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626052435,Spot Led Embutir Quadrado 5w 6500k Black+decker 127/220v Bra,MDR25 Iluminação 6,20.0,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626052037,Engate Flexível 1/2 100cm Pvc Krona Pia E Vaso,MDR28 Armarinho 2,16.0,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626023511,Tomada Sobrepor Externa 10a Radial Sistema X 3 Unidades Bran,MDR19 Materiais Elétricos 11,41.59,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022577,Super Cola Instantânea Unipega 20g 3 Unidades Transparente,MDR31 Armarinho 5,28.95,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022551,Super Cola Instantânea Unipega 20g 5 Unidades Transparente,MDR31 Armarinho 5,40.68,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022511,Spot Led Embutir Quadrado 8w 6500k Bivolt Blumenau 127/220v ,MDR25 Iluminação 6,26.97,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022387,Spot Led Embutir Quadrado 8w 3000k Bivolt Blumenau 127/220v ,MDR25 Iluminação 6,26.97,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626022273,Disjuntor Curva C Monopolar 25a 3ka Din Elitek Ed3,MDR12 Materiais Elétricos 4,21.56,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5626021603,Disjuntor Curva C Bipolar 63a Din Lukma,MDR12 Materiais Elétricos 4,45.02,21.9,0.0,0,0,0.0,0,,,,7.79,35.6,7.79,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5611819887,Cola Instantânea Líquida Unipega 007 20g Super Cola Versátil,MDR28 Armarinho 2,15.47,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5600873261,Modulo Rad Modular Br1803377 1tomada 20a Vermelho,MDR18 Materiais Elétricos 10,17.13,4.8,0.0,0,0,0.0,0,,,,2.44,50.8,2.44,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5588839491,Aparelho De Teste Voltagem Elétrica 110 - 460v Brasfort,MDR5 Ferramentas Manuais 1,29.94,12,0.0,0,0,0.0,0,,,,4.8,40.0,4.8,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5588839477,Caneta Digital P/ Teste De Voltagem E Corrente 8187 Brasfort,MDR5 Ferramentas Manuais 1,22.09,6.95,0.0,0,0,0.0,0,,,,3.26,46.8,3.26,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5588827761,Detector De Tensão Luminoso Starfer Chave Teste 500v 3x140mm,MDR6 Ferramentas Manuais 2,13.09,2.2,0.0,0,0,0.0,0,,,,1.65,74.8,1.65,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5556462627,Nível Western Ht-12 30cm 3 Bolhas Plástico Construção Civil,MDR3,26.83,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551685541,Sifão Sanfonado Krona Universal Branco 73cm Pia,MDR31 Armarinho 5,17.65,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551683753,Placa 4x4 Para 4 Módulos Radial Ouro Branca Espelho,MDR18 Materiais Elétricos 10,17.31,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551647151,Placa Cega 4x2 Radial Branca Tampa Para Caixa Elétrica,MDR18 Materiais Elétricos 10,13.79,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551082723,Chave Teste De Energia Eletrica 140mm 500v Prata Força,MDR6 Ferramentas Manuais 2,22.15,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551044635,Nível Western Ht-12 30cm 3 Bolhas Plástico Construção Civil,MDR3,28.77,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5551044139,Jogo Broca Widia Concreto 5 Pecas 4a10mm - Makita D03894,MDR3,46.88,SEM CUSTO,0.0,0,0,0.0,135.96,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5550003203,Kit 5 Cola Instantânea Tekbond 793 20g Transparente Reparos,MDR28 Armarinho 2,66.09,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549935975,Disjuntor Automático Elitek Ed6 125a Bipolar Curva C 10ka 41,MDR9 Materiais Elétricos 1,142.7,76.4,0.0,0,0,0.0,0,,,,25.73,33.7,25.73,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549905517,Alicate Universal Profissional Jomarca 8  Isolado E Emborrac,MDR5 Ferramentas Manuais 1,45.46,21.9,0.0,0,0,0.0,0,,,,7.84,35.8,7.84,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549881193,Dispositivo Protetor De Surto Dps 12ka 275v Classe 2 Lukma,MDR14 Materiais Elétricos 6,52.45,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5549753293,Kit 5 Adaptador De Tomada Luster 3 Pinos 3 Saídas 10a,MDR16 Materiais Elétricos 8,28.81,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5438244247,Alicate Universal Profissional 8 Polegadas Eda,MDR3,31.32,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5438127137,Trena Emtop 3m X 16mm Emborrachada Aço Auto-travamento Magné,MDR3,26.81,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5378330849,Alicate Universal Emtop  8'' Cabeça De Aço E Cabo De Borrach,MDR3,49.99,24.9,0.0,0,0,0.0,0,,,,4.84,19.4,4.84,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5378326649,Estilete Profissional Emborrachado 18mm Trava - 1 Lâmina,MDR6 Ferramentas Manuais 2,14.54,3.2,0.0,0,0,0.0,0,,,,1.94,60.5,1.94,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5378237483,Alicate De Corte Lateral Diagonal 6  Emtop Cabo Ergonômico A,MDR3,32.05,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5378148515,Disjuntor Bipolar Din Curva C 6a Lukma,MDR9 Materiais Elétricos 1,45.02,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5372356695,Torneira De Bancada Green Faucet Para Pia,MDR31 Armarinho 5,29.41,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
+3-sem dados,MLB5372142445,Luminária Led Painel 24w Quadrado Parede Luz Amarela Branco,MDR20 Iluminação 1,54.27,SEM CUSTO,0.0,0,0,0.0,0,,,,,,,gasto R$0.00 e 0 venda por Ads em 30 dias: pouco dado
