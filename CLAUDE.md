@@ -39,6 +39,9 @@ Qualquer título, descrição, gancho, CTA, ficha técnica, foto ou vídeo que e
 - Número de ferramenta que calcula margem sobre o preço (ex.: AdMan) não é a margem do Paulo: recalcular sobre o custo antes de mostrar.
 - Erro de 25/12 (não repetir): apliquei os descontos pedidos como % do preço cheio; o Paulo falava em cima da margem. Quando ele pedir desconto a partir da lista de margens, tirar os pontos da margem sobre o custo, mostrar o preço e a margem que sobram e só então gravar com o "sim" dele.
 
+- **FAIXA DE MARGEM (Paulo, 25/12/2026):** "Não quero margem abaixo de 5 a acima de 20" e "Mantenha o acos no ads". Margem sobre o custo entre 5% e 20%. Anúncio no Ads: medir já com os 10% de ACOS. Anúncio fora do Ads: medir sem ACOS.
+- **SKILL `marketplace-growth-intelligence` DESCONTINUADA (Paulo, 25/12/2026):** "Não use isso, não funcionou por isso foi descontinuado". Não usar mais, para nada. Preço: calcular pela regra acima com dados da API, mostrar ao Paulo, gravar só com o "sim" dele e reler depois.
+
 # PREMISSA MÁXIMA (Paulo, 20/11/2026) — vale acima de todas as outras regras
 
 **NUNCA entregar ao Paulo nada faltando, com defeito ou que eu não saiba.**

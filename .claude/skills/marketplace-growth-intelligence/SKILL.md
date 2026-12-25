@@ -1,6 +1,7 @@
 ---
 name: marketplace-growth-intelligence
 description: Analisa e melhora rentabilidade, vendas, catálogo, SEO, kits e estoque em marketplaces. Use ao avaliar produtos, anúncios, preços, custos, vendas, concorrentes ou oportunidades de crescimento.
+disable-model-invocation: true
 ---
 
 # MDR Seller Intelligence — Marketplace Growth Intelligence
