@@ -78,7 +78,7 @@ Para as demais faixas com custo fixo fixo:
 Para preço a partir de R$ 79:
 `MC = 0,825P - C - 0,65 - frete_vendedor - outros_custos_variáveis`
 
-A classificação percentual é `MC / P × 100`, desde que todos os custos necessários estejam contemplados. Se houver custo variável desconhecido, mostrar margem parcial e status `INCOMPLETA`.
+A classificação percentual é `MC / C × 100` (C = custo do produto; Paulo, 25/12/2026), desde que todos os custos necessários estejam contemplados. Se houver custo variável desconhecido, mostrar margem parcial e status `INCOMPLETA`.
 
 A fórmula de preço-alvo deve ser resolvida dentro da faixa correspondente e validada contra os limites da faixa. Se o preço calculado cair em outra faixa, recalcular com a regra dessa outra faixa.
 
