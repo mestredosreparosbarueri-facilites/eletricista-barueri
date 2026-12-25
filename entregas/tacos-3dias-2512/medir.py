@@ -21,4 +21,4 @@ while 1:
     if o>=b['paging']['total']:break
 c=sum(d['cost'] for d in D.values());ra=sum(d['total_amount'] for d in D.values())
 R=dict(de=de,ate=ate,gasto=round(c,2),receita_ads=round(ra,2),faturamento=round(fat,2),pedidos=n,acos=round(c/ra*100,1) if ra else None,tacos=round(c/fat*100,1) if fat else None,ads=D,vendas=V)
-json.dump(R,open(f'{sys.path[0]}/medida_{de}_{ate}.json','w'));print({k:v for k,v in R.items() if k not in('ads','vendas')},'ativos',sum(d['status']=='active' for d in D.values()))
+json.dump(R,open(f'/home/user/eletricista-barueri/entregas/tacos-3dias-2512/medida_{de}_{ate}.json','w'));print({k:v for k,v in R.items() if k not in('ads','vendas')},'ativos',sum(d['status']=='active' for d in D.values()))
