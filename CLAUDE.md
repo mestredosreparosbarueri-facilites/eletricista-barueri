@@ -40,6 +40,7 @@ Qualquer título, descrição, gancho, CTA, ficha técnica, foto ou vídeo que e
 - Erro de 25/12 (não repetir): apliquei os descontos pedidos como % do preço cheio; o Paulo falava em cima da margem. Quando ele pedir desconto a partir da lista de margens, tirar os pontos da margem sobre o custo, mostrar o preço e a margem que sobram e só então gravar com o "sim" dele.
 
 - **FAIXA DE MARGEM (Paulo, 25/12/2026):** "Não quero margem abaixo de 5 a acima de 20" e "Mantenha o acos no ads". Margem sobre o custo entre 5% e 20%. Anúncio no Ads: medir já com os 10% de ACOS. Anúncio fora do Ads: medir sem ACOS.
+- **CUSTOS INFORMADOS PELO PAULO (25/12/2026), valem acima de qualquer nota ou cadastro; NUNCA perguntar de novo nem usar outro:** Steck 2P 50A = **19,99** (Martins); sifão copo Luconi 11,40; sifão universal (Flex Brasil) 3,99; veda rosca 3,99; chave 8x1 18,99; Tekbond 793 20g 7,07; antena Lelong LE-3094-3 20,70; extensão 30 m 39,20; parafusadeira 12V 74,99 e 21V 77,50; fechadura digital 177,00; kits mala Emtop: 15 itens 302,79, com parafusadeira 21V 382,79, 17 itens 922,69, 18 itens 1.122,59.
 - **SKILL `marketplace-growth-intelligence` DESCONTINUADA (Paulo, 25/12/2026):** "Não use isso, não funcionou por isso foi descontinuado". Não usar mais, para nada. Preço: calcular pela regra acima com dados da API, mostrar ao Paulo, gravar só com o "sim" dele e reler depois.
 
 # PREMISSA MÁXIMA (Paulo, 20/11/2026) — vale acima de todas as outras regras
