@@ -3,7 +3,7 @@ import sys,json,urllib.request
 exec(open('/tmp/claude-0/s/387704906097/scratchpad/steck_apl.py').read())
 de,ate=sys.argv[1:3]
 def A(u):return json.loads(urllib.request.urlopen(urllib.request.Request('https://api.mercadolibre.com'+u,headers={'Authorization':'Bearer '+T,'api-version':'2'}),timeout=30).read())
-M='clicks,prints,cost,acos,direct_amount,indirect_amount,total_amount,units_quantity';D={};o=0
+M='clicks,prints,cost,acos,direct_amount,indirect_amount,total_amount,units_quantity,direct_units_quantity,indirect_units_quantity,organic_units_quantity,organic_units_amount';D={};o=0
 while 1:
     r=A(f'/advertising/MLB/advertisers/3592855/product_ads/ads/search?limit=100&offset={o}&date_from={de}&date_to={ate}&metrics={M}');o+=100
     for x in r['results']:D[x['item_id']]=dict(status=x['status'],**{k:(x.get('metrics') or {}).get(k,0) or 0 for k in M.split(',')})
