@@ -2,6 +2,12 @@
 
 Versão de referência: regra informada pelo usuário em 08/12/2026. Não alterar limites ou tarifas sem autorização expressa e validação da vigência.
 
+**REGRA MÁXIMA DE MARGEM (Paulo, 25/12/2026), PARA SEMPRE.** Texto do Paulo: "Sempre como regra máxima, margem sempre em cima do custo do produto, não do preço cheio depois de taxas e impostos. Grave , para sempre".
+- Margem = lucro ÷ custo do produto. NUNCA lucro ÷ preço de venda. Vale para preço, desconto, promoção, Ads, Sinaleiro, relatório e qualquer conta.
+- Lucro = preço − tarifa − frete − etiqueta/embalagem − 4% de Simples − custo do produto. Com ACOS, tirar também os 10% do preço e dividir pelo mesmo custo.
+- Número de ferramenta que calcula margem sobre o preço (ex.: AdMan) não é a margem do Paulo: recalcular sobre o custo antes de mostrar.
+- Erro de 25/12 (não repetir): apliquei os descontos pedidos como % do preço cheio; o Paulo falava em cima da margem. Quando ele pedir desconto a partir da lista de margens, tirar os pontos da margem sobre o custo, mostrar o preço e a margem que sobram e só então gravar com o "sim" dele.
+
 ## 1. Sinaleiro por variação e canal
 
 | Cor | Margem de contribuição | Diretriz |
@@ -58,19 +64,8 @@ Custo fixo informado:
 
 Atenção: acima de R$ 79,00, não assumir frete igual a zero. Se o custo de frete suportado pelo vendedor não estiver disponível, informar que a margem é parcial e não classificar como definitiva.
 
-### Fórmulas de preço fornecidas para faixas com custo fixo fixo
-Para fechar 10%:
-`P = (C + F + 0,65) / 0,725`
-
-Para fechar 20%:
-`P = (C + F + 0,65) / 0,625`
-
-Onde:
-- `P` = preço de venda.
-- `C` = custo unitário confirmado do produto.
-- `F` = custo fixo aplicável à faixa.
-
-Essas fórmulas pressupõem Simples 4% + taxa ML 13,5% e margem percentual sobre o preço. Não se aplicam diretamente à faixa abaixo de R$ 12,50, porque nela o custo fixo é 50% do próprio preço.
+### Fórmulas antigas REVOGADAS (Paulo, 25/12/2026)
+As fórmulas com divisor 0,725 (10%) e 0,625 (20%) calculavam margem sobre o preço. Não usar. Vale só a margem sobre o custo do produto, com a fórmula aprovada em 19/12/2026 no CLAUDE.md.
 
 ### Cálculo correto por faixa
 Para preço abaixo de R$ 12,50, com custo fixo igual a 50% do preço:

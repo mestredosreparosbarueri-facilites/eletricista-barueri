@@ -31,6 +31,14 @@ Qualquer título, descrição, gancho, CTA, ficha técnica, foto ou vídeo que e
 - Se não houver skill para um item, procurar com find-skills. Se mesmo assim não houver, dizer "não tenho skill para isso" e NÃO publicar.
 - Erro de 28/11: escrevi título e descrição dos combos Elitek sozinho, escolhi as fotos sem avaliação e passei por uma única skill (seo-ecommerce). Não repetir.
 
+# REGRA MÁXIMA DE MARGEM (Paulo, 25/12/2026) — PARA SEMPRE
+
+**REGRA MÁXIMA DE MARGEM (Paulo, 25/12/2026), PARA SEMPRE.** Texto do Paulo: "Sempre como regra máxima, margem sempre em cima do custo do produto, não do preço cheio depois de taxas e impostos. Grave , para sempre".
+- Margem = lucro ÷ custo do produto. NUNCA lucro ÷ preço de venda. Vale para preço, desconto, promoção, Ads, Sinaleiro, relatório e qualquer conta.
+- Lucro = preço − tarifa − frete − etiqueta/embalagem − 4% de Simples − custo do produto. Com ACOS, tirar também os 10% do preço e dividir pelo mesmo custo.
+- Número de ferramenta que calcula margem sobre o preço (ex.: AdMan) não é a margem do Paulo: recalcular sobre o custo antes de mostrar.
+- Erro de 25/12 (não repetir): apliquei os descontos pedidos como % do preço cheio; o Paulo falava em cima da margem. Quando ele pedir desconto a partir da lista de margens, tirar os pontos da margem sobre o custo, mostrar o preço e a margem que sobram e só então gravar com o "sim" dele.
+
 # PREMISSA MÁXIMA (Paulo, 20/11/2026) — vale acima de todas as outras regras
 
 **NUNCA entregar ao Paulo nada faltando, com defeito ou que eu não saiba.**
