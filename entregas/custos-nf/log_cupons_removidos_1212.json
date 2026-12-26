@@ -1,0 +1,288 @@
+[
+ {
+  "id": "MLB7790689746",
+  "sku": "MDR005",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5372140791",
+  "sku": "MDR005",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB7796737740",
+  "sku": "MDR050",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB7796737748",
+  "sku": "MDR050",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8042086116",
+  "sku": "MDR9076",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8069907864",
+  "sku": "MDR040",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5626022511",
+  "sku": "MDR9075",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5626022387",
+  "sku": "MDR9074",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8072209136",
+  "sku": "MRT-4203878",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8072209120",
+  "sku": "MRT-4203877",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8079286006",
+  "sku": "MRT-4203890",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8079286000",
+  "sku": "MRT-4203889",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5634712157",
+  "sku": "MRT-4203884",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5634653587",
+  "sku": "MRT-4203885",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5634653623",
+  "sku": "MRT-4203888",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5653126003",
+  "sku": "CHSALDAO-PH3A",
+  "cupom": "C-MLB6960532",
+  "nome": "Cupom 50%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB6960532",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8100355296",
+  "sku": "CHSALDAO-FE3",
+  "cupom": "C-MLB6960532",
+  "nome": "Cupom 50%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB6960532",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5652764131",
+  "sku": "MRT-4203878",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 400,
+  "resp": "{\"message\":\"No offers found for item\",\"error\":\"bad_request\",\"status\":400,\"cause\":[]}",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB5679175665",
+  "sku": "MDR040",
+  "cupom": "C-MLB7035922",
+  "nome": "Cupom 10%",
+  "http": 400,
+  "resp": "{\"message\":\"No offers found for item\",\"error\":\"bad_request\",\"status\":400,\"cause\":[]}",
+  "depois": [
+   [
+    "C-MLB7035922",
+    "candidate"
+   ]
+  ]
+ },
+ {
+  "id": "MLB8079285964",
+  "sku": "STECK-2P-20A",
+  "cupom": "C-MLB7035837",
+  "nome": "Cupom 5%",
+  "http": 200,
+  "resp": "",
+  "depois": [
+   [
+    "C-MLB7035837",
+    "started"
+   ]
+  ],
+  "depois_reconferido": [
+   [
+    "C-MLB7035837",
+    "candidate"
+   ]
+  ]
+ }
+]

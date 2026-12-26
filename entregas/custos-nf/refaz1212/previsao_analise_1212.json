@@ -1,0 +1,553 @@
+{
+ "ativos": 283,
+ "ativos_com_nota": 230,
+ "ativos_sem_nota": [
+  [
+   "MLB5549753293",
+   "1",
+   78
+  ],
+  [
+   "MLB5372356695",
+   "1",
+   1
+  ],
+  [
+   "MLB5626021823",
+   "2",
+   200
+  ],
+  [
+   "MLB8079202388",
+   "ELITEK-1P-16A",
+   15
+  ],
+  [
+   "MLB5634646609",
+   "ELITEK-1P-20A",
+   15
+  ],
+  [
+   "MLB5634642079",
+   "ELITEK-1P-50A",
+   15
+  ],
+  [
+   "MLB5634646689",
+   "ELITEK-1P-63A",
+   15
+  ],
+  [
+   "MLB8079202344",
+   "ELITEK-1P-6A",
+   15
+  ],
+  [
+   "MLB8069934598",
+   "ELITEK-2P-20A",
+   15
+  ],
+  [
+   "MLB8079202542",
+   "ELITEK-2P-20A",
+   15
+  ],
+  [
+   "MLB5634646815",
+   "ELITEK-2P-50A",
+   15
+  ],
+  [
+   "MLB5634646839",
+   "ELITEK-2P-63A",
+   15
+  ],
+  [
+   "MLB5634646709",
+   "ELITEK-2P-6A",
+   15
+  ],
+  [
+   "MLB5688149061",
+   "KIT-H1-1112",
+   2
+  ],
+  [
+   "MLB5688149685",
+   "KIT-H2-1112",
+   5
+  ],
+  [
+   "MLB8139053932",
+   "KIT-Q1-1112",
+   1
+  ],
+  [
+   "MLB5626052619",
+   "KIT-RADIAL-4X2",
+   10
+  ],
+  [
+   "MLB5372395643",
+   "MDR006",
+   3
+  ],
+  [
+   "MLB5372360149",
+   "MDR006",
+   3
+  ],
+  [
+   "MLB5378232699",
+   "MDR012",
+   1
+  ],
+  [
+   "MLB5378177825",
+   "MDR012",
+   1
+  ],
+  [
+   "MLB7796977958",
+   "MDR072",
+   15
+  ],
+  [
+   "MLB5378171081",
+   "MDR072",
+   15
+  ],
+  [
+   "MLB7790687594",
+   "MDR079",
+   200
+  ],
+  [
+   "MLB8042703000",
+   "MDR080",
+   5
+  ],
+  [
+   "MLB5601408633",
+   "MDR080-K3",
+   1
+  ],
+  [
+   "MLB7796795868",
+   "MDR081",
+   5
+  ],
+  [
+   "MLB5626078323",
+   "MDR081",
+   5
+  ],
+  [
+   "MLB8090538742",
+   "PLAY12S30-K10",
+   100
+  ],
+  [
+   "MLB5644160717",
+   "PLAY12S30-K12",
+   83
+  ],
+  [
+   "MLB5644160679",
+   "PLAY12S30-K4",
+   250
+  ],
+  [
+   "MLB5644160695",
+   "PLAY12S30-K6",
+   166
+  ],
+  [
+   "MLB8090537622",
+   "PLAY18E30-K10",
+   100
+  ],
+  [
+   "MLB8090537638",
+   "PLAY18E30-K12",
+   83
+  ],
+  [
+   "MLB8090511552",
+   "PLAY18E30-K4",
+   250
+  ],
+  [
+   "MLB8090500222",
+   "PLAY18E30-K6",
+   166
+  ],
+  [
+   "MLB8090513254",
+   "PLAY18S30-K10",
+   100
+  ],
+  [
+   "MLB5644135607",
+   "PLAY18S30-K12",
+   83
+  ],
+  [
+   "MLB8090525618",
+   "PLAY18S30-K4",
+   250
+  ],
+  [
+   "MLB8090513240",
+   "PLAY18S30-K6",
+   166
+  ],
+  [
+   "MLB8090525598",
+   "PLAY18S65-K10",
+   100
+  ],
+  [
+   "MLB8090513226",
+   "PLAY18S65-K12",
+   83
+  ],
+  [
+   "MLB8090525570",
+   "PLAY18S65-K4",
+   250
+  ],
+  [
+   "MLB8090537656",
+   "PLAY18S65-K6",
+   166
+  ],
+  [
+   "MLB8090512600",
+   "PLAY24E30-K10",
+   100
+  ],
+  [
+   "MLB8090537100",
+   "PLAY24E30-K12",
+   83
+  ],
+  [
+   "MLB8090537064",
+   "PLAY24E30-K4",
+   250
+  ],
+  [
+   "MLB8090537070",
+   "PLAY24E30-K6",
+   166
+  ],
+  [
+   "MLB5644135065",
+   "PLAY24S30-K10",
+   100
+  ],
+  [
+   "MLB8090512686",
+   "PLAY24S30-K12",
+   83
+  ],
+  [
+   "MLB8090525016",
+   "PLAY24S30-K4",
+   250
+  ],
+  [
+   "MLB5644135051",
+   "PLAY24S30-K6",
+   166
+  ],
+  [
+   "MLB8079285964",
+   "STECK-2P-20A",
+   300
+  ]
+ ],
+ "no_natal": 67,
+ "anuncios_com_prejuizo": 22,
+ "teto": [
+  {
+   "sku": "Eda8UN",
+   "anuncios_ativos": 2,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [],
+   "estoques_lidos": [
+    112
+   ],
+   "estoque": 112,
+   "perda_unidade": 2.23,
+   "preco_pior": 21.64,
+   "anuncio_pior": "MLB7860006190",
+   "teto": 249.76,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "KIT-P3-1112",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [
+    "MLBU6295927094"
+   ],
+   "estoques_lidos": [
+    20
+   ],
+   "estoque": 20,
+   "perda_unidade": 1.66,
+   "preco_pior": 71.24,
+   "anuncio_pior": "MLB8139055478",
+   "teto": 33.2,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR005",
+   "anuncios_ativos": 4,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [
+    "MLBU5484828800"
+   ],
+   "estoques_lidos": [
+    1000
+   ],
+   "estoque": 1000,
+   "perda_unidade": 1.54,
+   "preco_pior": 35.54,
+   "anuncio_pior": "MLB8135363614",
+   "teto": 1540.0,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR016",
+   "anuncios_ativos": 2,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [
+    "MLBU6094424780"
+   ],
+   "estoques_lidos": [
+    1
+   ],
+   "estoque": 1,
+   "perda_unidade": 1.32,
+   "preco_pior": 108.74,
+   "anuncio_pior": "MLB5625986299",
+   "teto": 1.32,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR027",
+   "anuncios_ativos": 3,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [],
+   "estoques_lidos": [
+    500
+   ],
+   "estoque": 500,
+   "perda_unidade": 1.92,
+   "preco_pior": 18.79,
+   "anuncio_pior": "MLB5556599653",
+   "teto": 960.0,
+   "vendidas_30d": 3
+  },
+  {
+   "sku": "MDR031",
+   "anuncios_ativos": 3,
+   "anuncios_com_prejuizo": 3,
+   "user_products": [],
+   "estoques_lidos": [
+    1009
+   ],
+   "estoque": 1009,
+   "perda_unidade": 0.3,
+   "preco_pior": 21.77,
+   "anuncio_pior": "MLB5551044635",
+   "teto": 302.7,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR054",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    102
+   ],
+   "estoque": 102,
+   "perda_unidade": 0.83,
+   "preco_pior": 17.2,
+   "anuncio_pior": "MLB5551082723",
+   "teto": 84.66,
+   "vendidas_30d": 1
+  },
+  {
+   "sku": "MDR058",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    159
+   ],
+   "estoque": 159,
+   "perda_unidade": 0.12,
+   "preco_pior": 108.74,
+   "anuncio_pior": "MLB5549935975",
+   "teto": 19.08,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR074",
+   "anuncios_ativos": 2,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [],
+   "estoques_lidos": [
+    4
+   ],
+   "estoque": 4,
+   "perda_unidade": 1.34,
+   "preco_pior": 17.53,
+   "anuncio_pior": "MLB7790791300",
+   "teto": 5.36,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR9011",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    6
+   ],
+   "estoque": 6,
+   "perda_unidade": 18.78,
+   "preco_pior": 21.46,
+   "anuncio_pior": "MLB8027075780",
+   "teto": 112.68,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR9057",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    5
+   ],
+   "estoque": 5,
+   "perda_unidade": 0.63,
+   "preco_pior": 14.84,
+   "anuncio_pior": "MLB8027075766",
+   "teto": 3.15,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR9060",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    2
+   ],
+   "estoque": 2,
+   "perda_unidade": 0.78,
+   "preco_pior": 14.84,
+   "anuncio_pior": "MLB5588839477",
+   "teto": 1.56,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR9072",
+   "anuncios_ativos": 1,
+   "anuncios_com_prejuizo": 1,
+   "user_products": [],
+   "estoques_lidos": [
+    10
+   ],
+   "estoque": 10,
+   "perda_unidade": 0.86,
+   "preco_pior": 14.84,
+   "anuncio_pior": "MLB8042085946",
+   "teto": 8.6,
+   "vendidas_30d": 0
+  },
+  {
+   "sku": "MDR9078",
+   "anuncios_ativos": 2,
+   "anuncios_com_prejuizo": 2,
+   "user_products": [
+    "MLBU5969245967"
+   ],
+   "estoques_lidos": [
+    5
+   ],
+   "estoque": 5,
+   "perda_unidade": 0.14,
+   "preco_pior": 20.78,
+   "anuncio_pior": "MLB8069934836",
+   "teto": 0.7,
+   "vendidas_30d": 0
+  }
+ ],
+ "teto_total": 3322.77,
+ "dez_status": {
+  "paid": 30,
+  "partially_refunded": 1,
+  "cancelled": 2
+ },
+ "dez": {
+  "pedidos": 27,
+  "receita": 2049.54,
+  "tarifa": 233.52,
+  "frete": 363.43,
+  "imposto": 81.98,
+  "etiqueta": 17.55,
+  "mercadoria": 1232.93,
+  "lucro": 120.13,
+  "sem_custo_pedidos": 4,
+  "sem_custo_receita": 100.68
+ },
+ "dez_sem_custo": [
+  [
+   2000019993468132,
+   "2026-12-04",
+   [
+    "MLB7796731160"
+   ],
+   12.99
+  ],
+  [
+   2000019996029676,
+   "2026-12-04",
+   [
+    "MLB7796731160"
+   ],
+   38.97
+  ],
+  [
+   2000020010414604,
+   "2026-12-05",
+   [
+    "MLB7796731160"
+   ],
+   25.98
+  ],
+  [
+   2000020148672400,
+   "2026-12-11",
+   [
+    "MLB5372104037"
+   ],
+   22.74
+  ]
+ ],
+ "parcial": [
+  [
+   2000019937302780,
+   "2026-12-02",
+   104.28,
+   34.76
+  ]
+ ]
+}

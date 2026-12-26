@@ -1,0 +1,1196 @@
+{
+ "MLB5626022577": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "723793-MLA99589808406_122025",
+   "607444-MLB121888932606_122026",
+   "725119-MLA119281250053_102026",
+   "817821-MLA117664968266_102026",
+   "899077-MLA117664297216_102026",
+   "651812-MLA119281308495_102026",
+   "737816-MLA119281338819_102026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626022577.jpg",
+    "id_sai": "723793-MLA99589808406_122025",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626022577/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626022577_duvidas.jpg",
+    "id_sai": "607444-MLB121888932606_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626022577/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626022551": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "723793-MLA99589808406_122025",
+   "996985-MLB121889368298_122026",
+   "725119-MLA119281250053_102026",
+   "817821-MLA117664968266_102026",
+   "899077-MLA117664297216_102026",
+   "651812-MLA119281308495_102026",
+   "737816-MLA119281338819_102026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626022551.jpg",
+    "id_sai": "723793-MLA99589808406_122025",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626022551/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626022551_duvidas.jpg",
+    "id_sai": "996985-MLB121889368298_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626022551/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB8069935732": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "723793-MLA99589808406_122025",
+   "886078-MLB121889278344_122026",
+   "725119-MLA119281250053_102026",
+   "817821-MLA117664968266_102026",
+   "899077-MLA117664297216_102026",
+   "651812-MLA119281308495_102026",
+   "737816-MLA119281338819_102026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8069935732.jpg",
+    "id_sai": "723793-MLA99589808406_122025",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8069935732/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8069935732_duvidas.jpg",
+    "id_sai": "886078-MLB121889278344_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8069935732/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626052633": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "875806-MLA96714234979_102025",
+   "990218-MLB122715719777_112026",
+   "762621-MLB122664027633_112026",
+   "981962-MLB123574875649_122026",
+   "611243-MLB123574875671_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626052633.jpg",
+    "id_sai": "875806-MLA96714234979_102025",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626052633/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 3,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5626052633.jpg",
+    "id_sai": "981962-MLB123574875649_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626052633/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5549753293": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "789790-MLB122666595165_112026",
+   "786012-MLB123725337457_122026",
+   "831258-MLB123574763635_122026",
+   "746052-MLB123575881625_122026",
+   "904720-MLB123575028391_122026",
+   "736601-MLB123574584195_122026",
+   "945154-MLB121755227656_122026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5549753293.jpg",
+    "id_sai": "789790-MLB122666595165_112026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5549753293/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5549753293_duvidas.jpg",
+    "id_sai": "786012-MLB123725337457_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5549753293/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5549753293.jpg",
+    "id_sai": "831258-MLB123574763635_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5549753293/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5601408633": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "789790-MLB122666595165_112026",
+   "622233-MLB121889513910_122026",
+   "940649-MLB123574524683_122026",
+   "993521-MLB123575233509_122026",
+   "878860-MLB123575497243_122026",
+   "851917-MLB121746081216_122026",
+   "801325-MLB121754200154_122026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5601408633.jpg",
+    "id_sai": "789790-MLB122666595165_112026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5601408633/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5601408633_duvidas.jpg",
+    "id_sai": "622233-MLB121889513910_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5601408633/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5601408633.jpg",
+    "id_sai": "940649-MLB123574524683_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5601408633/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626021823": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "809717-MLB121910037781_112026",
+   "786798-MLB123724847771_122026",
+   "967213-MLA100114917775_122025",
+   "739491-MLB123575055061_122026",
+   "873831-MLB123574761953_122026",
+   "727311-MLB123575761171_122026",
+   "679444-MLB121745435318_122026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626021823.jpg",
+    "id_sai": "809717-MLB121910037781_112026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626021823/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626021823_duvidas.jpg",
+    "id_sai": "786798-MLB123724847771_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626021823/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 3,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5626021823.jpg",
+    "id_sai": "739491-MLB123575055061_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626021823/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB8069907944": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "737895-MLB120457662906_112026",
+   "689824-MLB121889278688_122026",
+   "950619-MLA79996101461_102024",
+   "716468-MLA79745443498_102024",
+   "807270-MLA79996306629_102024",
+   "815778-MLA79996101471_102024",
+   "770425-MLB120455681190_112026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8069907944.jpg",
+    "id_sai": "737895-MLB120457662906_112026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8069907944/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8069907944_duvidas.jpg",
+    "id_sai": "689824-MLB121889278688_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8069907944/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626023511": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "678541-MLA117380498979_092026",
+   "616854-MLB121889137584_122026",
+   "899452-MLA115358655698_082026",
+   "696827-MLA116772414887_082026",
+   "968927-MLB123574964165_122026",
+   "972015-MLB123575877477_122026",
+   "922264-MLB123575670709_122026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626023511.jpg",
+    "id_sai": "678541-MLA117380498979_092026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626023511/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626023511_duvidas.jpg",
+    "id_sai": "616854-MLB121889137584_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626023511/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5626023511.jpg",
+    "id_sai": "968927-MLB123574964165_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626023511/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626051863": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "870370-MLA107247333479_022026",
+   "944883-MLB123724847187_122026",
+   "776052-MLA106596678952_022026",
+   "738536-MLA106596269728_022026",
+   "637865-MLA107247036993_022026",
+   "996618-MLA107246451473_022026",
+   "803736-MLA107247096497_022026",
+   "875394-MLA106595594272_022026",
+   "999493-MLA106596679004_022026",
+   "963892-MLA107247685511_022026"
+  ],
+  "n_fotos": 10,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626051863.jpg",
+    "id_sai": "870370-MLA107247333479_022026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626051863/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626051863_duvidas.jpg",
+    "id_sai": "944883-MLB123724847187_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626051863/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB5626078323": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "677140-MLA98412123828_112025",
+   "780058-MLB123725018203_122026",
+   "955782-MLA98412513270_112025",
+   "993079-MLA98413134850_112025",
+   "964286-MLB121745520000_122026",
+   "859100-MLB123575995033_122026",
+   "749588-MLB123575995047_122026"
+  ],
+  "n_fotos": 7,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB5626078323.jpg",
+    "id_sai": "677140-MLA98412123828_112025",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626078323/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB5626078323_duvidas.jpg",
+    "id_sai": "780058-MLB123725018203_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626078323/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "quantas",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/quantas/nova_MLB5626078323.jpg",
+    "id_sai": "964286-MLB121745520000_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB5626078323/quantas.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ "MLB8139536922": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "742008-MLB121789779708_122026",
+   "870793-MLB121889607970_122026",
+   "672018-MLB123620689935_122026",
+   "953356-MLB123620927059_122026",
+   "909129-MLB121790541818_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139536922.jpg",
+    "id_sai": "742008-MLB121789779708_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139536922/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139536922_duvidas.jpg",
+    "id_sai": "870793-MLB121889607970_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139536922/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139536922_2.jpg",
+    "id_sai": "672018-MLB123620689935_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139536922/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139536922_4.jpg",
+    "id_sai": "909129-MLB121790541818_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139536922/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139524088": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "844503-MLB121789691418_122026",
+   "700618-MLB121889174218_122026",
+   "870669-MLB123622285653_122026",
+   "730961-MLB123621046185_122026",
+   "730982-MLB123622226447_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139524088.jpg",
+    "id_sai": "844503-MLB121789691418_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139524088/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139524088_duvidas.jpg",
+    "id_sai": "700618-MLB121889174218_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139524088/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139524088_2.jpg",
+    "id_sai": "870669-MLB123622285653_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139524088/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139524088_4.jpg",
+    "id_sai": "730982-MLB123622226447_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139524088/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139523984": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "745914-MLB121789572918_122026",
+   "709593-MLB123725520051_122026",
+   "910569-MLB121789779358_122026",
+   "672951-MLB123622285177_122026",
+   "879947-MLB123622226023_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523984.jpg",
+    "id_sai": "745914-MLB121789572918_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523984/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139523984_duvidas.jpg",
+    "id_sai": "709593-MLB123725520051_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523984/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523984_2.jpg",
+    "id_sai": "910569-MLB121789779358_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523984/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523984_4.jpg",
+    "id_sai": "879947-MLB123622226023_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523984/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139523962": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "929755-MLB121789897834_122026",
+   "991918-MLB121889523184_122026",
+   "991737-MLB121790073318_122026",
+   "965498-MLB123622315039_122026",
+   "922328-MLB123621725809_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523962.jpg",
+    "id_sai": "929755-MLB121789897834_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523962/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139523962_duvidas.jpg",
+    "id_sai": "991918-MLB121889523184_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523962/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523962_2.jpg",
+    "id_sai": "991737-MLB121790073318_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523962/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139523962_4.jpg",
+    "id_sai": "922328-MLB123621725809_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139523962/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.001
+   }
+  ]
+ },
+ "MLB8139511476": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "817047-MLB123620927591_122026",
+   "666973-MLB121889608248_122026",
+   "965640-MLB123621904661_122026",
+   "929342-MLB121790250028_122026",
+   "860663-MLB121789898868_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511476.jpg",
+    "id_sai": "817047-MLB123620927591_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511476/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139511476_duvidas.jpg",
+    "id_sai": "666973-MLB121889608248_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511476/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511476_2.jpg",
+    "id_sai": "965640-MLB123621904661_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511476/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511476_4.jpg",
+    "id_sai": "860663-MLB121789898868_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511476/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139511446": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "663932-MLB123620720779_122026",
+   "653089-MLB121889463442_122026",
+   "912179-MLB121789898628_122026",
+   "721070-MLB121790190466_122026",
+   "961396-MLB121790483546_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511446.jpg",
+    "id_sai": "663932-MLB123620720779_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511446/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139511446_duvidas.jpg",
+    "id_sai": "653089-MLB121889463442_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511446/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511446_2.jpg",
+    "id_sai": "912179-MLB121789898628_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511446/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511446_4.jpg",
+    "id_sai": "961396-MLB121790483546_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511446/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139511408": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "613707-MLB121790660628_122026",
+   "853104-MLB121889435080_122026",
+   "803972-MLB123620780333_122026",
+   "945401-MLB123621400441_122026",
+   "925122-MLB123621904311_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511408.jpg",
+    "id_sai": "613707-MLB121790660628_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511408/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139511408_duvidas.jpg",
+    "id_sai": "853104-MLB121889435080_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511408/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511408_2.jpg",
+    "id_sai": "803972-MLB123620780333_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511408/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511408_4.jpg",
+    "id_sai": "925122-MLB123621904311_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511408/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139511330": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "922140-MLB123620720241_122026",
+   "666733-MLB123725461769_122026",
+   "710585-MLB123622197401_122026",
+   "837538-MLB123622315311_122026",
+   "607411-MLB121790337856_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511330.jpg",
+    "id_sai": "922140-MLB123620720241_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511330/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139511330_duvidas.jpg",
+    "id_sai": "666733-MLB123725461769_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511330/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511330_2.jpg",
+    "id_sai": "710585-MLB123622197401_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511330/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.002
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139511330_4.jpg",
+    "id_sai": "607411-MLB121790337856_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139511330/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139499208": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "732542-MLB123620927477_122026",
+   "633628-MLB123725461859_122026",
+   "729401-MLB123621904559_122026",
+   "940491-MLB121789573788_122026",
+   "629080-MLB121790483632_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499208.jpg",
+    "id_sai": "732542-MLB123620927477_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499208/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139499208_duvidas.jpg",
+    "id_sai": "633628-MLB123725461859_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499208/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499208_2.jpg",
+    "id_sai": "729401-MLB123621904559_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499208/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499208_4.jpg",
+    "id_sai": "629080-MLB121790483632_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499208/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139499166": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "642830-MLB123621874453_122026",
+   "654310-MLB123725200693_122026",
+   "774553-MLB123620809833_122026",
+   "632306-MLB123620571309_122026",
+   "703255-MLB123621105387_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499166.jpg",
+    "id_sai": "642830-MLB123621874453_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499166/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139499166_duvidas.jpg",
+    "id_sai": "654310-MLB123725200693_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499166/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499166_2.jpg",
+    "id_sai": "774553-MLB123620809833_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499166/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499166_4.jpg",
+    "id_sai": "703255-MLB123621105387_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499166/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139499080": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "638494-MLB121790660352_122026",
+   "650859-MLB123725114073_122026",
+   "641970-MLB123621726181_122026",
+   "748653-MLB123621340499_122026",
+   "617528-MLB123621075587_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499080.jpg",
+    "id_sai": "638494-MLB121790660352_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499080/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139499080_duvidas.jpg",
+    "id_sai": "650859-MLB123725114073_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499080/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499080_2.jpg",
+    "id_sai": "641970-MLB123621726181_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499080/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499080_4.jpg",
+    "id_sai": "617528-MLB123621075587_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499080/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ },
+ "MLB8139499030": {
+  "status": "active",
+  "variacoes": 0,
+  "antes_ids": [
+   "617497-MLB121790541490_122026",
+   "742526-MLB121889493618_122026",
+   "896918-MLB123620570763_122026",
+   "607617-MLB123620897485_122026",
+   "827280-MLB123621134659_122026"
+  ],
+  "n_fotos": 5,
+  "slots": [
+   {
+    "slot": "capa",
+    "pos": 0,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499030.jpg",
+    "id_sai": "617497-MLB121790541490_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499030/capa.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "tire",
+    "pos": 1,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/duvidas/nova/MLB8139499030_duvidas.jpg",
+    "id_sai": "742526-MLB121889493618_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499030/tire.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "slot": "oquevem",
+    "pos": 2,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499030_2.jpg",
+    "id_sai": "896918-MLB123620570763_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499030/oquevem.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   },
+   {
+    "slot": "caixinha",
+    "pos": 4,
+    "novo": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/novas/MLB8139499030_4.jpg",
+    "id_sai": "827280-MLB123621134659_122026",
+    "hoje": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/capa_qtd_1312/plano/MLB8139499030/caixinha.jpg",
+    "novo_px": [
+     1200,
+     1200
+    ],
+    "confere_src": 0.0
+   }
+  ]
+ }
+}

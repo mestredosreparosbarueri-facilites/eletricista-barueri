@@ -1,0 +1,1547 @@
+[
+{
+"id": "MLB7790910310",
+"title": "Interruptor Simples Linha Ouro Branca ",
+"status": "competing",
+"price": 14.99,
+"ptw": 0.93,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 4.82,
+"cstat": "CONFIRMADO",
+"fee": 0.57,
+"frete_est": 6.85,
+"mc_ptw": -12.0,
+"pct_ptw": -1290.0,
+"visits30": 1
+},
+{
+"id": "MLB7790840900",
+"title": "Bateria Black & Decker High Ultra Alka",
+"status": "competing",
+"price": 23.99,
+"ptw": 19.49,
+"winner_price": 20.26,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 12.0,
+"cstat": "CONFIRMADO",
+"fee": 2.34,
+"frete_est": 6.85,
+"mc_ptw": -3.13,
+"pct_ptw": -16.1,
+"visits30": 0
+},
+{
+"id": "MLB7790791300",
+"title": "Pilha Alcalina Aaa Lr03 1.5v Palito 4 ",
+"status": "competing",
+"price": 17.71,
+"ptw": 8,
+"winner_price": 20,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 9.42,
+"cstat": "CONFIRMADO",
+"fee": 5.11,
+"frete_est": 6.85,
+"mc_ptw": -14.35,
+"pct_ptw": -179.4,
+"visits30": 2
+},
+{
+"id": "MLB7790693568",
+"title": "Painel Led De Sobrepor Quadrado 12w Br",
+"status": "competing",
+"price": 29.76,
+"ptw": 5.83,
+"winner_price": 21.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 10.3,
+"cstat": "CONFIRMADO",
+"fee": 3.58,
+"frete_est": 6.85,
+"mc_ptw": -15.78,
+"pct_ptw": -270.7,
+"visits30": 561
+},
+{
+"id": "MLB7790689746",
+"title": "Painel Led Quadrado Blumenau 24w 6500k",
+"status": "competing",
+"price": 47.72,
+"ptw": 31.31,
+"winner_price": 29.32,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 22.0,
+"cstat": "CONFIRMADO",
+"fee": 3.6,
+"frete_est": 6.85,
+"mc_ptw": -3.04,
+"pct_ptw": -9.7,
+"visits30": 7
+},
+{
+"id": "MLB5372395643",
+"title": "Conjunto 4x2 Interruptor Paralelo E To",
+"status": "competing",
+"price": 28.19,
+"ptw": 24.66,
+"winner_price": 24.84,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 12.99,
+"cstat": "PROVISÓRIO",
+"fee": 2.96,
+"frete_est": 6.85,
+"mc_ptw": 0.22,
+"pct_ptw": 0.9,
+"visits30": 0
+},
+{
+"id": "MLB5372142445",
+"title": "Luminária Led Painel 24w Quadrado Pare",
+"status": "winning",
+"price": 42.1,
+"ptw": 42.1,
+"winner_price": 42.1,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 26.5,
+"cstat": "CONFIRMADO",
+"fee": 4.84,
+"frete_est": 6.85,
+"mc_ptw": 1.58,
+"pct_ptw": 3.7,
+"visits30": 1
+},
+{
+"id": "MLB7797123272",
+"title": "Alicate Amperímetro Digital Foxlux Mul",
+"status": "competing",
+"price": 71.99,
+"ptw": 52.3,
+"winner_price": 55.9,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 39.9,
+"cstat": "CONFIRMADO",
+"fee": 6.28,
+"frete_est": 6.85,
+"mc_ptw": -3.47,
+"pct_ptw": -6.6,
+"visits30": 80
+},
+{
+"id": "MLB7796891330",
+"title": "Mini Disjuntor Bipolar 25a 3ka Curva C",
+"status": "competing",
+"price": 47.76,
+"ptw": 32.83,
+"winner_price": 33.9,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 22.7,
+"cstat": "CONFIRMADO",
+"fee": 3.78,
+"frete_est": 6.85,
+"mc_ptw": -2.46,
+"pct_ptw": -7.5,
+"visits30": 2
+},
+{
+"id": "MLB7796795868",
+"title": "Kit 2 Lampadas Led 15w Bulbo Bivolt E2",
+"status": "winning",
+"price": 14.99,
+"ptw": 14.99,
+"winner_price": 14.99,
+"boosts": [
+"shipping_collect"
+],
+"custo": 6.44,
+"cstat": "PROVISÓRIO",
+"fee": 1.72,
+"frete_est": 6.85,
+"mc_ptw": -1.27,
+"pct_ptw": -8.5,
+"visits30": 3
+},
+{
+"id": "MLB7796737748",
+"title": "Spot Led Embutir Redondo 6w 6500k Bran",
+"status": "competing",
+"price": 20.25,
+"ptw": 18.35,
+"winner_price": 18.77,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.2,
+"cstat": "CONFIRMADO",
+"fee": 2.11,
+"frete_est": 6.85,
+"mc_ptw": 1.81,
+"pct_ptw": 9.8,
+"visits30": 24
+},
+{
+"id": "MLB5378326649",
+"title": "Estilete Profissional Emborrachado 18m",
+"status": "competing",
+"price": 18.74,
+"ptw": 1.17,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 3.2,
+"cstat": "CONFIRMADO",
+"fee": 0.71,
+"frete_est": 6.85,
+"mc_ptw": -10.29,
+"pct_ptw": -879.2,
+"visits30": 0
+},
+{
+"id": "MLB5378177825",
+"title": "Quadro De Distribuição Para Disjuntore",
+"status": "competing",
+"price": 29.99,
+"ptw": 20.61,
+"winner_price": 20.88,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 15.0,
+"cstat": "PROVISÓRIO",
+"fee": 2.47,
+"frete_est": 6.85,
+"mc_ptw": -5.18,
+"pct_ptw": -25.2,
+"visits30": 1
+},
+{
+"id": "MLB5378171081",
+"title": "Disjuntor Bipolar Elitek 32a Curva C 6",
+"status": "competing",
+"price": 47.76,
+"ptw": 32.83,
+"winner_price": 32.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 22.9,
+"cstat": "PROVISÓRIO",
+"fee": 3.78,
+"frete_est": 6.85,
+"mc_ptw": -2.66,
+"pct_ptw": -8.1,
+"visits30": 3
+},
+{
+"id": "MLB5378148515",
+"title": "Disjuntor Bipolar Din Curva C 6a Lukma",
+"status": "competing",
+"price": 40.99,
+"ptw": 35.86,
+"winner_price": 36.47,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 21.9,
+"cstat": "CONFIRMADO",
+"fee": 4.12,
+"frete_est": 6.85,
+"mc_ptw": 0.91,
+"pct_ptw": 2.5,
+"visits30": 0
+},
+{
+"id": "MLB7859928622",
+"title": "Alicate Corte Diagonal Eda 6'' Profiss",
+"status": "winning",
+"price": 21.99,
+"ptw": 20.89,
+"winner_price": 20.89,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 10.4,
+"cstat": "CONFIRMADO",
+"fee": 2.51,
+"frete_est": 6.85,
+"mc_ptw": -0.36,
+"pct_ptw": -1.7,
+"visits30": 57
+},
+{
+"id": "MLB5438244247",
+"title": "Alicate Universal Profissional 8 Poleg",
+"status": "competing",
+"price": 25.42,
+"ptw": 24.62,
+"winner_price": 25.6,
+"boosts": [
+"free_shipping",
+"shipping_collect",
+"same_day_shipping"
+],
+"custo": 12.8,
+"cstat": "CONFIRMADO",
+"fee": 2.95,
+"frete_est": 6.85,
+"mc_ptw": 0.39,
+"pct_ptw": 1.6,
+"visits30": 3
+},
+{
+"id": "MLB5438127137",
+"title": "Trena Emtop 3m X 16mm Emborrachada Aço",
+"status": "winning",
+"price": 20.99,
+"ptw": 20.99,
+"winner_price": 20.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 9.9,
+"cstat": "CONFIRMADO",
+"fee": 2.52,
+"frete_est": 6.85,
+"mc_ptw": 0.23,
+"pct_ptw": 1.1,
+"visits30": 7
+},
+{
+"id": "MLB7985532436",
+"title": "Antena Digital Pix Interna E Externa C",
+"status": "competing",
+"price": 33.99,
+"ptw": 31.33,
+"winner_price": 29.94,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 17.36,
+"cstat": "CONFIRMADO",
+"fee": 4.07,
+"frete_est": 6.85,
+"mc_ptw": 1.15,
+"pct_ptw": 3.7,
+"visits30": 18
+},
+{
+"id": "MLB7985509644",
+"title": "Caixa Tomada Externa 10a Radial Sistem",
+"status": "competing",
+"price": 17.29,
+"ptw": 1.08,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.5,
+"cstat": "CONFIRMADO",
+"fee": 0.66,
+"frete_est": 6.85,
+"mc_ptw": -13.62,
+"pct_ptw": -1261.4,
+"visits30": 20
+},
+{
+"id": "MLB7985509578",
+"title": "Chave Teste Digital 12-220v Display Lc",
+"status": "winning",
+"price": 16.77,
+"ptw": 16.77,
+"winner_price": 16.77,
+"boosts": [
+"shipping_collect"
+],
+"custo": 6.1,
+"cstat": "PROVISÓRIO",
+"fee": 2.01,
+"frete_est": 6.85,
+"mc_ptw": 0.49,
+"pct_ptw": 2.9,
+"visits30": 2
+},
+{
+"id": "MLB7985509276",
+"title": "Jogo De Chave De Fenda E Philips 6 7pz",
+"status": "competing",
+"price": 42.99,
+"ptw": 31.57,
+"winner_price": 32.77,
+"boosts": [
+"free_shipping",
+"shipping_collect",
+"same_day_shipping"
+],
+"custo": 23.5,
+"cstat": "CONFIRMADO",
+"fee": 3.79,
+"frete_est": 6.85,
+"mc_ptw": -4.48,
+"pct_ptw": -14.2,
+"visits30": 0
+},
+{
+"id": "MLB7985509164",
+"title": "Sifão Copo Extensivo Universal Luconi ",
+"status": "winning",
+"price": 20.39,
+"ptw": 20.39,
+"winner_price": 20.39,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 8.9,
+"cstat": "CONFIRMADO",
+"fee": 2.34,
+"frete_est": 6.85,
+"mc_ptw": 0.83,
+"pct_ptw": 4.1,
+"visits30": 18
+},
+{
+"id": "MLB7985509070",
+"title": "Adaptador Sds Plus Para Mandril 1/2 Po",
+"status": "competing",
+"price": 14.99,
+"ptw": 1.87,
+"winner_price": 19.9,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 3.7,
+"cstat": "CONFIRMADO",
+"fee": 1.15,
+"frete_est": 6.85,
+"mc_ptw": -10.55,
+"pct_ptw": -564.4,
+"visits30": 3
+},
+{
+"id": "MLB7984386916",
+"title": "Kit 3 Cola Adesivo Instantâneo Tekbond",
+"status": "competing",
+"price": 44.55,
+"ptw": 43,
+"winner_price": 43.11,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 21.09,
+"cstat": "CONFIRMADO",
+"fee": 4.94,
+"frete_est": 6.85,
+"mc_ptw": 7.75,
+"pct_ptw": 18.0,
+"visits30": 43
+},
+{
+"id": "MLB7984362000",
+"title": "Tekbond Kit 10 Super Colas Instantânea",
+"status": "winning",
+"price": 129.99,
+"ptw": 129,
+"winner_price": 129.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 70.3,
+"cstat": "CONFIRMADO",
+"fee": 14.84,
+"frete_est": 18.15,
+"mc_ptw": 19.9,
+"pct_ptw": 15.4,
+"visits30": 45
+},
+{
+"id": "MLB7984303866",
+"title": "Plafon Led Embutir Quadrado Blumenau 1",
+"status": "competing",
+"price": 28.99,
+"ptw": 19.02,
+"winner_price": 19.5,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 14.6,
+"cstat": "CONFIRMADO",
+"fee": 2.19,
+"frete_est": 6.85,
+"mc_ptw": -6.03,
+"pct_ptw": -31.7,
+"visits30": 0
+},
+{
+"id": "MLB5551685541",
+"title": "Sifão Sanfonado Krona Universal Branco",
+"status": "competing",
+"price": 14.99,
+"ptw": 0.93,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 4.95,
+"cstat": "CONFIRMADO",
+"fee": 0.57,
+"frete_est": 6.85,
+"mc_ptw": -12.13,
+"pct_ptw": -1304.0,
+"visits30": 12
+},
+{
+"id": "MLB5551082723",
+"title": "Chave Teste 140mm 500v Prata",
+"status": "competing",
+"price": 12.99,
+"ptw": 0.81,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.1,
+"cstat": "PROVISÓRIO",
+"fee": 0.5,
+"frete_est": 6.85,
+"mc_ptw": -13.32,
+"pct_ptw": -1644.7,
+"visits30": 6
+},
+{
+"id": "MLB5551044635",
+"title": "Nível Western Ht-12 30cm 3 Bolhas Plás",
+"status": "competing",
+"price": 21.99,
+"ptw": 19.24,
+"winner_price": 20.69,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 10.0,
+"cstat": "CONFIRMADO",
+"fee": 3.27,
+"frete_est": 6.85,
+"mc_ptw": -2.3,
+"pct_ptw": -12.0,
+"visits30": 0
+},
+{
+"id": "MLB5551044139",
+"title": "Jogo Broca Widia Concreto 5 Pecas 4a10",
+"status": "competing",
+"price": 41.99,
+"ptw": 32.14,
+"winner_price": 34.5,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 22.9,
+"cstat": "PROVISÓRIO",
+"fee": 3.86,
+"frete_est": 6.85,
+"mc_ptw": -3.41,
+"pct_ptw": -10.6,
+"visits30": 134
+},
+{
+"id": "MLB5550003203",
+"title": "Kit 5 Cola Instantânea Tekbond 793 20g",
+"status": "competing",
+"price": 57.99,
+"ptw": 43.49,
+"winner_price": 46.8,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 35.15,
+"cstat": "CONFIRMADO",
+"fee": 5,
+"frete_est": 6.85,
+"mc_ptw": -5.9,
+"pct_ptw": -13.6,
+"visits30": 1
+},
+{
+"id": "MLB5549935975",
+"title": "Disjuntor Automático Elitek Ed6 125a B",
+"status": "sharing_first_place",
+"price": 109.84,
+"ptw": 108,
+"winner_price": 107.94,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 76.4,
+"cstat": "CONFIRMADO",
+"fee": 12.42,
+"frete_est": 18.15,
+"mc_ptw": -3.94,
+"pct_ptw": -3.6,
+"visits30": 1
+},
+{
+"id": "MLB5549915929",
+"title": "10 Rolos Fita Isolante 10m X 18mm Bran",
+"status": "winning",
+"price": 42.99,
+"ptw": 42.99,
+"winner_price": 42.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 23.4,
+"cstat": "PROVISÓRIO",
+"fee": 4.94,
+"frete_est": 6.85,
+"mc_ptw": 5.43,
+"pct_ptw": 12.6,
+"visits30": 1
+},
+{
+"id": "MLB5549914973",
+"title": "Alicate De Corte Lateral Diagonal 6  E",
+"status": "winning",
+"price": 32.05,
+"ptw": 32.05,
+"winner_price": 32.05,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 18.6,
+"cstat": "CONFIRMADO",
+"fee": 3.85,
+"frete_est": 6.85,
+"mc_ptw": 0.82,
+"pct_ptw": 2.6,
+"visits30": 2
+},
+{
+"id": "MLB5549881193",
+"title": "Dispositivo Protetor De Surto Dps 12ka",
+"status": "competing",
+"price": 46.99,
+"ptw": 34.5,
+"winner_price": 35.47,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 25.5,
+"cstat": "CONFIRMADO",
+"fee": 3.97,
+"frete_est": 6.85,
+"mc_ptw": -3.85,
+"pct_ptw": -11.2,
+"visits30": 2
+},
+{
+"id": "MLB5556462627",
+"title": "Nível Western Ht-12 30cm 3 Bolhas Plás",
+"status": "competing",
+"price": 20.99,
+"ptw": 19.67,
+"winner_price": 20.69,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 10.0,
+"cstat": "CONFIRMADO",
+"fee": 2.36,
+"frete_est": 6.85,
+"mc_ptw": -0.98,
+"pct_ptw": -5.0,
+"visits30": 2
+},
+{
+"id": "MLB5556437983",
+"title": "Alicate Universal Emtop  8'' Cabeça De",
+"status": "competing",
+"price": 46.99,
+"ptw": 33.03,
+"winner_price": 34.98,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 24.9,
+"cstat": "CONFIRMADO",
+"fee": 3.96,
+"frete_est": 6.85,
+"mc_ptw": -4.65,
+"pct_ptw": -14.1,
+"visits30": 0
+},
+{
+"id": "MLB8027088750",
+"title": "Chave De Fenda Isolada Sata 1/4 X6  Pa",
+"status": "competing",
+"price": 31.99,
+"ptw": 23.99,
+"winner_price": 26.12,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 16.9,
+"cstat": "CONFIRMADO",
+"fee": 2.88,
+"frete_est": 6.85,
+"mc_ptw": -4.25,
+"pct_ptw": -17.7,
+"visits30": 0
+},
+{
+"id": "MLB8027088716",
+"title": "Chave Torx T20 100mm Crhomo Vanadium E",
+"status": "competing",
+"price": 16.13,
+"ptw": 2.01,
+"winner_price": 19.88,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 5.6,
+"cstat": "CONFIRMADO",
+"fee": 1.24,
+"frete_est": 6.85,
+"mc_ptw": -12.41,
+"pct_ptw": -617.4,
+"visits30": 0
+},
+{
+"id": "MLB8027088630",
+"title": "Chave Torx T25 X 100mm Eda Ponta Magné",
+"status": "competing",
+"price": 17.16,
+"ptw": 5.89,
+"winner_price": 23.9,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.4,
+"cstat": "CONFIRMADO",
+"fee": 3.65,
+"frete_est": 6.85,
+"mc_ptw": -11.9,
+"pct_ptw": -202.0,
+"visits30": 1
+},
+{
+"id": "MLB8027075780",
+"title": "Jogo Chave Fenda Phillips Eda 6 Peças ",
+"status": "competing",
+"price": 53.99,
+"ptw": 32.9,
+"winner_price": 34,
+"boosts": [
+"free_shipping",
+"shipping_collect",
+"same_day_shipping"
+],
+"custo": 29.0,
+"cstat": "CONFIRMADO",
+"fee": 3.95,
+"frete_est": 6.85,
+"mc_ptw": -8.87,
+"pct_ptw": -26.9,
+"visits30": 1
+},
+{
+"id": "MLB8027075766",
+"title": "Chave De Fenda 3/16 X 5 Sata St61340",
+"status": "competing",
+"price": 17.68,
+"ptw": 1.65,
+"winner_price": 19.21,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.8,
+"cstat": "CONFIRMADO",
+"fee": 1.02,
+"frete_est": 6.85,
+"mc_ptw": -13.74,
+"pct_ptw": -832.5,
+"visits30": 0
+},
+{
+"id": "MLB8027075746",
+"title": "Chave Phillips Nº1 3/16'' X 4'' (5 X 1",
+"status": "winning",
+"price": 19.1,
+"ptw": 19.1,
+"winner_price": 19.1,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 7.9,
+"cstat": "CONFIRMADO",
+"fee": 2.29,
+"frete_est": 6.85,
+"mc_ptw": 0.65,
+"pct_ptw": 3.4,
+"visits30": 1
+},
+{
+"id": "MLB8027063686",
+"title": "Chave De Fenda - Isolada - 1/8 X6 - Sa",
+"status": "competing",
+"price": 21.99,
+"ptw": 21.3,
+"winner_price": 21.9,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 10.6,
+"cstat": "CONFIRMADO",
+"fee": 2.56,
+"frete_est": 6.85,
+"mc_ptw": -0.21,
+"pct_ptw": -1.0,
+"visits30": 0
+},
+{
+"id": "MLB5588839491",
+"title": "Aparelho De Teste Voltagem Elétrica 11",
+"status": "competing",
+"price": 23.99,
+"ptw": 18.74,
+"winner_price": 20.49,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 12.0,
+"cstat": "CONFIRMADO",
+"fee": 2.25,
+"frete_est": 6.85,
+"mc_ptw": -3.76,
+"pct_ptw": -20.1,
+"visits30": 0
+},
+{
+"id": "MLB5588839477",
+"title": "Caneta Digital P/ Teste De Voltagem E ",
+"status": "competing",
+"price": 17.87,
+"ptw": 17.87,
+"winner_price": 19,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 6.95,
+"cstat": "CONFIRMADO",
+"fee": 2.14,
+"frete_est": 6.85,
+"mc_ptw": 0.57,
+"pct_ptw": 3.2,
+"visits30": 4
+},
+{
+"id": "MLB5588827761",
+"title": "Detector De Tensão Luminoso Starfer Ch",
+"status": "winning",
+"price": 21.55,
+"ptw": 21.55,
+"winner_price": 21.55,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 2.2,
+"cstat": "CONFIRMADO",
+"fee": 2.59,
+"frete_est": 6.85,
+"mc_ptw": 8.4,
+"pct_ptw": 39.0,
+"visits30": 3
+},
+{
+"id": "MLB8042096046",
+"title": "Spot De Led De Embutir Redondo Branca ",
+"status": "competing",
+"price": 14.99,
+"ptw": 2.81,
+"winner_price": 21.6,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 5.1,
+"cstat": "CONFIRMADO",
+"fee": 1.72,
+"frete_est": 6.85,
+"mc_ptw": -11.62,
+"pct_ptw": -413.6,
+"visits30": 9
+},
+{
+"id": "MLB8042086116",
+"title": "Spot De Led Blumenau Mr16 Quadrado 6w ",
+"status": "winning",
+"price": 20.25,
+"ptw": 20.25,
+"winner_price": 20.25,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 6.45,
+"cstat": "CONFIRMADO",
+"fee": 2.33,
+"frete_est": 6.85,
+"mc_ptw": 3.16,
+"pct_ptw": 15.6,
+"visits30": 91
+},
+{
+"id": "MLB8042085946",
+"title": "Spot Embutir Quadrado Led Eco 5w 3000k",
+"status": "competing",
+"price": 17.68,
+"ptw": 14.36,
+"winner_price": 15.21,
+"boosts": [
+"shipping_collect"
+],
+"custo": 6.8,
+"cstat": "CONFIRMADO",
+"fee": 1.65,
+"frete_est": 6.85,
+"mc_ptw": -2.16,
+"pct_ptw": -15.1,
+"visits30": 8
+},
+{
+"id": "MLB8042085610",
+"title": "Tomada 3 Pólos 10a Branco Radial Linha",
+"status": "winning",
+"price": 20.75,
+"ptw": 20.75,
+"winner_price": 20.75,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 4.69,
+"cstat": "CONFIRMADO",
+"fee": 2.49,
+"frete_est": 6.85,
+"mc_ptw": 5.24,
+"pct_ptw": 25.3,
+"visits30": 0
+},
+{
+"id": "MLB5600873261",
+"title": "Modulo Rad Modular Br1803377 1tomada 2",
+"status": "winning",
+"price": 14.99,
+"ptw": 14.99,
+"winner_price": 14.99,
+"boosts": [
+"shipping_collect"
+],
+"custo": 4.8,
+"cstat": "CONFIRMADO",
+"fee": 1.8,
+"frete_est": 6.85,
+"mc_ptw": 0.29,
+"pct_ptw": 1.9,
+"visits30": 0
+},
+{
+"id": "MLB8054236564",
+"title": "Conj Placa 4x4 P/ 2 Módulos Horizontai",
+"status": "competing",
+"price": 22.99,
+"ptw": 19.39,
+"winner_price": 20.29,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 11.3,
+"cstat": "CONFIRMADO",
+"fee": 2.23,
+"frete_est": 6.85,
+"mc_ptw": -2.42,
+"pct_ptw": -12.5,
+"visits30": 0
+},
+{
+"id": "MLB5612059965",
+"title": "Sifão Copo Extensivo Universal Luconi ",
+"status": "competing",
+"price": 18.99,
+"ptw": 2.37,
+"winner_price": 20.39,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 8.9,
+"cstat": "CONFIRMADO",
+"fee": 1.45,
+"frete_est": 6.85,
+"mc_ptw": -15.57,
+"pct_ptw": -657.2,
+"visits30": 36
+},
+{
+"id": "MLB5611819887",
+"title": "Cola Instantânea Líquida Unipega 007 2",
+"status": "competing",
+"price": 18.11,
+"ptw": 18.11,
+"winner_price": 19,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 3.8,
+"cstat": "CONFIRMADO",
+"fee": 2.08,
+"frete_est": 6.85,
+"mc_ptw": 4.01,
+"pct_ptw": 22.1,
+"visits30": 2
+},
+{
+"id": "MLB5626022273",
+"title": "Disjuntor Curva C Monopolar 25a 3ka Di",
+"status": "not_listed",
+"price": 14.99,
+"ptw": null,
+"winner_price": null,
+"boosts": null,
+"custo": 6.7,
+"cstat": "CONFIRMADO",
+"fee": 1.72,
+"frete_est": 6.85,
+"mc_ptw": -1.53,
+"pct_ptw": -10.2,
+"visits30": 1
+},
+{
+"id": "MLB5626021603",
+"title": "Disjuntor Curva C Bipolar 63a Din Lukm",
+"status": "competing",
+"price": 40.99,
+"ptw": 31.38,
+"winner_price": 32.2,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 21.9,
+"cstat": "CONFIRMADO",
+"fee": 3.61,
+"frete_est": 6.85,
+"mc_ptw": -2.89,
+"pct_ptw": -9.2,
+"visits30": 0
+},
+{
+"id": "MLB5625906573",
+"title": "Kit 3 Caixa De Embutir 4x2 Amarela Tra",
+"status": "winning",
+"price": 14.99,
+"ptw": 14.99,
+"winner_price": 14.99,
+"boosts": [
+"shipping_collect"
+],
+"custo": 3.6,
+"cstat": "CONFIRMADO",
+"fee": 1.72,
+"frete_est": 6.85,
+"mc_ptw": 1.57,
+"pct_ptw": 10.5,
+"visits30": 4
+},
+{
+"id": "MLB7984313078",
+"title": "Disjuntor Bipolar Elitek 80a 415v Curv",
+"status": "competing",
+"price": 144.99,
+"ptw": 79.29,
+"winner_price": 78.9,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 76.4,
+"cstat": "CONFIRMADO",
+"fee": 9.12,
+"frete_est": 18.15,
+"mc_ptw": -28.2,
+"pct_ptw": -35.6,
+"visits30": 1
+},
+{
+"id": "MLB5549905517",
+"title": "Alicate Universal Profissional Jomarca",
+"status": "winning",
+"price": 40.99,
+"ptw": 40.99,
+"winner_price": 40.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 21.9,
+"cstat": "CONFIRMADO",
+"fee": 4.92,
+"frete_est": 6.85,
+"mc_ptw": 5.03,
+"pct_ptw": 12.3,
+"visits30": 2
+},
+{
+"id": "MLB8072252916",
+"title": "Adesivo Selante Pu40 Pratik Branco 360",
+"status": "winning",
+"price": 20.99,
+"ptw": 20.99,
+"winner_price": 20.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 10.13,
+"cstat": "PROVISÓRIO",
+"fee": 2.41,
+"frete_est": 6.85,
+"mc_ptw": 0.11,
+"pct_ptw": 0.5,
+"visits30": 2
+},
+{
+"id": "MLB8090606658",
+"title": "Silicone Orbived Uso Geral Acético 240",
+"status": "sharing_first_place",
+"price": 21.37,
+"ptw": 20.7,
+"winner_price": 21.37,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 9.66,
+"cstat": "PROVISÓRIO",
+"fee": 2.38,
+"frete_est": 6.85,
+"mc_ptw": 0.33,
+"pct_ptw": 1.6,
+"visits30": 0
+},
+{
+"id": "MLB8090606578",
+"title": "Fita Dupla Face 3m Vhb 4910 12mm Trans",
+"status": "winning",
+"price": 24.92,
+"ptw": 24.92,
+"winner_price": 24.92,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 13.9,
+"cstat": "CONFIRMADO",
+"fee": 2.87,
+"frete_est": 6.85,
+"mc_ptw": -0.35,
+"pct_ptw": -1.4,
+"visits30": 15
+},
+{
+"id": "MLB5652764131",
+"title": "Disjuntor Mono 1p 25a 3ka Steck Sdd61c",
+"status": "competing",
+"price": 21.87,
+"ptw": 17.76,
+"winner_price": 19,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 6.99,
+"cstat": "PROVISÓRIO",
+"fee": 2.04,
+"frete_est": 6.85,
+"mc_ptw": 0.52,
+"pct_ptw": 2.9,
+"visits30": 0
+},
+{
+"id": "MLB8129320846",
+"title": "Abracadeira Nylon Foxlux Branca 3,5mmx",
+"status": "competing",
+"price": 31.99,
+"ptw": 24.99,
+"winner_price": 25,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 16.68,
+"cstat": "PROVISÓRIO",
+"fee": 3,
+"frete_est": 6.85,
+"mc_ptw": -3.19,
+"pct_ptw": -12.8,
+"visits30": 0
+},
+{
+"id": "MLB8129320836",
+"title": "Jogo Broca Ponta De Videa Com 8 Peças ",
+"status": "competing",
+"price": 23.99,
+"ptw": 23.24,
+"winner_price": 24.9,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 12.3,
+"cstat": "PROVISÓRIO",
+"fee": 2.79,
+"frete_est": 6.85,
+"mc_ptw": -0.28,
+"pct_ptw": -1.2,
+"visits30": 0
+},
+{
+"id": "MLB8129320810",
+"title": "Abraçadeira Nylon 280 X 4,8mm Foxlux B",
+"status": "competing",
+"price": 38.99,
+"ptw": 24.97,
+"winner_price": 25.29,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 20.2,
+"cstat": "PROVISÓRIO",
+"fee": 3,
+"frete_est": 6.85,
+"mc_ptw": -6.73,
+"pct_ptw": -26.9,
+"visits30": 0
+},
+{
+"id": "MLB8129320794",
+"title": "Sifão Duplo Extensível E Flexível Bran",
+"status": "winning",
+"price": 27.99,
+"ptw": 27.99,
+"winner_price": 27.99,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 13.9,
+"cstat": "CONFIRMADO",
+"fee": 3.22,
+"frete_est": 6.85,
+"mc_ptw": 2.25,
+"pct_ptw": 8.0,
+"visits30": 2
+},
+{
+"id": "MLB8129320764",
+"title": "Disjuntor Din Monopolar Curva C 16a St",
+"status": "competing",
+"price": 19.99,
+"ptw": 17.49,
+"winner_price": 19,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 6.99,
+"cstat": "PROVISÓRIO",
+"fee": 2.01,
+"frete_est": 6.85,
+"mc_ptw": 0.29,
+"pct_ptw": 1.7,
+"visits30": 0
+},
+{
+"id": "MLB8129320742",
+"title": "Disjuntor Bipolar Elitek 80a 415v Curv",
+"status": "competing",
+"price": 109.84,
+"ptw": 78.94,
+"winner_price": 78.9,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 76.4,
+"cstat": "PROVISÓRIO",
+"fee": 9.08,
+"frete_est": 6.85,
+"mc_ptw": -17.2,
+"pct_ptw": -21.8,
+"visits30": 0
+},
+{
+"id": "MLB8129320698",
+"title": "Spot Led De Embutir Black+decker Redon",
+"status": "winning",
+"price": 14.99,
+"ptw": 14.99,
+"winner_price": 14.99,
+"boosts": [
+"shipping_collect"
+],
+"custo": 5.1,
+"cstat": "PROVISÓRIO",
+"fee": 1.72,
+"frete_est": 6.85,
+"mc_ptw": 0.07,
+"pct_ptw": 0.5,
+"visits30": 0
+},
+{
+"id": "MLB8129320620",
+"title": "Disjuntor Monopolar Steck Serie 6ka Cu",
+"status": "competing",
+"price": 25.99,
+"ptw": 25.17,
+"winner_price": 25.05,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 11.49,
+"cstat": "PROVISÓRIO",
+"fee": 2.89,
+"frete_est": 6.85,
+"mc_ptw": 2.28,
+"pct_ptw": 9.1,
+"visits30": 0
+},
+{
+"id": "MLB8129320576",
+"title": "Jogo De Chave De Fenda E Philips 6 7pz",
+"status": "competing",
+"price": 42.99,
+"ptw": 31.57,
+"winner_price": 32.77,
+"boosts": [
+"free_shipping",
+"shipping_collect",
+"same_day_shipping"
+],
+"custo": 23.5,
+"cstat": "CONFIRMADO",
+"fee": 3.79,
+"frete_est": 6.85,
+"mc_ptw": -4.48,
+"pct_ptw": -14.2,
+"visits30": 0
+},
+{
+"id": "MLB5679175665",
+"title": "Plafon Led Embutir Quadrado Blumenau 1",
+"status": "competing",
+"price": 33,
+"ptw": 19.59,
+"winner_price": 19.5,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 14.6,
+"cstat": "CONFIRMADO",
+"fee": 2.25,
+"frete_est": 6.85,
+"mc_ptw": -5.54,
+"pct_ptw": -28.3,
+"visits30": 0
+},
+{
+"id": "MLB5679175571",
+"title": "Disjuntor Unipolar Trilho Din Steck Sd",
+"status": "competing",
+"price": 23.73,
+"ptw": 17.79,
+"winner_price": 19.26,
+"boosts": [
+"fulfillment",
+"free_shipping",
+"same_day_shipping"
+],
+"custo": 8.31,
+"cstat": "PROVISÓRIO",
+"fee": 2.05,
+"frete_est": 6.85,
+"mc_ptw": -0.78,
+"pct_ptw": -4.4,
+"visits30": 0
+},
+{
+"id": "MLB5679175519",
+"title": "Talhadeira Sds Plus 250 Mm 7032055 Mtx",
+"status": "competing",
+"price": 20.99,
+"ptw": 18.36,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 10.1,
+"cstat": "PROVISÓRIO",
+"fee": 2.2,
+"frete_est": 6.85,
+"mc_ptw": -2.17,
+"pct_ptw": -11.8,
+"visits30": 0
+},
+{
+"id": "MLB5679175493",
+"title": "Kit 3 Cola Adesivo Instantâneo Tekbond",
+"status": "winning",
+"price": 45.99,
+"ptw": 43.11,
+"winner_price": 43.11,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 21.09,
+"cstat": "CONFIRMADO",
+"fee": 4.96,
+"frete_est": 6.85,
+"mc_ptw": 7.84,
+"pct_ptw": 18.2,
+"visits30": 0
+},
+{
+"id": "MLB5679175475",
+"title": "Interruptor Simples Linha Ouro Branca ",
+"status": "competing",
+"price": 14.99,
+"ptw": 0.93,
+"winner_price": 19,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 4.82,
+"cstat": "PROVISÓRIO",
+"fee": 0.57,
+"frete_est": 6.85,
+"mc_ptw": -12.0,
+"pct_ptw": -1290.0,
+"visits30": 0
+},
+{
+"id": "MLB5679175369",
+"title": "Disjuntor Automático Monopolar Steck D",
+"status": "competing",
+"price": 17.99,
+"ptw": 17.99,
+"winner_price": 19,
+"boosts": [
+"fulfillment",
+"free_shipping"
+],
+"custo": 5.89,
+"cstat": "PROVISÓRIO",
+"fee": 2.07,
+"frete_est": 6.85,
+"mc_ptw": 1.81,
+"pct_ptw": 10.1,
+"visits30": 0
+},
+{
+"id": "MLB8135363614",
+"title": "Painel Led Quadrado Blumenau 24w 6500k",
+"status": "competing",
+"price": 35.9,
+"ptw": 31.41,
+"winner_price": 29.32,
+"boosts": [
+"free_shipping",
+"shipping_collect"
+],
+"custo": 22.0,
+"cstat": "PROVISÓRIO",
+"fee": 5.18,
+"frete_est": 6.85,
+"mc_ptw": -4.53,
+"pct_ptw": -14.4,
+"visits30": 0
+}
+]

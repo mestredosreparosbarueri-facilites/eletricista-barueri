@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Plex Cond";
+        src: url("assets/fonts/ibm-plex-sans-condensed-700-latin.woff2") format("woff2");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "Plex Cond";
+        src: url("assets/fonts/ibm-plex-sans-condensed-700-latin-ext.woff2") format("woff2");
+        font-weight: 700;
+        unicode-range: U+0100-024F;
+      }
+      :root {
+        --amarelo: #ffd400;
+        --preto: #111111;
+        --branco: #ffffff;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "Plex Cond", sans-serif; font-weight: 700; }
+      #base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .bloco { position: absolute; left: 120px; top: 300px; width: 760px; }
+      .bloco span {
+        display: inline;
+        background: var(--amarelo);
+        color: var(--preto);
+        font-size: 88px;
+        line-height: 1.18;
+        padding: 4px 18px;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+      }
+      .fala {
+        position: absolute; left: 120px; width: 700px; top: 1150px;
+        color: var(--branco);
+        font-size: 66px; line-height: 1.12;
+        -webkit-text-stroke: 10px var(--preto);
+        paint-order: stroke fill;
+      }
+      .assinatura { position: absolute; left: 120px; top: 300px; }
+      .assinatura span { background: var(--preto); color: var(--amarelo); font-size: 64px; padding: 8px 20px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10.4" data-width="1080" data-height="1920">
+      <video id="base" class="clip" src="assets/base.mp4" data-has-audio="true" data-start="0" data-duration="10.4" data-track-index="0"></video>
+
+      <div id="g1" class="clip bloco" data-start="0" data-duration="2.2" data-track-index="1"><span>Vai pintar porta com relevo?</span></div>
+      <div id="g2" class="clip bloco" data-start="2.2" data-duration="1.8" data-track-index="1"><span>Olha como fica.</span></div>
+      <div id="g3" class="clip bloco" data-start="6.2" data-duration="2.2" data-track-index="1"><span>Duas demãos. Branco acetinado.</span></div>
+      <div id="ass" class="clip assinatura" data-start="8.4" data-duration="2.0" data-track-index="1"><span>Mestre dos Reparos</span></div>
+
+      <div id="f1" class="clip fala" data-start="0" data-duration="1.6" data-track-index="2"><span id="f1i">A porta aqui,</span></div>
+      <div id="f2" class="clip fala" data-start="1.6" data-duration="0.7" data-track-index="2"><span id="f2i">duas demãos,</span></div>
+      <div id="f2b" class="clip fala" data-start="2.3" data-duration="0.7" data-track-index="2"><span id="f2bi">ficou maravilhosa.</span></div>
+      <div id="f3" class="clip fala" data-start="3.0" data-duration="1.0" data-track-index="2"><span id="f3i">Ficou linda.</span></div>
+      <div id="f4" class="clip fala" data-start="4.0" data-duration="2.0" data-track-index="2"><span id="f4i">É branco acetinado.</span></div>
+      <div id="f5" class="clip fala" data-start="6.0" data-duration="3.0" data-track-index="2"><span id="f5i">Olha… olha que bonito.</span></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#base", { scale: 1 }, 0);
+      const starts = [0, 1.6, 2.3, 3.0, 4.0, 6.0];
+      ["#f1i","#f2i","#f2bi","#f3i","#f4i","#f5i"].forEach((id, i) => {
+        tl.fromTo(id, { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.12, ease: "power3.out" }, starts[i]);
+      });
+      // punch-in no 2º plano (interrupção) e no "É branco acetinado"
+      tl.fromTo("#base", { scale: 1 }, { scale: 1.12, duration: 0.25, ease: "power3.out" }, 2.2);
+      tl.to("#base", { scale: 1, duration: 0.01 }, 3.8);
+      tl.fromTo("#base", { scale: 1 }, { scale: 1.06, duration: 0.25, ease: "power3.out" }, 4.0);
+      tl.to("#base", { scale: 1, duration: 0.01 }, 4.8);
+      // quadro final congelado: aproximação lenta para não ficar parado
+      tl.fromTo("#base", { scale: 1 }, { scale: 1.05, duration: 2.6, ease: "none" }, 7.8);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

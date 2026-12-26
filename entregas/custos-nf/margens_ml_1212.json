@@ -1,0 +1,1896 @@
+[
+ {
+  "id": "MLB7790693568",
+  "sku": "1",
+  "titulo": "Painel Led De Sobrepor Quadrado 12w Branco Frio Para Te",
+  "catalogo": true,
+  "custo": 11.4,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 24.99,
+   "taxa": 2.87,
+   "frete": 6.95,
+   "mc": 2.12,
+   "m": 8.5
+  },
+  "vendidos": 53,
+  "status": "competing",
+  "ptw": 21.86,
+  "vencedor": 22.1,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 21.86,
+   "taxa": 2.51,
+   "frete": 6.95,
+   "mc": -0.52,
+   "m": -2.4
+  },
+  "p8": {
+   "p": 24.84,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 25.5,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB7790689746",
+  "sku": "MDR005",
+  "titulo": "Painel Led Quadrado Blumenau 24w 6500k Branco Frio Bivo",
+  "catalogo": true,
+  "custo": 24.3,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 47.72,
+   "taxa": 5.49,
+   "frete": 7.15,
+   "mc": 8.22,
+   "m": 17.2
+  },
+  "vendidos": 0,
+  "status": "competing",
+  "ptw": 29.82,
+  "vencedor": 29.32,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 29.82,
+   "taxa": 3.43,
+   "frete": 7.15,
+   "mc": -6.9,
+   "m": -23.1
+  },
+  "p8": {
+   "p": 41.96,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 43.09,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5372144435",
+  "sku": "1",
+  "titulo": "Painel Led De Sobrepor Quadrado 12w Branco Frio Para Te",
+  "catalogo": false,
+  "custo": 11.4,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 24.99,
+   "taxa": 2.87,
+   "frete": 6.95,
+   "mc": 2.12,
+   "m": 8.5
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 24.84,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 25.5,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5372142445",
+  "sku": "1",
+  "titulo": "Luminária Led Painel 24w Quadrado Parede Luz Amarela Br",
+  "catalogo": true,
+  "custo": 11.4,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 42.1,
+   "taxa": 4.84,
+   "frete": 7.15,
+   "mc": 16.38,
+   "m": 38.9
+  },
+  "vendidos": 0,
+  "status": "winning",
+  "ptw": 42.1,
+  "vencedor": 42.1,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 42.1,
+   "taxa": 4.84,
+   "frete": 7.15,
+   "mc": 16.38,
+   "m": 38.9
+  },
+  "p8": {
+   "p": 25.1,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 25.77,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5372140791",
+  "sku": "MDR005",
+  "titulo": "Painel Quadrado Sob 24w Led Play Biv 6500k Blumenau 836",
+  "catalogo": false,
+  "custo": 24.3,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 47.72,
+   "taxa": 5.49,
+   "frete": 7.15,
+   "mc": 8.22,
+   "m": 17.2
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 41.96,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 43.09,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5372106907",
+  "sku": "1",
+  "titulo": "Luminária Led Painel 24w Quadrado Parede Luz Amarela Br",
+  "catalogo": false,
+  "custo": 11.4,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 42.1,
+   "taxa": 4.84,
+   "frete": 7.15,
+   "mc": 16.38,
+   "m": 38.9
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 25.1,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 25.77,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB7796891330",
+  "sku": "MDR009",
+  "titulo": "Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3",
+  "catalogo": true,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 47.76,
+   "taxa": 5.49,
+   "frete": 6.85,
+   "mc": 10.16,
+   "m": 21.3
+  },
+  "vendidos": 0,
+  "status": "competing",
+  "ptw": 32.83,
+  "vencedor": 33.9,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 32.83,
+   "taxa": 3.78,
+   "frete": 6.85,
+   "mc": -2.46,
+   "m": -7.5
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5378062123",
+  "sku": "MDR009",
+  "titulo": "Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3",
+  "catalogo": false,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 47.76,
+   "taxa": 5.49,
+   "frete": 6.85,
+   "mc": 10.16,
+   "m": 21.3
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB7984303866",
+  "sku": "MDR040",
+  "titulo": "Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 2",
+  "catalogo": true,
+  "custo": 14.6,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 28.99,
+   "taxa": 3.33,
+   "frete": 6.85,
+   "mc": 2.4,
+   "m": 8.3
+  },
+  "vendidos": 0,
+  "status": "competing",
+  "ptw": 19.02,
+  "vencedor": 19.5,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 19.02,
+   "taxa": 2.19,
+   "frete": 6.85,
+   "mc": -6.03,
+   "m": -31.7
+  },
+  "p8": {
+   "p": 28.89,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 29.66,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8069907864",
+  "sku": "MDR040",
+  "titulo": "Plafon Painel Led Embutir Quadrado 18w 6500k 22cm Blume",
+  "catalogo": false,
+  "custo": 14.6,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 33,
+   "taxa": 3.8,
+   "frete": 6.85,
+   "mc": 5.78,
+   "m": 17.5
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 28.89,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 29.66,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5626022273",
+  "sku": "ELITEK-1P-25A",
+  "titulo": "Disjuntor Curva C Monopolar 25a 3ka Din Elitek Ed3",
+  "catalogo": true,
+  "custo": 6.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 16.39,
+   "taxa": 1.88,
+   "frete": 5.65,
+   "mc": 0.85,
+   "m": 5.2
+  },
+  "vendidos": 0,
+  "status": "winning",
+  "ptw": 16.39,
+  "vencedor": 16.39,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "free_shipping",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 16.39,
+   "taxa": 1.88,
+   "frete": 5.65,
+   "mc": 0.85,
+   "m": 5.2
+  },
+  "p8": {
+   "p": 16.99,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.06,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8072201836",
+  "sku": "MDR005-KIT5",
+  "titulo": "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6",
+  "catalogo": false,
+  "custo": 121.5,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 265.99,
+   "taxa": 30.59,
+   "frete": 32.45,
+   "mc": 70.16,
+   "m": 26.4
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 197.91,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 207.52,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5628192601",
+  "sku": "MDR005-KIT2",
+  "titulo": "Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6",
+  "catalogo": false,
+  "custo": 48.6,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 77.99,
+   "taxa": 8.97,
+   "frete": 8.65,
+   "mc": 8.0,
+   "m": 10.3
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 75.69,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 77.72,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079286006",
+  "sku": "MRT-4203890",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a",
+  "catalogo": false,
+  "custo": 19.47,
+  "fonte": "NF Martins 5832529",
+  "atual": {
+   "preco": 60.25,
+   "taxa": 6.93,
+   "frete": 8.25,
+   "mc": 22.54,
+   "m": 37.4
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 35.39,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 36.34,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079285964",
+  "sku": "STECK-2P-20A",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a",
+  "catalogo": false,
+  "custo": 19.91,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 54.89,
+   "taxa": 6.31,
+   "frete": 8.25,
+   "mc": 17.57,
+   "m": 32.0
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 35.96,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 36.93,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079225344",
+  "sku": "ELITEK-2P-16A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 5.28,
+   "m": 12.6
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079225324",
+  "sku": "ELITEK-2P-10A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 5.28,
+   "m": 12.6
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079225256",
+  "sku": "ELITEK-1P-32A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 6.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 29.77,
+   "taxa": 3.42,
+   "frete": 6.85,
+   "mc": 10.96,
+   "m": 36.8
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 16.99,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.06,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202562",
+  "sku": "ELITEK-2P-25A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 5.28,
+   "m": 12.6
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202542",
+  "sku": "ELITEK-2P-20A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 45.99,
+   "taxa": 5.29,
+   "frete": 6.85,
+   "mc": 8.66,
+   "m": 18.8
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 39.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 40.54,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202418",
+  "sku": "ELITEK-1P-25A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 6.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 29.77,
+   "taxa": 3.42,
+   "frete": 6.95,
+   "mc": 10.86,
+   "m": 36.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 17.39,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.19,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202388",
+  "sku": "ELITEK-1P-16A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 7.99,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 29.77,
+   "taxa": 3.42,
+   "frete": 6.95,
+   "mc": 9.57,
+   "m": 32.1
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 20.38,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 20.93,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202368",
+  "sku": "ELITEK-1P-10A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 6.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 29.77,
+   "taxa": 3.42,
+   "frete": 6.85,
+   "mc": 10.96,
+   "m": 36.8
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 16.99,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.06,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8079202344",
+  "sku": "ELITEK-1P-6A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 7.99,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 47.76,
+   "taxa": 5.49,
+   "frete": 6.85,
+   "mc": 24.87,
+   "m": 52.1
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 20.25,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 20.79,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634712157",
+  "sku": "MRT-4203884",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a",
+  "catalogo": false,
+  "custo": 24.06,
+  "fonte": "FluxoPro",
+  "atual": {
+   "preco": 45.2,
+   "taxa": 5.2,
+   "frete": 6.95,
+   "mc": 6.53,
+   "m": 14.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 41.39,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 42.5,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634653623",
+  "sku": "MRT-4203888",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a",
+  "catalogo": false,
+  "custo": 19.91,
+  "fonte": "NF Martins 5832529",
+  "atual": {
+   "preco": 54.89,
+   "taxa": 6.31,
+   "frete": 8.15,
+   "mc": 17.67,
+   "m": 32.2
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 35.83,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 36.79,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634653587",
+  "sku": "MRT-4203885",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a",
+  "catalogo": false,
+  "custo": 19.91,
+  "fonte": "NF Martins",
+  "atual": {
+   "preco": 54.89,
+   "taxa": 6.31,
+   "frete": 8.25,
+   "mc": 17.57,
+   "m": 32.0
+  },
+  "vendidos": 2,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 35.96,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 36.93,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646839",
+  "sku": "ELITEK-2P-63A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 25.0,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 2.98,
+   "m": 7.1
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 42.48,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 43.62,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646815",
+  "sku": "ELITEK-2P-50A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 24.2,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 3.78,
+   "m": 9.0
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 41.44,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 42.55,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646781",
+  "sku": "ELITEK-2P-32A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.0,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 41.99,
+   "taxa": 4.83,
+   "frete": 6.85,
+   "mc": 5.98,
+   "m": 14.2
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 38.56,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 39.6,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646709",
+  "sku": "ELITEK-2P-6A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 22.0,
+  "fonte": "FluxoPro (sem NF/etiqueta) PROVISORIO",
+  "atual": {
+   "preco": 47.76,
+   "taxa": 5.49,
+   "frete": 6.85,
+   "mc": 10.86,
+   "m": 22.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 38.56,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 39.6,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646689",
+  "sku": "ELITEK-1P-63A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 7.2,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 31.87,
+   "taxa": 3.67,
+   "frete": 6.85,
+   "mc": 12.23,
+   "m": 38.4
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 19.22,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.73,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646655",
+  "sku": "ELITEK-1P-40A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 7.2,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 31.87,
+   "taxa": 3.67,
+   "frete": 6.85,
+   "mc": 12.23,
+   "m": 38.4
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 19.22,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.73,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634646609",
+  "sku": "ELITEK-1P-20A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 6.7,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 29.77,
+   "taxa": 3.42,
+   "frete": 6.85,
+   "mc": 10.96,
+   "m": 36.8
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 16.99,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.06,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634642207",
+  "sku": "ELITEK-2P-40A",
+  "titulo": "Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a ",
+  "catalogo": false,
+  "custo": 24.2,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 44.99,
+   "taxa": 5.17,
+   "frete": 6.85,
+   "mc": 6.32,
+   "m": 14.0
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 41.44,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 42.55,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5634642079",
+  "sku": "ELITEK-1P-50A",
+  "titulo": "Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63",
+  "catalogo": false,
+  "custo": 7.2,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 31.87,
+   "taxa": 3.67,
+   "frete": 6.85,
+   "mc": 12.23,
+   "m": 38.4
+  },
+  "vendidos": 0,
+  "eleg": "READY_FOR_OPTIN",
+  "pid_sug": true,
+  "eleg_raw": {
+   "status": "READY_FOR_OPTIN",
+   "buy_box_eligible": true,
+   "reason": null
+  },
+  "p8": {
+   "p": 19.22,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 19.73,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537656",
+  "sku": "PLAY18S65-K6",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Sobrepor",
+  "catalogo": false,
+  "custo": 97.8,
+  "fonte": "etiqueta 12/12 x6",
+  "atual": {
+   "preco": 132.99,
+   "taxa": 15.29,
+   "frete": 21.65,
+   "mc": -7.72,
+   "m": -5.8
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 160.52,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 164.83,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537600",
+  "sku": "PLAY18E65-K12",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Embutir",
+  "catalogo": false,
+  "custo": 175.2,
+  "fonte": "etiqueta 12/12 x12",
+  "atual": {
+   "preco": 241.99,
+   "taxa": 27.83,
+   "frete": 25.55,
+   "mc": 3.08,
+   "m": 1.3
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 263.27,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 270.34,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537590",
+  "sku": "PLAY18E65-K10",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Embutir",
+  "catalogo": false,
+  "custo": 146.0,
+  "fonte": "etiqueta 12/12 x10",
+  "atual": {
+   "preco": 203.99,
+   "taxa": 23.46,
+   "frete": 27.05,
+   "mc": -1.33,
+   "m": -0.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 227.06,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 233.15,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537164",
+  "sku": "PLAY18E65-K4",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Embutir",
+  "catalogo": false,
+  "custo": 58.4,
+  "fonte": "etiqueta 12/12 x4",
+  "atual": {
+   "preco": 87.99,
+   "taxa": 10.12,
+   "frete": 16.45,
+   "mc": -1.15,
+   "m": -1.3
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 98.69,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 104.97,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537112",
+  "sku": "PLAY24S65-K6",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Sobrepor",
+  "catalogo": false,
+  "custo": 145.8,
+  "fonte": "etiqueta 12/12 x6",
+  "atual": {
+   "preco": 188.99,
+   "taxa": 21.73,
+   "frete": 24.35,
+   "mc": -11.1,
+   "m": -5.9
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 226.8,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 232.89,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537054",
+  "sku": "PLAY24E65-K12",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Embutir",
+  "catalogo": false,
+  "custo": 256.8,
+  "fonte": "etiqueta 12/12 x12",
+  "atual": {
+   "preco": 340.99,
+   "taxa": 39.21,
+   "frete": 25.55,
+   "mc": 5.14,
+   "m": 1.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 369.93,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 379.87,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537034",
+  "sku": "PLAY24E65-K10",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Embutir",
+  "catalogo": false,
+  "custo": 214.0,
+  "fonte": "etiqueta 12/12 x10",
+  "atual": {
+   "preco": 285.99,
+   "taxa": 32.89,
+   "frete": 27.05,
+   "mc": -0.04,
+   "m": -0.0
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 315.95,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 324.43,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090537010",
+  "sku": "PLAY24E65-K4",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Embutir",
+  "catalogo": false,
+  "custo": 85.6,
+  "fonte": "etiqueta 12/12 x4",
+  "atual": {
+   "preco": 120.99,
+   "taxa": 13.91,
+   "frete": 21.65,
+   "mc": -5.66,
+   "m": -4.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 141.05,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 144.83,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090525598",
+  "sku": "PLAY18S65-K10",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Sobrepor",
+  "catalogo": false,
+  "custo": 163.0,
+  "fonte": "etiqueta 12/12 x10",
+  "atual": {
+   "preco": 213.99,
+   "taxa": 24.61,
+   "frete": 27.05,
+   "mc": -9.88,
+   "m": -4.6
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 249.28,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 255.97,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090525570",
+  "sku": "PLAY18S65-K4",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Sobrepor",
+  "catalogo": false,
+  "custo": 65.2,
+  "fonte": "etiqueta 12/12 x4",
+  "atual": {
+   "preco": 91.99,
+   "taxa": 10.58,
+   "frete": 16.45,
+   "mc": -4.57,
+   "m": -5.0
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 111.11,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 114.09,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090525504",
+  "sku": "PLAY18E65-K6",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Embutir",
+  "catalogo": false,
+  "custo": 87.6,
+  "fonte": "etiqueta 12/12 x6",
+  "atual": {
+   "preco": 125.99,
+   "taxa": 14.49,
+   "frete": 21.65,
+   "mc": -3.44,
+   "m": -2.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 143.66,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 147.52,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090513226",
+  "sku": "PLAY18S65-K12",
+  "titulo": "Painel Led Blumenau 127/220v Branco 18w Sobrepor",
+  "catalogo": false,
+  "custo": 195.6,
+  "fonte": "etiqueta 12/12 x12",
+  "atual": {
+   "preco": 254.99,
+   "taxa": 29.32,
+   "frete": 25.55,
+   "mc": -6.33,
+   "m": -2.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 289.93,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 297.72,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090512644",
+  "sku": "PLAY24S65-K12",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Sobrepor",
+  "catalogo": false,
+  "custo": 291.6,
+  "fonte": "etiqueta 12/12 x12",
+  "atual": {
+   "preco": 366.99,
+   "taxa": 42.2,
+   "frete": 25.55,
+   "mc": -7.69,
+   "m": -2.1
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 415.42,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 426.58,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8090500234",
+  "sku": "PLAY24S65-K4",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Sobrepor",
+  "catalogo": false,
+  "custo": 97.2,
+  "fonte": "etiqueta 12/12 x4",
+  "atual": {
+   "preco": 128.99,
+   "taxa": 14.83,
+   "frete": 21.65,
+   "mc": -10.5,
+   "m": -8.1
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 159.74,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 164.03,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644177061",
+  "sku": "PLAY12S65-K4",
+  "titulo": "Painel Led Blumenau 127/220v Branco 12w Sobrepor",
+  "catalogo": false,
+  "custo": 45.6,
+  "fonte": "etiqueta 12/12 x4",
+  "atual": {
+   "preco": 65.99,
+   "taxa": 7.59,
+   "frete": 9.15,
+   "mc": 0.36,
+   "m": 0.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 72.42,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 74.36,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644165119",
+  "sku": "PLAY12S65-K10",
+  "titulo": "Painel Led Blumenau 127/220v Branco 12w Sobrepor",
+  "catalogo": false,
+  "custo": 114.0,
+  "fonte": "etiqueta 12/12 x10",
+  "atual": {
+   "preco": 149.99,
+   "taxa": 17.25,
+   "frete": 21.65,
+   "mc": -9.56,
+   "m": -6.4
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 181.7,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 186.58,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644165101",
+  "sku": "PLAY12S65-K6",
+  "titulo": "Painel Led Blumenau 127/220v Branco 12w Sobrepor",
+  "catalogo": false,
+  "custo": 68.4,
+  "fonte": "etiqueta 12/12 x6",
+  "atual": {
+   "preco": 93.99,
+   "taxa": 10.81,
+   "frete": 16.45,
+   "mc": -6.08,
+   "m": -6.5
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 115.29,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 118.39,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644152569",
+  "sku": "PLAY12S65-K12",
+  "titulo": "Painel Led Blumenau 127/220v Branco 12w Sobrepor",
+  "catalogo": false,
+  "custo": 136.8,
+  "fonte": "etiqueta 12/12 x12",
+  "atual": {
+   "preco": 176.99,
+   "taxa": 20.35,
+   "frete": 22.25,
+   "mc": -10.14,
+   "m": -5.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 213.07,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 218.79,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644135015",
+  "sku": "PLAY24S65-K10",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Sobrepor",
+  "catalogo": false,
+  "custo": 243.0,
+  "fonte": "etiqueta 12/12 x10",
+  "atual": {
+   "preco": 307.99,
+   "taxa": 35.42,
+   "frete": 27.05,
+   "mc": -10.45,
+   "m": -3.4
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 353.86,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 363.36,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5644134941",
+  "sku": "PLAY24E65-K6",
+  "titulo": "Painel Led Blumenau 127/220v Branco 24w Embutir",
+  "catalogo": false,
+  "custo": 128.4,
+  "fonte": "etiqueta 12/12 x6",
+  "atual": {
+   "preco": 175.99,
+   "taxa": 20.24,
+   "frete": 24.35,
+   "mc": -4.69,
+   "m": -2.7
+  },
+  "vendidos": 0,
+  "eleg": "CATALOG_PRODUCT_ID_NULL",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "CATALOG_PRODUCT_ID_NULL",
+   "buy_box_eligible": false,
+   "reason": "item_catalog_product_id_null"
+  },
+  "p8": {
+   "p": 204.05,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 209.53,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB5679175665",
+  "sku": "MDR040",
+  "titulo": "Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 2",
+  "catalogo": true,
+  "custo": 14.6,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 33,
+   "taxa": 3.8,
+   "frete": 6.85,
+   "mc": 5.78,
+   "m": 17.5
+  },
+  "vendidos": 0,
+  "status": "competing",
+  "ptw": 19.07,
+  "vencedor": 19.5,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 19.07,
+   "taxa": 2.19,
+   "frete": 6.85,
+   "mc": -5.98,
+   "m": -31.4
+  },
+  "p8": {
+   "p": 28.89,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 29.66,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8135363614",
+  "sku": "MDR005",
+  "titulo": "Painel Led Quadrado Blumenau 24w 6500k Branco Frio Bivo",
+  "catalogo": true,
+  "custo": 24.3,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 39.99,
+   "taxa": 6.6,
+   "frete": 7.15,
+   "mc": -0.31,
+   "m": -0.8
+  },
+  "vendidos": 0,
+  "status": "competing",
+  "ptw": 29.36,
+  "vencedor": 29.32,
+  "boosts": [
+   "fulfillment",
+   "free_installments",
+   "same_day_shipping"
+  ],
+  "no_ptw": {
+   "preco": 29.36,
+   "taxa": 4.84,
+   "frete": 7.15,
+   "mc": -8.75,
+   "m": -29.8
+  },
+  "p8": {
+   "p": 44.9,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 46.19,
+   "m": 10.0
+  }
+ },
+ {
+  "id": "MLB8135338370",
+  "sku": "MDR005",
+  "titulo": "Painel Quadrado Sob 24w Led Play Biv 6500k Blumenau 836",
+  "catalogo": false,
+  "custo": 24.3,
+  "fonte": "etiqueta 12/12",
+  "atual": {
+   "preco": 35.9,
+   "taxa": 5.92,
+   "frete": 7.15,
+   "mc": -3.56,
+   "m": -9.9
+  },
+  "vendidos": 0,
+  "eleg": "ALREADY_OPTED_IN",
+  "pid_sug": false,
+  "eleg_raw": {
+   "status": "ALREADY_OPTED_IN",
+   "buy_box_eligible": false,
+   "reason": "item_has_item_relations"
+  },
+  "p8": {
+   "p": 44.9,
+   "m": 8.0
+  },
+  "p10": {
+   "p": 46.19,
+   "m": 10.0
+  }
+ }
+]

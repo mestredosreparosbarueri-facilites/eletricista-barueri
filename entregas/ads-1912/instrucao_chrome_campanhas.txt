@@ -1,0 +1,312 @@
+INSTRUÇÃO PARA O CLAUDE NO CHROME (Paulo, 19/12/2026)
+No painel do Mercado Livre Ads (Publicidade > Product Ads), já logado, crie as 28 campanhas abaixo, uma por vez.
+Em cada campanha: estratégia Rentabilidade, ACOS alvo 10%, orçamento diário indicado, botão de orçamento compartilhado LIGADO, e adicione exatamente os anúncios listados (código MLB).
+Não mexa em preço, em outras campanhas (Campanha Mercado Livre, MDR2, MDR3) nem em nada fora desta lista. Não resolva captcha nem verificação: se aparecer, pare e me avise.
+Se um anúncio já estiver em outra campanha, me avise antes de mover. Ao terminar cada campanha, confira na tela o nome, orçamento, ACOS e a quantidade de anúncios.
+
+MDR4 Ferramentas Elétricas 1 | R$ 50,00/dia | 3 anúncios
+  MLB7985509070  Adaptador Sds Plus Para Mandril 1/2 Pol. Starfer
+  MLB7790840900  Bateria Black & Decker High Ultra Alkaline - 9v 6lr61
+  MLB5372208763  Bateria Black & Decker High Ultra Alkaline - 9v 6lr61
+
+MDR5 Ferramentas Manuais 1 | R$ 25,00/dia | 10 anúncios
+  MLB8150464798  2 Jogos Chave Phillips 3 Peças Ponta Cruz Cabo Amarelo
+  MLB8150464794  6 Chaves De Fenda Haste Longa Cabo Verde 2 Jogos De 3
+  MLB7797123272  Alicate Amperímetro Digital Foxlux Multímetro 1000a Fx-aa
+  MLB5378366175  Alicate Amperímetro Digital Foxlux Multímetro 1000a Fx-aa
+  MLB7859928622  Alicate Corte Diagonal 6'' Bicolor - Excellent 8vn Laranja
+  MLB5549905517  Alicate Universal Profissional Jomarca 8  Isolado E Emborrac
+  MLB5588839491  Aparelho De Teste Voltagem Elétrica 110 - 460v Brasfort
+  MLB5588839477  Caneta Digital P/ Teste De Voltagem E Corrente 8187 Brasfort
+  MLB8027063686  Chave De Fenda - Isolada - 1/8 X6 - Sata
+  MLB8027075766  Chave De Fenda 3/16 X 5 Sata St61340
+
+MDR6 Ferramentas Manuais 2 | R$ 25,00/dia | 10 anúncios
+  MLB8027088750  Chave De Fenda Isolada Sata 1/4 X6  Para 1000v Com Cabo Ergo
+  MLB8027075746  Chave Phillips Nº1 3/16'' X 4'' (5 X 100mm) St61373 Crv Sata
+  MLB5551082723  Chave Teste De Energia Eletrica 140mm 500v Prata Força
+  MLB7985509578  Chave Teste Digital 12-220v Display Lcd Lampada 1pc Sparta P
+  MLB8027088716  Chave Torx T20 100mm Crhomo Vanadium Eda 8jn Resistência Alt
+  MLB8027088630  Chave Torx T25 X 100mm Eda Ponta Magnética Aço Carbono
+  MLB8150428806  Detector De Tensão Luminoso Starfer Chave Teste 500v 3 Peças
+  MLB5588827761  Detector De Tensão Luminoso Starfer Chave Teste 500v 3x140mm
+  MLB8150653744  Detector Tensão Luminoso Starfer Chave Teste 500v 10 Peças
+  MLB7797132200  Estilete Profissional Emborrachado 18mm Trava - 1 Lâmina
+
+MDR7 Ferramentas Manuais 3 | R$ 25,00/dia | 10 anúncios
+  MLB5378326649  Estilete Profissional Emborrachado 18mm Trava - 1 Lâmina
+  MLB8150464972  Estilete Profissional Emborrachado 18mm Trava 3 Peças
+  MLB8027075780  Jogo Chave Fenda Phillips Eda 6 Peças Cabo Borracha Imantado
+  MLB5653126003  Jogo Chave Phillips 3 Peças Ponta Cruz Cabo Amarelo
+  MLB7985509276  Jogo De Chave De Fenda E Philips 6 7pz Eda Peças
+  MLB8129320576  Jogo De Chave De Fenda E Philips 6 7pz Eda Peças
+  MLB5556634463  Jogo De Chave De Fenda E Phillips Eda 7pz 6 Peças
+  MLB8100355296  Kit 3 Chaves De Fenda Haste Longa Cabo Verde
+  MLB5652638969  Kit 4 Chaves Phillips Cabo Verde Tamanhos Variados
+  MLB5688134881  Kit Nível Bolha 30cm Western Fita 3m Vhb Bucha E Parafuso
+
+MDR8 Ferramentas Manuais 4 | R$ 25,00/dia | 2 anúncios
+  MLB5679175519  Talhadeira Sds Plus 250 Mm 7032055 Mtx
+  MLB8069934836  Talhadeira Sds Plus 250mm Mtx Para Martelete
+
+MDR9 Materiais Elétricos 1 | R$ 25,00/dia | 10 anúncios
+  MLB7985532436  Antena Digital Pix Interna E Externa Com Cabo 1,8m Preto
+  MLB8174176688  Antena Digital Tv Lelong Le-3094-3 Uhf Vhf Cabo 5m 4k Preto
+  MLB5626052633  Caixa 4x2 De Tomada Embutir Amarela Tramontina 25 Unidades A
+  MLB7985509644  Caixa Tomada Externa 10a Radial Sistema X Branco
+  MLB8054236564  Conj Placa 4x4 P/ 2 Módulos Horizontais Linha Sleek Branco
+  MLB5549935975  Disjuntor Automático Elitek Ed6 125a Bipolar Curva C 10ka 41
+  MLB5679175369  Disjuntor Automático Monopolar Steck De 10a Para Trilho Din
+  MLB5378148515  Disjuntor Bipolar Din Curva C 6a Lukma
+  MLB7984313078  Disjuntor Bipolar Elitek 80a 415v Curva C 10ka Automático
+  MLB8129320742  Disjuntor Bipolar Elitek 80a 415v Curva C 10ka Automático
+
+MDR10 Materiais Elétricos 2 | R$ 25,00/dia | 10 anúncios
+  MLB8079225324  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 10a
+  MLB8079225344  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 16a
+  MLB8079202542  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 20a
+  MLB8079202562  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 25a
+  MLB5634646781  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 32a
+  MLB5634642207  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 40a
+  MLB5634646815  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 50a
+  MLB5634646839  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 63a
+  MLB5634646709  Disjuntor Bipolar Elitek Ed32 Curva C 3ka Din 6a A 63a 6a
+  MLB8072251752  Disjuntor Bipolar Steck 10a Curva C 3ka Trilho Din
+
+MDR11 Materiais Elétricos 3 | R$ 25,00/dia | 10 anúncios
+  MLB8072209490  Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din
+  MLB5628313549  Disjuntor Bipolar Steck 50a Curva C 3ka Trilho Din
+  MLB5628313563  Disjuntor Bipolar Steck 63a Curva C 3ka Trilho Din
+  MLB5634712157  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 10a
+  MLB5634653587  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a
+  MLB8079285964  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a
+  MLB5634653623  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 32a
+  MLB8079286000  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 40a
+  MLB8079286006  Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 50a
+  MLB8069908216  Disjuntor Curva C Bipolar 16a 3ka Din Elitek Ed3
+
+MDR12 Materiais Elétricos 4 | R$ 25,00/dia | 10 anúncios
+  MLB8069934598  Disjuntor Curva C Bipolar 20a 3ka Din Elitek Ed3
+  MLB5626021603  Disjuntor Curva C Bipolar 63a Din Lukma
+  MLB5625986299  Disjuntor Curva C Bipolar 80a 10ka Din Elitek
+  MLB5626022273  Disjuntor Curva C Monopolar 25a 3ka Din Elitek Ed3
+  MLB5695040667  Disjuntor Din 63a Bifasico Curva C - Steck Sdd62c63
+  MLB8129320764  Disjuntor Din Monopolar Curva C 16a Steck
+  MLB5652764131  Disjuntor Mono 1p 25a 3ka Steck Sdd61c25
+  MLB8079202368  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 10a
+  MLB8079202388  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 16a
+  MLB5634646609  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 20a
+
+MDR13 Materiais Elétricos 5 | R$ 25,00/dia | 10 anúncios
+  MLB8079202418  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 25a
+  MLB8079225256  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 32a
+  MLB5634646655  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 40a
+  MLB5634642079  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 50a
+  MLB5634646689  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 63a
+  MLB8079202344  Disjuntor Monopolar Elitek Ed31 Curva C 3ka Din 6a A 63a 6a
+  MLB8072209474  Disjuntor Monopolar Steck 10a Curva C 3ka Trilho Din
+  MLB8072209102  Disjuntor Monopolar Steck 16a Curva C 3ka Trilho Din
+  MLB8072209120  Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din
+  MLB8072209136  Disjuntor Monopolar Steck 25a Curva C 3ka Trilho Din
+
+MDR14 Materiais Elétricos 6 | R$ 25,00/dia | 10 anúncios
+  MLB5628303653  Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din
+  MLB8072251732  Disjuntor Monopolar Steck 40a Curva C 3ka Trilho Din
+  MLB8072209442  Disjuntor Monopolar Steck 40a Curva C 6ka Trilho Din
+  MLB8129320620  Disjuntor Monopolar Steck Serie 6ka Curva C 40a - Sdzd61c40
+  MLB5634712235  Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 50
+  MLB5634653697  Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 63
+  MLB5679175571  Disjuntor Unipolar Trilho Din Steck Sd61c40a Curva C 40a
+  MLB5549881193  Dispositivo Protetor De Surto Dps 12ka 275v Classe 2 Lukma
+  MLB8069934826  Espelho De Tomada 4x4 3+3 Módulos Radial Pollar Branco
+  MLB5707461901  Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Azul
+
+MDR15 Materiais Elétricos 7 | R$ 25,00/dia | 10 anúncios
+  MLB5707389161  Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Verde
+  MLB8160357620  Fita  Isolante Black+decker Bdmt-0001-03 X 1.8cm Vermelho
+  MLB7986225108  Interruptor Simples 10a 250v Radial Ouro Branco Conjunto 4x2
+  MLB8069907928  Interruptor Simples 10a 4x2 Radial Ouro Com Placa 10 A 220v 
+  MLB7790910310  Interruptor Simples Linha Ouro Branca Modular Radial 10 A 25
+  MLB5679175475  Interruptor Simples Linha Ouro Branca Modular Radial 10 A 25
+  MLB5625906603  Kit 10 Caixa De Embutir 4x2 Amarela Tramontina Amarelo
+  MLB8139511476  Kit 10 Interruptores Duplos E 10 Tomadas Duplas Radial 4x2 B
+  MLB8139511408  Kit 10 Interruptores E 10 Tomadas 20a Radial Ouro Caixa 4x2 
+  MLB8139511330  Kit 10 Interruptores Simples E 10 Tomadas 10a Radial Caixa B
+
+MDR16 Materiais Elétricos 8 | R$ 25,00/dia | 10 anúncios
+  MLB8139053694  Kit 2 Fitas Isolantes 10m E 200 Abraçadeiras 140mm E 280mm P
+  MLB8139053664  Kit 2 Fitas Isolantes, Fita Vhb 3m E 200 Abraçadeiras Nylon 
+  MLB5625906573  Kit 3 Caixa De Embutir 4x2 Amarela Tramontina
+  MLB8139511446  Kit 3 Interruptores Duplos E 3 Tomadas Duplas Radial Caixa B
+  MLB8139536922  Kit 3 Interruptores E 3 Tomadas 20a Radial Ouro Caixa 4x2 Br
+  MLB8139523984  Kit 3 Interruptores Simples E 3 Tomadas 10a Radial Caixa 4x2
+  MLB5549753293  Kit 5 Adaptador De Tomada Luster 3 Pinos 3 Saídas 10a
+  MLB8069788954  Kit 5 Caixa De Embutir 4x2 Amarela Tramontina
+  MLB8139499208  Kit 5 Interruptores Duplos E 5 Tomadas Duplas Radial Caixa B
+  MLB8139524088  Kit 5 Interruptores E 5 Tomadas 20a Radial Ouro Caixa 4x2 Br
+
+MDR17 Materiais Elétricos 9 | R$ 25,00/dia | 10 anúncios
+  MLB8139499030  Kit 5 Interruptores Simples E 5 Tomadas 10a Radial Caixa 4x2
+  MLB8139040724  Kit Dupla Face 3m Vhb, Fita Isolante E 100 Abraçadeiras Pret
+  MLB8139040658  Kit Fita Isolante 10m Black Decker E 100 Abraçadeiras Nylon 
+  MLB8139040702  Kit Fita Isolante 10m E 200 Abraçadeiras Nylon 100mm E 200mm
+  MLB8139499166  Kit Interruptor Duplo E Tomada Dupla Radial Ouro Caixa 4x2 B
+  MLB8139523962  Kit Interruptor Simples E Tomada 10a Radial Ouro Caixa 4x2 B
+  MLB8139499080  Kit Interruptor Simples E Tomada 20a Radial Ouro Caixa 4x2 B
+  MLB8139042318  Kit Quadro Perlex 6/8 Sobrepor Com 5 Disjuntores Steck
+  MLB8139055378  Kit Quadro Perlex 6/8 Sobrepor Com 6 Disjuntores Steck Branc
+  MLB7796891330  Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3
+
+MDR18 Materiais Elétricos 10 | R$ 25,00/dia | 10 anúncios
+  MLB5378062123  Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3
+  MLB8149990976  Minidisjuntor 2p 50a 3ka C Sdd62c50 Steck
+  MLB5600873261  Modulo Rad Modular Br1803377 1tomada 20a Vermelho
+  MLB7790791294  Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker
+  MLB7790791300  Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker
+  MLB5551683753  Placa 4x4 Para 4 Módulos Radial Ouro Branca Espelho
+  MLB7986182086  Placa 4x4 Para 6 Módulos Radial Branca Espelho
+  MLB8150464782  Placa Cega 4x2 Radial Branca Tampa Caixa Elétrica 3 Peças
+  MLB5551647151  Placa Cega 4x2 Radial Branca Tampa Para Caixa Elétrica
+  MLB5551634303  Placa Cega 4x4 Radial Branca Tampa Para Caixa Elétrica
+
+MDR19 Materiais Elétricos 11 | R$ 25,00/dia | 5 anúncios
+  MLB5626022345  Tomada 20a 2p+t Vermelha 4x2 Radial Ouro Conjunto Branco
+  MLB8042187588  Tomada 2p+t 10a Radial Ouro Branca Conjunto 4x2 Branco
+  MLB8042085610  Tomada 3 Pólos 10a Branco Radial Linha Pérola Bivolt
+  MLB8069934676  Tomada Dupla 10a 4x2 Radial Ouro Distanciada Conjunto Branco
+  MLB5626023511  Tomada Sobrepor Externa 10a Radial Sistema X 3 Unidades Bran
+
+MDR20 Iluminação 1 | R$ 25,00/dia | 10 anúncios
+  MLB5372142445  Luminária Led Painel 24w Quadrado Parede Luz Amarela Branco
+  MLB5372106907  Luminária Led Painel 24w Quadrado Parede Luz Amarela Branco
+  MLB8090538742  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644165119  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644177061  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644165101  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644160695  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644160717  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644160679  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+  MLB5644152569  Painel Led Blumenau 127/220v Branco 12w Sobrepor
+
+MDR21 Iluminação 2 | R$ 25,00/dia | 10 anúncios
+  MLB8090537622  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090537590  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090537638  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090537600  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090537164  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090525504  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090511552  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090500222  Painel Led Blumenau 127/220v Branco 18w Embutir
+  MLB8090537656  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090525598  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+
+MDR22 Iluminação 3 | R$ 25,00/dia | 10 anúncios
+  MLB8090513254  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090525618  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090525570  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090513240  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090513226  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB5644135607  Painel Led Blumenau 127/220v Branco 18w Sobrepor
+  MLB8090537070  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090537100  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090537054  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090537064  Painel Led Blumenau 127/220v Branco 24w Embutir
+
+MDR23 Iluminação 4 | R$ 25,00/dia | 10 anúncios
+  MLB8090537034  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090537010  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090512600  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB5644134941  Painel Led Blumenau 127/220v Branco 24w Embutir
+  MLB8090537112  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB8090525016  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB8090512686  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB8090512644  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB8090500234  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB5644135051  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+
+MDR24 Iluminação 5 | R$ 25,00/dia | 10 anúncios
+  MLB5644135065  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB5644135015  Painel Led Blumenau 127/220v Branco 24w Sobrepor
+  MLB7790693568  Painel Led De Sobrepor Quadrado 12w Branco Frio Para Teto 12
+  MLB5372144435  Painel Led De Sobrepor Quadrado 12w Branco Frio Para Teto 12
+  MLB7790689746  Painel Led Quadrado Blumenau 24w 6500k Branco Frio Bivolt 12
+  MLB8135363614  Painel Led Quadrado Blumenau 24w 6500k Branco Frio Bivolt 12
+  MLB5372140791  Painel Quadrado Sob 24w Led Play Biv 6500k Blumenau 83666004
+  MLB8135338370  Painel Quadrado Sob 24w Led Play Biv 6500k Blumenau 83666004
+  MLB7984303866  Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 22cm 1
+  MLB5679175665  Plafon Led Embutir Quadrado Blumenau 18w 6500k Bivolt 22cm 1
+
+MDR25 Iluminação 6 | R$ 25,00/dia | 10 anúncios
+  MLB8072201836  Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 
+  MLB5628192601  Plafon Led Sobrepor 24w Quadrado Blumenau Play Bivolt 6500k 
+  MLB8069907864  Plafon Painel Led Embutir Quadrado 18w 6500k 22cm Blumenau 1
+  MLB8042086116  Spot De Led Blumenau Mr16 Quadrado 6w 6500k 127/220v Branco
+  MLB8042096046  Spot De Led De Embutir Redondo Branca Eco 3w Black + Decker 
+  MLB8129320698  Spot Led De Embutir Black+decker Redondo 3w Branco Quente
+  MLB5626052435  Spot Led Embutir Quadrado 5w 6500k Black+decker 127/220v Bra
+  MLB5626022387  Spot Led Embutir Quadrado 8w 3000k Bivolt Blumenau 127/220v 
+  MLB5626022511  Spot Led Embutir Quadrado 8w 6500k Bivolt Blumenau 127/220v 
+  MLB5626022401  Spot Led Embutir Redondo 3w 3000k Black+decker Branco-quente
+
+MDR26 Iluminação 7 | R$ 25,00/dia | 2 anúncios
+  MLB7796737748  Spot Led Embutir Redondo 6w 6500k Branco Blumenau 127/220v
+  MLB7796737740  Spot Led Embutir Redondo 6w 6500k Branco Blumenau 127/220v B
+
+MDR27 Armarinho 1 | R$ 25,00/dia | 10 anúncios
+  MLB8129320846  Abracadeira Nylon Foxlux Branca 3,5mmx280mm Com 100 Pecas Br
+  MLB8129320810  Abraçadeira Nylon 280 X 4,8mm Foxlux Branca 100 Unidades Bra
+  MLB8072251822  Abraçadeira Nylon Foxlux 100x2,5mm 100 Unidades Branco
+  MLB8072209318  Abraçadeira Nylon Foxlux 100x2,5mm 100 Unidades Preto
+  MLB8072209344  Abraçadeira Nylon Foxlux 140x2,5mm Branca 100 Unidades Branc
+  MLB8072209356  Abraçadeira Nylon Foxlux 200x2,5mm Branca 100 Unidades Branc
+  MLB5628303909  Abraçadeira Nylon Foxlux 200x3,5mm Branca 100 Unidades Branc
+  MLB8072251954  Abraçadeira Nylon Foxlux 280x3,5mm Branca 100 Unidades Branc
+  MLB8072209424  Abraçadeira Nylon Foxlux 280x4,8mm Branca 100 Unidades Branc
+  MLB8072252916  Adesivo Selante Pu40 Pratik Branco 360g
+
+MDR28 Armarinho 2 | R$ 25,00/dia | 10 anúncios
+  MLB5611819887  Cola Instantânea Líquida Unipega 007 20g Super Cola Versátil
+  MLB8069907944  Engate Flexível 1/2 100cm Pvc Krona 3 Unidades
+  MLB5626052037  Engate Flexível 1/2 100cm Pvc Krona Pia E Vaso
+  MLB8090606578  Fita Dupla Face 3m Uso Interno 5 Metros 12mm Quadro Espelho 
+  MLB5634385185  Fita Dupla Face 3m Vhb 4910 12mm X 5m Transparente
+  MLB5688134091  Kit 100 Buchas 6mm Usaf E Parafusos 4,0x35 Com Jogo Chaves
+  MLB7984386916  Kit 3 Cola Adesivo Instantâneo Tekbond 793 20g Água
+  MLB5679175493  Kit 3 Cola Adesivo Instantâneo Tekbond 793 20g Água
+  MLB5550003203  Kit 5 Cola Instantânea Tekbond 793 20g Transparente Reparos
+  MLB8139042372  Kit Aplicador De Silicone Durax E 2 Pu40 Pratik Branco 360g
+
+MDR29 Armarinho 3 | R$ 25,00/dia | 10 anúncios
+  MLB8139055478  Kit Aplicador De Silicone Durax E 3 Pu40 Pratik 360g Branco
+  MLB8139029418  Kit Aplicador De Silicone Durax E 3 Pu40 Pratik Branco 360g
+  MLB5688152531  Kit Aplicador De Silicone Durax E 5 Pu40 Pratik 360g Branco
+  MLB8139029478  Kit Aplicador De Silicone Durax E 5 Pu40 Pratik Branco 360g
+  MLB8102798902  Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix
+  MLB8102751578  Kit Bucha 6mm Com Parafuso 4,0x35 Usaf Newfix Chip-fix
+  MLB5685333697  Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix
+  MLB5685333671  Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix
+  MLB5685321069  Parafuso Cabeça Sextavada 1/4 X 2.1/2 Unc Newfix
+  MLB5685296969  Parafuso Drywall 3,5x25 Ponta Agulha Jomarca
+
+MDR30 Armarinho 4 | R$ 25,00/dia | 10 anúncios
+  MLB5685296945  Parafuso Drywall 3,5x25 Ponta Agulha Jomarca
+  MLB5685333111  Parafuso Drywall 3,5x45 Ponta Broca Jomarca
+  MLB5685320535  Parafuso Drywall 3,5x45 Ponta Broca Jomarca
+  MLB5685296695  Parafuso Drywall 3,5x45 Ponta Broca Jomarca
+  MLB5685320949  Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix
+  MLB5685297083  Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix
+  MLB5685297077  Parafuso Sextavado 1/4 X 2 Rosca Inteira Zincado Newfix
+  MLB5685333793  Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  
+  MLB5685308027  Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  
+  MLB5685308049  Prego 18x27 Com Cabeça Aço Polido 2.1/2 X 10 2.5  
+
+MDR31 Armarinho 5 | R$ 25,00/dia | 9 anúncios
+  MLB5551685541  Sifão Sanfonado Krona Universal Branco 73cm Pia
+  MLB8072251654  Silicone Acético Orbived Uso Geral Branco 240g Orbi
+  MLB8090606658  Silicone Orbived Uso Geral Acético 240g Branco
+  MLB5626051911  Super Cola Instantânea Tekbond 793 20g 3 Unidades Água
+  MLB8069935732  Super Cola Instantânea Unipega 20g 10 Unidades Transparente
+  MLB5626022577  Super Cola Instantânea Unipega 20g 3 Unidades Transparente
+  MLB5626022551  Super Cola Instantânea Unipega 20g 5 Unidades Transparente
+  MLB7984362000  Tekbond Kit 10 Super Colas Instantâneas 793 20g
+  MLB5372356695  Torneira De Bancada Green Faucet Para Pia

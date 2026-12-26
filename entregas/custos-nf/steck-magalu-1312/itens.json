@@ -1,0 +1,2138 @@
+[
+ {
+  "id": "MLB5634712055",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 10a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118904554",
+  "catalogo": false,
+  "sku": "MRT-4203875",
+  "gtin": "7893401194576",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634653479",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 16a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059645265",
+  "catalogo": false,
+  "sku": "MRT-4203876",
+  "gtin": "7893401194583",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079285846",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 20a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118906590",
+  "catalogo": false,
+  "sku": "MRT-4203877",
+  "gtin": "7893401194590",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634676151",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 25a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059651033",
+  "catalogo": false,
+  "sku": "MRT-4203878",
+  "gtin": "7893401194606",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634712105",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 32a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118904680",
+  "catalogo": false,
+  "sku": "MRT-4203879",
+  "gtin": "7893401194613",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079285898",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 40a",
+  "preco": 16.99,
+  "status": "closed",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118906726",
+  "catalogo": false,
+  "sku": "MRT-4203880",
+  "gtin": "7893401194620",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634776363",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 10a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059890789",
+  "catalogo": false,
+  "sku": "MRT-4203875",
+  "gtin": "7893401194576",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634745835",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 16a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059890847",
+  "catalogo": false,
+  "sku": "MRT-4203876",
+  "gtin": "7893401194583",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634745859",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 20a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059892461",
+  "catalogo": false,
+  "sku": "MRT-4203877",
+  "gtin": "7893401194590",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634745881",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 25a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119173396",
+  "catalogo": false,
+  "sku": "MRT-4203878",
+  "gtin": "7893401194606",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079381326",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 32a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119174684",
+  "catalogo": false,
+  "sku": "MRT-4203879",
+  "gtin": "7893401194613",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079381350",
+  "titulo": "Disjuntor Monopolar Steck Curva C 3ka Trilho Din 10a A 40a 40a",
+  "preco": 16.99,
+  "status": "closed",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119173540",
+  "catalogo": false,
+  "sku": "MRT-4203880",
+  "gtin": "7893401194620",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634779397",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 10a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059937017",
+  "catalogo": false,
+  "sku": "MRT-4203875",
+  "gtin": "7893401194576",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634779421",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 16a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059937141",
+  "catalogo": false,
+  "sku": "MRT-4203876",
+  "gtin": "7893401194583",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634788921",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 20a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059942443",
+  "catalogo": false,
+  "sku": "MRT-4203877",
+  "gtin": "7893401194590",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079384380",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 25a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119220812",
+  "catalogo": false,
+  "sku": "MRT-4203878",
+  "gtin": "7893401194606",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB5634779491",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 32a",
+  "preco": 14.99,
+  "status": "closed",
+  "est": 5,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119220942",
+  "catalogo": false,
+  "sku": "MRT-4203879",
+  "gtin": "7893401194613",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8079425196",
+  "titulo": "Disjuntor 1 Polo Steck Curva C 3ka Nbr Nm 60898 10a A 40a 40a",
+  "preco": 16.99,
+  "status": "closed",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6119222914",
+  "catalogo": false,
+  "sku": "MRT-4203880",
+  "gtin": "7893401194620",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": null,
+  "fonte": null,
+  "st": null
+ },
+ {
+  "id": "MLB8072274562",
+  "titulo": "Disjuntor Bipolar Steck 6a Curva C 3ka Trilho Din",
+  "preco": 42.99,
+  "status": "paused",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042389361",
+  "catalogo": false,
+  "sku": "MRT-4203883",
+  "gtin": "7893401194705",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 23.28,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 6A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072251780",
+  "titulo": "Disjuntor Tripolar Steck 50a Curva C 3ka Trilho Din",
+  "preco": 62.99,
+  "status": "paused",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042388873",
+  "catalogo": false,
+  "sku": "MRT-4203899",
+  "gtin": "7893401194842",
+  "modelo": "Sdd63c50",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 34.74,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 3P 50A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072251752",
+  "titulo": "Disjuntor Bipolar Steck 10a Curva C 3ka Trilho Din",
+  "preco": 44.99,
+  "status": "paused",
+  "est": 4,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042386811",
+  "catalogo": false,
+  "sku": "MRT-4203884",
+  "gtin": "7893401194699",
+  "modelo": "SDD62C10",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 24.06,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 2P 10A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072251732",
+  "titulo": "Disjuntor Monopolar Steck 40a Curva C 3ka Trilho Din",
+  "preco": 18.15,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042386757",
+  "catalogo": false,
+  "sku": "MRT-4203880",
+  "gtin": "7893401194620",
+  "modelo": "Sd61c40a",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    17.65
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 8.31,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 40A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209490",
+  "titulo": "Disjuntor Bipolar Steck 16a Curva C 3ka Trilho Din",
+  "preco": 33.74,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042387179",
+  "catalogo": false,
+  "sku": "MRT-4203885",
+  "gtin": "7893401194712",
+  "modelo": "SDD62C16",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.91,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 16A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209474",
+  "titulo": "Disjuntor Monopolar Steck 10a Curva C 3ka Trilho Din",
+  "preco": 14.78,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042389211",
+  "catalogo": false,
+  "sku": "MRT-4203875",
+  "gtin": "7893401194576",
+  "modelo": "SDD61C10",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    14.43
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 5.89,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 1P 10A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209442",
+  "titulo": "Disjuntor Monopolar Steck 40a Curva C 6ka Trilho Din",
+  "preco": 23.28,
+  "status": "active",
+  "est": 228,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6101287836",
+  "catalogo": false,
+  "sku": "MRT-4203907",
+  "gtin": "7893401196693",
+  "modelo": "SDZD61C40",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 11.49,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK 1P 40A CEMIG x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209136",
+  "titulo": "Disjuntor Monopolar Steck 25a Curva C 3ka Trilho Din",
+  "preco": 16.5,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042388737",
+  "catalogo": false,
+  "sku": "MRT-4203878",
+  "gtin": "7893401194606",
+  "modelo": "SDD61C25",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    16.09
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 25A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209120",
+  "titulo": "Disjuntor Monopolar Steck 20a Curva C 3ka Trilho Din",
+  "preco": 16.5,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042388699",
+  "catalogo": false,
+  "sku": "MRT-4203877",
+  "gtin": "7893401194590",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 20A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8072209102",
+  "titulo": "Disjuntor Monopolar Steck 16a Curva C 3ka Trilho Din",
+  "preco": 16.5,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6101287284",
+  "catalogo": false,
+  "sku": "MRT-4203876",
+  "gtin": "7893401194583",
+  "modelo": "SDD61C16",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    16.09
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 16A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628313563",
+  "titulo": "Disjuntor Bipolar Steck 63a Curva C 3ka Trilho Din",
+  "preco": 37.99,
+  "status": "paused",
+  "est": 4,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042398731",
+  "catalogo": false,
+  "sku": "MRT-4203891",
+  "gtin": "7893401194767",
+  "modelo": "SDD62C63",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.9,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 63A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628313549",
+  "titulo": "Disjuntor Bipolar Steck 50a Curva C 3ka Trilho Din",
+  "preco": 36.99,
+  "status": "paused",
+  "est": 3,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042398703",
+  "catalogo": false,
+  "sku": "MRT-4203890",
+  "gtin": "7893401194750",
+  "modelo": "Sd62c50a",
+  "polos": null,
+  "amp": null,
+  "vendidos": 2,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.47,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 50A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628313525",
+  "titulo": "Disjuntor Bipolar Steck 40a Curva C 3ka Trilho Din",
+  "preco": 36.99,
+  "status": "paused",
+  "est": 3,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042398685",
+  "catalogo": false,
+  "sku": "MRT-4203889",
+  "gtin": "7893401194743",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.47,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 40A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628303993",
+  "titulo": "Disjuntor Bipolar Steck 32a Curva C 3ka Trilho Din",
+  "preco": 37.99,
+  "status": "paused",
+  "est": 4,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6101287902",
+  "catalogo": false,
+  "sku": "MRT-4203888",
+  "gtin": "7893401194736",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.91,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 32A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628303763",
+  "titulo": "Disjuntor Tripolar Steck 63a Curva C 3ka Trilho Din",
+  "preco": 79.99,
+  "status": "paused",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": true,
+  "up": "MLBU6101287546",
+  "catalogo": false,
+  "sku": "MRT-4203900",
+  "gtin": "7893401194859",
+  "modelo": "SDD63C63",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 44.46,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 3P 63A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5628303653",
+  "titulo": "Disjuntor Monopolar Steck 32a Curva C 3ka Trilho Din",
+  "preco": 16.5,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042388755",
+  "catalogo": false,
+  "sku": "MRT-4203879",
+  "gtin": "7893401194613",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 32A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8079286006",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 50a",
+  "preco": 33.2,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118904976",
+  "catalogo": false,
+  "sku": "MRT-4203890",
+  "gtin": "7893401194750",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.47,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 50A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8079286000",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 40a",
+  "preco": 33.2,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059645653",
+  "catalogo": false,
+  "sku": "MRT-4203889",
+  "gtin": "7893401194743",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.47,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 40A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8079285964",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 20a",
+  "preco": 54.89,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118904862",
+  "catalogo": false,
+  "sku": "STECK-2P-20A",
+  "gtin": "7893401194729",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": null,
+  "fonte": "",
+  "st": "SEM NOTA"
+ },
+ {
+  "id": "MLB5634712235",
+  "titulo": "Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 50a",
+  "preco": 53.71,
+  "status": "active",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059651441",
+  "catalogo": false,
+  "sku": "MRT-4203899",
+  "gtin": "7893401194842",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 34.74,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 3P 50A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634712157",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 10a",
+  "preco": 38.9,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059645503",
+  "catalogo": false,
+  "sku": "MRT-4203884",
+  "gtin": "7893401194699",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [],
+  "custo_nf": 24.06,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 2P 10A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634676291",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 63a",
+  "preco": 33.61,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118907060",
+  "catalogo": false,
+  "sku": "MRT-4203891",
+  "gtin": "7893401194767",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 2,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.9,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 63A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634653697",
+  "titulo": "Disjuntor Tripolar Steck Curva C 3ka Trilho Din 50a E 63a 63a",
+  "preco": 65.78,
+  "status": "active",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118907146",
+  "catalogo": false,
+  "sku": "MRT-4203900",
+  "gtin": "7893401194859",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 44.46,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 3P 63A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634653623",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 32a",
+  "preco": 33.63,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118906954",
+  "catalogo": false,
+  "sku": "MRT-4203888",
+  "gtin": "7893401194736",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.91,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 32A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634653587",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 16a",
+  "preco": 33.74,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6118906870",
+  "catalogo": false,
+  "sku": "MRT-4203885",
+  "gtin": "7893401194712",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 2,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 19.91,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 16A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5634653549",
+  "titulo": "Disjuntor Bipolar Steck Curva C 3ka Trilho Din 6a A 63a 6a",
+  "preco": 41.99,
+  "status": "paused",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6059651155",
+  "catalogo": false,
+  "sku": "MRT-4203883",
+  "gtin": "7893401194705",
+  "modelo": "SD",
+  "polos": null,
+  "amp": null,
+  "vendidos": 2,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 23.28,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 2P 6A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5652764131",
+  "titulo": "Disjuntor Mono 1p 25a 3ka Steck Sdd61c25",
+  "preco": 17.09,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042388737",
+  "catalogo": true,
+  "sku": "MRT-4203878",
+  "gtin": "7893401194606",
+  "modelo": "SDD61C25",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 25A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8129320764",
+  "titulo": "Disjuntor Din Monopolar Curva C 16a Steck",
+  "preco": 17.09,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6101287284",
+  "catalogo": true,
+  "sku": "MRT-4203876",
+  "gtin": "7893401194583",
+  "modelo": "SDD61C16",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    16.09
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 6.99,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 16A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8129320620",
+  "titulo": "Disjuntor Monopolar Steck Serie 6ka Curva C 40a - Sdzd61c40",
+  "preco": 24.01,
+  "status": "active",
+  "est": 228,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6101287836",
+  "catalogo": true,
+  "sku": "MRT-4203907",
+  "gtin": "7893401196693",
+  "modelo": "SDZD61C40",
+  "polos": null,
+  "amp": null,
+  "vendidos": 1,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 11.49,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK 1P 40A CEMIG x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5679175571",
+  "titulo": "Disjuntor Unipolar Trilho Din Steck Sd61c40a Curva C 40a",
+  "preco": 20.02,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042386757",
+  "catalogo": true,
+  "sku": "MRT-4203880",
+  "gtin": "7893401194620",
+  "modelo": "Sd61c40a",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    17.65
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 8.31,
+  "fonte": "NF 3055276 de 2026-11-25: DISJ.STECK DIN 1P 40A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB5679175369",
+  "titulo": "Disjuntor Automático Monopolar Steck De 10a Para Trilho Din",
+  "preco": 17.99,
+  "status": "active",
+  "est": 300,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": false,
+  "up": "MLBU6042389211",
+  "catalogo": true,
+  "sku": "MRT-4203875",
+  "gtin": "7893401194576",
+  "modelo": "SDD61C10",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "pending",
+    14.43
+   ],
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 5.89,
+  "fonte": "NF 5832529 de 2026-11-24: DISJ.STECK DIN 1P 10A x1 (GTIN do anúncio)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8139055378",
+  "titulo": "Kit Quadro Perlex 6/8 Sobrepor Com 6 Disjuntores Steck Branco",
+  "preco": 132.91,
+  "status": "active",
+  "est": 20,
+  "lt": "gold_special",
+  "cat": "MLB269930",
+  "fg": true,
+  "up": "MLBU6295924740",
+  "catalogo": false,
+  "sku": "KIT-Q3-1112",
+  "gtin": null,
+  "modelo": "Kit Q1 620650",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 86.8,
+  "fonte": "kit Q3: Quadro Perlex 6/8 + 2x Steck 1P 10A + 2x Steck 1P 16A + 2x Steck 1P 20 (notas dos componentes)",
+  "st": "NOTA"
+ },
+ {
+  "id": "MLB8139053932",
+  "titulo": "Kit Quadro Distribuição 2 Disjuntores Din Com Steck 10a 20a Branco",
+  "preco": 66.99,
+  "status": "active",
+  "est": 1,
+  "lt": "gold_special",
+  "cat": "MLB269930",
+  "fg": true,
+  "up": "MLBU6295832588",
+  "catalogo": false,
+  "sku": "KIT-Q1-1112",
+  "gtin": null,
+  "modelo": "Kit Q1 620650",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": null,
+  "fonte": "",
+  "st": "SEM NOTA"
+ },
+ {
+  "id": "MLB8139042318",
+  "titulo": "Kit Quadro Perlex 6/8 Sobrepor Com 5 Disjuntores Steck",
+  "preco": 153.47,
+  "status": "active",
+  "est": 20,
+  "lt": "gold_special",
+  "cat": "MLB30208",
+  "fg": true,
+  "up": "MLBU6232781621",
+  "catalogo": false,
+  "sku": "KIT-Q2-1112",
+  "gtin": null,
+  "modelo": "Kit Q1 620650",
+  "polos": null,
+  "amp": null,
+  "vendidos": 0,
+  "promos": [
+   [
+    null,
+    "PRICE_DISCOUNT",
+    "candidate",
+    0
+   ],
+   [
+    "P-MLB18407186",
+    "DEAL",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB6960532",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035837",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ],
+   [
+    "C-MLB7035922",
+    "SELLER_COUPON_CAMPAIGN",
+    "candidate",
+    0
+   ]
+  ],
+  "custo_nf": 103.63,
+  "fonte": "kit Q2: Quadro Perlex 6/8 + Steck 2P 40A + Steck 1P 10A + Steck 1P 16A + 2x St (notas dos componentes)",
+  "st": "NOTA"
+ }
+]

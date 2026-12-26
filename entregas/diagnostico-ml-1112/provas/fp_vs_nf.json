@@ -1,0 +1,212 @@
+[
+ {
+  "fp_id": "6b1b08785388cc703fc6fa7b",
+  "nome": "Prego Com Cabeça 18x27 Polido Newfix",
+  "ean": "7899447144582",
+  "fp": 0.061,
+  "nf": 12.8,
+  "nf_num": "1073269",
+  "nf_data": "2026-12-10",
+  "qtd_fp": 420.0
+ },
+ {
+  "fp_id": "6b1b0877a914891ed933f4e6",
+  "nome": "Parafuso Sextavado 1/4 x 2 UNC Rosca Inteira Zinca",
+  "ean": "7899447100298",
+  "fp": 0.263,
+  "nf": 26.3,
+  "nf_num": "1073269",
+  "nf_data": "2026-12-10",
+  "qtd_fp": 200.0
+ },
+ {
+  "fp_id": "6b1b08779c0d11b527bd245b",
+  "nome": "Parafuso Sextavado 1/4 x 2.1/2 UNC Rosca Inteira Z",
+  "ean": "7899447100311",
+  "fp": 0.28,
+  "nf": 28.0,
+  "nf_num": "1073269",
+  "nf_data": "2026-12-10",
+  "qtd_fp": 200.0
+ },
+ {
+  "fp_id": "6b1b08755bfb93769bea7cd0",
+  "nome": "Parafuso Drywall 3,5x45 Ponta Broca Fosfatizado Jo",
+  "ean": "7892183694229",
+  "fp": 0.0723,
+  "nf": 7.23,
+  "nf_num": "1073269",
+  "nf_data": "2026-12-10",
+  "qtd_fp": 1000.0
+ },
+ {
+  "fp_id": "6b0e0f14e93a4c1bd13a5526",
+  "nome": "Disjuntor Bipolar Steck 40A Curva C 3kA Trilho DIN",
+  "ean": "7893401194743",
+  "fp": 19.47,
+  "nf": 34.2,
+  "nf_num": "1070199",
+  "nf_data": "2026-12-01",
+  "qtd_fp": 300
+ },
+ {
+  "fp_id": "6b0e0f14e93a4c1bd13a5522",
+  "nome": "Disjuntor Bipolar Steck 6A Curva C 3kA Trilho DIN",
+  "ean": "7893401194705",
+  "fp": 23.28,
+  "nf": 71.2,
+  "nf_num": "1072761",
+  "nf_data": "2026-12-09",
+  "qtd_fp": 300
+ },
+ {
+  "fp_id": "6af608bccf0a74cb5801c6bd",
+  "nome": "Parafuso New Fix chipboard flange 5,0x40mm",
+  "ean": "7899447152952",
+  "fp": 0.092,
+  "nf": 9.2,
+  "nf_num": "1064948",
+  "nf_data": "2026-11-12",
+  "qtd_fp": 500.0
+ },
+ {
+  "fp_id": "6af608bcac5c4806bc913a4b",
+  "nome": "Parafuso New Fix chipboard flange 4,0x35mm",
+  "ean": "7899447152822",
+  "fp": 0.053,
+  "nf": 5.3,
+  "nf_num": "1064948",
+  "nf_data": "2026-11-12",
+  "qtd_fp": 500.0
+ },
+ {
+  "fp_id": "6af608bac2dba7bdc7c8112e",
+  "nome": "Sifão copo Luconi sanfonado universal com anel PVC",
+  "ean": "7894061002065",
+  "fp": 8.9,
+  "nf": 11.2,
+  "nf_num": "1072761",
+  "nf_data": "2026-12-09",
+  "qtd_fp": 500.0
+ },
+ {
+  "fp_id": "6ac2b479614b2dd47995c744",
+  "nome": "Fita dupla face 3m vhb rolo 12m",
+  "ean": "7891040364183",
+  "fp": 13.9,
+  "nf": 11.4,
+  "nf_num": "1071177",
+  "nf_data": "2026-12-03",
+  "qtd_fp": 287
+ },
+ {
+  "fp_id": "6ac2b30dc3258454091844a0",
+  "nome": "Estilete ranger",
+  "ean": "7898638308628",
+  "fp": 2.8,
+  "nf": 3.2,
+  "nf_num": "1055379",
+  "nf_data": "2026-10-13",
+  "qtd_fp": 3.0
+ },
+ {
+  "fp_id": "6ac2a0c4f7045d7ed5cc7c87",
+  "nome": "Disjuntor monopolar Elitek ED31 32A curva C 3kA",
+  "ean": "7898641158012",
+  "fp": 7.99,
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac2a09a64483ae2becd33df",
+  "nome": "Disjuntor monopolar Elitek ED31 10A curva C 3kA",
+  "ean": "7898641157978",
+  "fp": 7.99,
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac2a07333a7a7fca1160308",
+  "nome": "Disjuntor monopolar Elitek ED31 25A curva C 3kA",
+  "ean": "7898641158005",
+  "fp": 7.99,
+  "nf": 6.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac2a042af047038de573a6b",
+  "nome": "Disjuntor monopolar Elitek ED31 40A curva C 3kA",
+  "ean": "7898641158029",
+  "fp": 7.99,
+  "nf": 7.2,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac29fb4fc4c046e7928bf45",
+  "nome": "Disjuntor bipolar Elitek ED32 16A curva C 3kA",
+  "ean": "7898641158098",
+  "fp": 22,
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac29f954003ebf74957b5e8",
+  "nome": "Disjuntor bipolar Elitek ED32 40A curva C 3kA",
+  "ean": "7898641158135",
+  "fp": 22,
+  "nf": 24.2,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac29f763d6cdb06f0222fb4",
+  "nome": "Disjuntor bipolar Elitek ED32 25A curva C 3kA",
+  "ean": "7898641158111",
+  "fp": 22,
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac29f50d0352ade05af674a",
+  "nome": "Disjuntor bipolar Elitek ED32 32A curva C 3kA",
+  "ean": "7898641158128",
+  "fp": 22,
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6ac29f112dc1d75ba587f4c9",
+  "nome": "Disjuntor bipolar Elitek ED32 10A curva C 3kA",
+  "ean": "7898641158081",
+  "fp": 22,
+  "nf": 22.7,
+  "nf_num": "1040274",
+  "nf_data": "2026-08-21",
+  "qtd_fp": 15
+ },
+ {
+  "fp_id": "6a9719e1654c20ecb048dae5",
+  "nome": "Tomada sistema X sobrepor 10A Radial",
+  "ean": "7898195645013",
+  "fp": 4.65,
+  "nf": 6.5,
+  "nf_num": "1064948",
+  "nf_data": "2026-11-12",
+  "qtd_fp": 19.0
+ }
+]

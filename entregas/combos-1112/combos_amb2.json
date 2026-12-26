@@ -1,0 +1,68 @@
+[
+ {
+  "nome": "A Cozinha: painel 24W + 2 spots 6W",
+  "itens": "1x painel 24W + 2x spot 6W redondo + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde)",
+  "custo": 37.49,
+  "brinde": 3.09,
+  "preco": 62.99,
+  "tarifa": 7.24,
+  "frete": 8.65,
+  "mc": 6.44,
+  "m": 10.2
+ },
+ {
+  "nome": "B Quarto: painel 18W embutir + 2 spots 6W",
+  "itens": "1x painel 18W embutir + 2x spot 6W redondo + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde)",
+  "custo": 29.48,
+  "brinde": 3.09,
+  "preco": 52.99,
+  "tarifa": 6.09,
+  "frete": 8.65,
+  "mc": 6.0,
+  "m": 11.3
+ },
+ {
+  "nome": "C Sala: painel 18W sobrepor + 2 spots MR16",
+  "itens": "1x painel 18W sobrepor + 2x spot MR16 6W + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde)",
+  "custo": 30.78,
+  "brinde": 3.09,
+  "preco": 53.99,
+  "tarifa": 6.21,
+  "frete": 8.65,
+  "mc": 5.54,
+  "m": 10.3
+ },
+ {
+  "nome": "D Sala+: painel 24W + 2 spots 8W",
+  "itens": "1x painel 24W + 2x spot 8W + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde) + 1x estilete (brinde)",
+  "custo": 48.19,
+  "brinde": 6.29,
+  "preco": 77.99,
+  "tarifa": 8.97,
+  "frete": 8.65,
+  "mc": 8.41,
+  "m": 10.8
+ },
+ {
+  "nome": "E Corredor: 2 painéis 18W + 2 spots 6W",
+  "itens": "2x painel 18W embutir + 2x spot 6W redondo + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde) + 1x chave teste (brinde)",
+  "custo": 49.57,
+  "brinde": 9.19,
+  "preco": 89.99,
+  "tarifa": 10.35,
+  "frete": 16.45,
+  "mc": 9.37,
+  "m": 10.4
+ },
+ {
+  "nome": "F Apartamento: 2 painéis 24W + 4 spots 6W",
+  "itens": "2x painel 24W + 4x spot 6W redondo + 1x jogo de chaves (brinde) + 1x fita isolante 10m (brinde) + 1x estilete (brinde) + 1x chave teste (brinde)",
+  "custo": 81.19,
+  "brinde": 12.39,
+  "preco": 131.99,
+  "tarifa": 15.18,
+  "frete": 16.45,
+  "mc": 13.24,
+  "m": 10.0
+ }
+]
