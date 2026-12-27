@@ -1,0 +1,578 @@
+[
+ {
+  "sku": "657",
+  "mlb": "MLB5784588675",
+  "bling_id": 16755453481,
+  "codigo": "657",
+  "nome": "Resistencia Lorenzetti Acqua 3065B 7800W 220V",
+  "preco": 170.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 90.9,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784588675"
+  ]
+ },
+ {
+  "sku": "55109",
+  "mlb": "MLB5785430151",
+  "bling_id": 16755453585,
+  "codigo": "55109",
+  "nome": "Ventilador Mesa Mini 20cm Black 6 Pas Ventisol 127V",
+  "preco": 156.79,
+  "gtin": "7898461978289",
+  "est": 0,
+  "custo": 79.9,
+  "ncm": "8414.51.10",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": []
+ },
+ {
+  "sku": "55110",
+  "mlb": "MLB5785430151",
+  "bling_id": 16755453597,
+  "codigo": "55110",
+  "nome": "Ventilador Mesa Mini 20cm Black 6 Pas Ventisol 220V",
+  "preco": 156.79,
+  "gtin": "7898461978296",
+  "est": 50,
+  "custo": 79.9,
+  "ncm": "8414.51.10",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785430151"
+  ]
+ },
+ {
+  "sku": "42537",
+  "mlb": "MLB5785362551",
+  "bling_id": 16755453612,
+  "codigo": "42537",
+  "nome": "Ventilador Mesa 30cm 6 Pas 52W Ventisol 127V",
+  "preco": 312.99,
+  "gtin": "7898461964695",
+  "est": 50,
+  "custo": 156,
+  "ncm": "8414.51.10",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785362551"
+  ]
+ },
+ {
+  "sku": "16325",
+  "mlb": "MLB5785426363",
+  "bling_id": 16755453622,
+  "codigo": "16325",
+  "nome": "Ventilador Coluna 30cm 6 Pas Ventisol 127V",
+  "preco": 339.99,
+  "gtin": "7898461967658",
+  "est": 50,
+  "custo": 173,
+  "ncm": "8414.51.90",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785426363"
+  ]
+ },
+ {
+  "sku": "42539",
+  "mlb": "MLB5785388693",
+  "bling_id": 16755453635,
+  "codigo": "42539",
+  "nome": "Ventilador Mesa 40cm 6 Pas 80W Ventisol 127V",
+  "preco": 354.99,
+  "gtin": "7898461964718",
+  "est": 50,
+  "custo": 182.9,
+  "ncm": "8414.51.10",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785388693"
+  ]
+ },
+ {
+  "sku": "57943",
+  "mlb": "MLB5785402203",
+  "bling_id": 16755453676,
+  "codigo": "57943",
+  "nome": "Ventilador Coluna 40cm 6 Pas Ventisol 127V",
+  "preco": 397.99,
+  "gtin": "7898461965111",
+  "est": 50,
+  "custo": 210,
+  "ncm": "8414.51.90",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785402203"
+  ]
+ },
+ {
+  "sku": "31798",
+  "mlb": "MLB5785553563",
+  "bling_id": 16755453697,
+  "codigo": "31798",
+  "nome": "Ventilador Mesa Coluna 40cm Arno VF42 TFORC 127V",
+  "preco": 476.99,
+  "gtin": "7895500761130",
+  "est": 50,
+  "custo": 229,
+  "ncm": "8414.59.90",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5785553563"
+  ]
+ },
+ {
+  "sku": "31794",
+  "mlb": "MLB8247090960",
+  "bling_id": 16755453703,
+  "codigo": "31794",
+  "nome": "Ventilador Mesa 40cm Arno VE70 XTR7 127V",
+  "preco": 531.99,
+  "gtin": "7895500766012",
+  "est": 50,
+  "custo": 272,
+  "ncm": "8414.59.90",
+  "cest": "21.088.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8247090960"
+  ]
+ },
+ {
+  "sku": "656",
+  "mlb": "MLB5783888459",
+  "bling_id": 16755453720,
+  "codigo": "656",
+  "nome": "Resistencia Lorenzetti Acqua 5500W 127V",
+  "preco": 170.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 90.9,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5783888459"
+  ]
+ },
+ {
+  "sku": "34048",
+  "mlb": "MLB5784665749",
+  "bling_id": 16755453733,
+  "codigo": "34048",
+  "nome": "Resistencia Lorenzetti Advanced Top Jet 5500W 127V",
+  "preco": 111.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 53.09,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784665749"
+  ]
+ },
+ {
+  "sku": "34047",
+  "mlb": "MLB5784520037",
+  "bling_id": 16755453738,
+  "codigo": "34047",
+  "nome": "Resistencia Lorenzetti Advanced 3056F 7500W 220V",
+  "preco": 111.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 53.09,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784520037"
+  ]
+ },
+ {
+  "sku": "41202",
+  "mlb": "MLB5784521043",
+  "bling_id": 16755453754,
+  "codigo": "41202",
+  "nome": "Resistencia Lorenzetti Bella 5500W 127V",
+  "preco": 105.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.35,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784521043"
+  ]
+ },
+ {
+  "sku": "41203",
+  "mlb": "MLB8246268408",
+  "bling_id": 16755453757,
+  "codigo": "41203",
+  "nome": "Resistencia Lorenzetti Bella 6800W 220V",
+  "preco": 105.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.35,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246268408"
+  ]
+ },
+ {
+  "sku": "23223",
+  "mlb": "MLB5784630951",
+  "bling_id": 16755453762,
+  "codigo": "23223",
+  "nome": "Resistencia Lorenzetti Tradicao 055H 6800W 220V",
+  "preco": 102.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 47.24,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784630951"
+  ]
+ },
+ {
+  "sku": "84256",
+  "mlb": "MLB5784559939",
+  "bling_id": 16755453773,
+  "codigo": "84256",
+  "nome": "Resistencia Lorenzetti Fashion 3056-D 7500W 220V",
+  "preco": 105.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.35,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784559939"
+  ]
+ },
+ {
+  "sku": "34050",
+  "mlb": "MLB8246318732",
+  "bling_id": 16755453777,
+  "codigo": "34050",
+  "nome": "Resistencia Lorenzetti Jet 3055-S 5500W 127V",
+  "preco": 73.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 38.1,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246318732"
+  ]
+ },
+ {
+  "sku": "34049",
+  "mlb": "MLB5784671737",
+  "bling_id": 16755453779,
+  "codigo": "34049",
+  "nome": "Resistencia Lorenzetti Jet 3055-R 7800W 220V",
+  "preco": 126.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 62.59,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784671737"
+  ]
+ },
+ {
+  "sku": "16278",
+  "mlb": "MLB5784633691",
+  "bling_id": 16755453885,
+  "codigo": "16278",
+  "nome": "Resistencia Lorenzetti Loren Shower 3065I 5500W 127V",
+  "preco": 106.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.57,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784633691"
+  ]
+ },
+ {
+  "sku": "16279",
+  "mlb": "MLB5784634057",
+  "bling_id": 16755453908,
+  "codigo": "16279",
+  "nome": "Resistencia Lorenzetti Loren Shower 3065M 7500W 220V",
+  "preco": 106.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.57,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784634057"
+  ]
+ },
+ {
+  "sku": "8408",
+  "mlb": "MLB5784598671",
+  "bling_id": 16755453931,
+  "codigo": "8408",
+  "nome": "Resistencia Lorenzetti Maxi Ducha 4500W 127V",
+  "preco": 60.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 29.92,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784598671"
+  ]
+ },
+ {
+  "sku": "8409",
+  "mlb": "MLB5784599301",
+  "bling_id": 16755453960,
+  "codigo": "8409",
+  "nome": "Resistencia Lorenzetti Maxi Ducha 055B 4600W 220V",
+  "preco": 60.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 29.92,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784599301"
+  ]
+ },
+ {
+  "sku": "658",
+  "mlb": "MLB8246287584",
+  "bling_id": 16755453981,
+  "codigo": "658",
+  "nome": "Resistencia Lorenzetti Maxi Ducha 055A 5500W 127V",
+  "preco": 60.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 29.92,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246287584"
+  ]
+ },
+ {
+  "sku": "23159",
+  "mlb": "MLB8246325010",
+  "bling_id": 16755453994,
+  "codigo": "23159",
+  "nome": "Resistencia Lorenzetti Maxi Ducha 5500W 220V",
+  "preco": 60.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 29.92,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246325010"
+  ]
+ },
+ {
+  "sku": "39132",
+  "mlb": "MLB8246422728",
+  "bling_id": 16755454026,
+  "codigo": "39132",
+  "nome": "Resistencia Lorenzetti Duo Shower 3060-A 5500W 127V",
+  "preco": 112.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 53.4,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246422728"
+  ]
+ },
+ {
+  "sku": "39133",
+  "mlb": "MLB8246278248",
+  "bling_id": 16755454045,
+  "codigo": "39133",
+  "nome": "Resistencia Lorenzetti Duo Shower 3060-C 7500W 220V",
+  "preco": 112.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 53.4,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246278248"
+  ]
+ },
+ {
+  "sku": "69879",
+  "mlb": "MLB8246278894",
+  "bling_id": 16755454057,
+  "codigo": "69879",
+  "nome": "Resistencia Lorenzetti Top Jet Eletronico 56E 5500W 127V",
+  "preco": 119.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 58.27,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246278894"
+  ]
+ },
+ {
+  "sku": "38076",
+  "mlb": "MLB8246412030",
+  "bling_id": 16755454084,
+  "codigo": "38076",
+  "nome": "Resistencia Lorenzetti Top Jet Eletronico 56F 7500W 220V",
+  "preco": 119.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 58.27,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246412030"
+  ]
+ },
+ {
+  "sku": "220",
+  "mlb": "MLB8246425324",
+  "bling_id": 16755454101,
+  "codigo": "220",
+  "nome": "Resistencia Lorenzetti Ultra 3T 4600W 127V",
+  "preco": 65.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 33.02,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246425324"
+  ]
+ },
+ {
+  "sku": "223",
+  "mlb": "MLB8246375692",
+  "bling_id": 16755454103,
+  "codigo": "223",
+  "nome": "Resistencia Lorenzetti Ultra 3T 4600W 220V",
+  "preco": 65.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 33.02,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246375692"
+  ]
+ },
+ {
+  "sku": "42071",
+  "mlb": "MLB8246401182",
+  "bling_id": 16755454106,
+  "codigo": "42071",
+  "nome": "Resistencia Lorenzetti Ultra 3T 5500W 127V",
+  "preco": 65.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 33.02,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246401182"
+  ]
+ },
+ {
+  "sku": "42072",
+  "mlb": "MLB8246401812",
+  "bling_id": 16755454110,
+  "codigo": "42072",
+  "nome": "Resistencia Lorenzetti Ultra 3T 5500W 220V",
+  "preco": 65.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 33.02,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246401812"
+  ]
+ },
+ {
+  "sku": "226",
+  "mlb": "MLB8246427780",
+  "bling_id": 16755454116,
+  "codigo": "226",
+  "nome": "Resistencia Lorenzetti Ultra 4T 3065-F 5500W 127V",
+  "preco": 105.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.35,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB8246427780"
+  ]
+ },
+ {
+  "sku": "239",
+  "mlb": "MLB5784822287",
+  "bling_id": 16755454120,
+  "codigo": "239",
+  "nome": "Resistencia Lorenzetti Ultra 4T 6800W 220V",
+  "preco": 105.99,
+  "gtin": "",
+  "est": 50,
+  "custo": 49.35,
+  "ncm": "8516.80.10",
+  "cest": "12.002.00",
+  "origem": 0,
+  "vinc": [
+   "MLB5784822287"
+  ]
+ }
+]
