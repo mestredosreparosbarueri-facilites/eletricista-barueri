@@ -273,7 +273,7 @@
 "qtd_lote": 9.0,
 "un_nf": "UN",
 "fator_emb": 1,
-"regra": "ultima_nf",
+"regra": "lote_maior (ultima foi compra avulsa de 1)",
 "fp_custo": [],
 "fp_nome": [],
 "fp_id": [],
@@ -339,6 +339,30 @@
 "data": "2026-12-03",
 "forn": "BARUERI ATACADISTA",
 "q": 9.0,
+"un": "UN",
+"custo_un_nf": 18.6
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 3.0,
+"un": "UN",
+"custo_un_nf": 18.6
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 18.6
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
 "un": "UN",
 "custo_un_nf": 18.6
 }
@@ -571,6 +595,14 @@
 "q": 10.0,
 "un": "UN",
 "custo_un_nf": 11.4
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 15.0,
+"un": "UN",
+"custo_un_nf": 13.9
 },
 {
 "nf": "1077743",
@@ -1994,8 +2026,8 @@
 "desc": "MACARICO WEST ACEND AUTO-6019",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 16.9,
-"fonte_nf": "1042462",
-"fonte_data": "2026-08-28",
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
 "qtd_lote": 1.0,
 "un_nf": "PC",
 "fator_emb": 1,
@@ -2015,6 +2047,14 @@
 {
 "nf": "1042462",
 "data": "2026-08-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 16.9
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "PC",
@@ -2699,9 +2739,9 @@
 "ean": "7899926001344",
 "desc": "LIMPADOR PINGO MAG.FLOT 500ML",
 "forn": "BARUERI ATACADISTA",
-"custo_oficial": 11.9,
-"fonte_nf": "1072761",
-"fonte_data": "2026-12-09",
+"custo_oficial": 13.99,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
 "qtd_lote": 1.0,
 "un_nf": "UN",
 "fator_emb": 1,
@@ -2757,6 +2797,14 @@
 "q": 1.0,
 "un": "UN",
 "custo_un_nf": 11.9
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 13.99
 }
 ],
 "alertas": []
@@ -11511,6 +11559,22 @@
 "custo_un_nf": 6.99
 },
 {
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 8.25
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 8.25
+},
+{
 "nf": "1078034",
 "data": "2026-12-30",
 "forn": "BARUERI ATACADISTA",
@@ -11585,7 +11649,7 @@
 "qtd_lote": 1.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "ultima_nf",
+"regra": "Steck: NF Martins (regra Paulo 12/12)",
 "fp_custo": [],
 "fp_nome": [],
 "fp_id": [],
@@ -11597,9 +11661,19 @@
 "q": 1.0,
 "un": "CD",
 "custo_un_nf": 8.31
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 12.0,
+"un": "PC",
+"custo_un_nf": 9.6
 }
 ],
-"alertas": []
+"alertas": [
+"ignorada compra avulsa 1077250 a 9.60"
+]
 },
 "7893401194699": {
 "ean": "7893401194699",
@@ -11911,6 +11985,22 @@
 "custo_un_nf": 5.89
 },
 {
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 8.25
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 8.25
+},
+{
 "nf": "1078034",
 "data": "2026-12-30",
 "forn": "BARUERI ATACADISTA",
@@ -11946,6 +12036,54 @@
 "q": 5.0,
 "un": "CD",
 "custo_un_nf": 19.91
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 30.5
 },
 {
 "nf": "1077743",
@@ -12970,6 +13108,144 @@
 "q": 1.0,
 "un": "BD",
 "custo_un_nf": 63.9
+}
+],
+"alertas": []
+},
+"7895500761130": {
+"ean": "7895500761130",
+"desc": "VENTILADOR ARNO TFORC 40CM 2X1 127V",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 229.0,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 229.0
+}
+],
+"alertas": []
+},
+"6941556246464": {
+"ean": "6941556246464",
+"desc": "ESMER EMTOP 41/2 750W 220V",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 199.9,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 199.9
+}
+],
+"alertas": []
+},
+"7898472250275": {
+"ean": "7898472250275",
+"desc": "COLA INST.TEKBOND-793 100G",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 28.9,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 28.9
+},
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 28.9
+}
+],
+"alertas": []
+},
+"7897659635843": {
+"ean": "7897659635843",
+"desc": "SQUEEZE BODY STITCH PET 1000ML",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 17.6,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 17.6
+}
+],
+"alertas": []
+},
+"7891638017262": {
+"ean": "7891638017262",
+"desc": "PEDRA RETANGULAR STARFER OXI/ALUM 8",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 5.5,
+"fonte_nf": "1077250",
+"fonte_data": "2026-12-28",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077250",
+"data": "2026-12-28",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 5.5
 }
 ],
 "alertas": []
