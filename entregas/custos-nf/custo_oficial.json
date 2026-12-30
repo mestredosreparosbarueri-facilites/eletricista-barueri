@@ -130,15 +130,9 @@
 "un_nf": "RL",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-9.9
-],
-"fp_nome": [
-"Fita crepe Adelbras 710 48mm x 50m"
-],
-"fp_id": [
-"6af5ca69e2bc32c8a235df7e"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1028582",
@@ -280,15 +274,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-18.6
-],
-"fp_nome": [
-"Alicate de corte emtop"
-],
-"fp_id": [
-"6ac2b36617f50a7d04ab0ad3"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1028582",
@@ -533,22 +521,16 @@
 "ean": "7891040364183",
 "desc": "FITA DUP.FACE TRANSP 3M VHB 12X 5M",
 "forn": "BARUERI ATACADISTA",
-"custo_oficial": 11.4,
-"fonte_nf": "1071177",
-"fonte_data": "2026-12-03",
+"custo_oficial": 13.9,
+"fonte_nf": "1078096",
+"fonte_data": "2026-12-30",
 "qtd_lote": 10.0,
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-13.9
-],
-"fp_nome": [
-"Fita dupla face 3m vhb rolo 12m"
-],
-"fp_id": [
-"6ac2b479614b2dd47995c744"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -589,6 +571,30 @@
 "q": 10.0,
 "un": "UN",
 "custo_un_nf": 11.4
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 10.0,
+"un": "UN",
+"custo_un_nf": 13.9
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 10.0,
+"un": "UN",
+"custo_un_nf": 13.9
+},
+{
+"nf": "1078096",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 10.0,
+"un": "UN",
+"custo_un_nf": 13.9
 }
 ],
 "alertas": []
@@ -740,15 +746,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-7.99
-],
-"fp_nome": [
-"Disjuntor monopolar Elitek ED31 32A curva C 3kA"
-],
-"fp_id": [
-"6ac2a0c4f7045d7ed5cc7c87"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -788,15 +788,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-22
-],
-"fp_nome": [
-"Disjuntor bipolar Elitek ED32 32A curva C 3kA"
-],
-"fp_id": [
-"6ac29f50d0352ade05af674a"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -854,15 +848,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-7.99
-],
-"fp_nome": [
-"Disjuntor monopolar Elitek ED31 25A curva C 3kA"
-],
-"fp_id": [
-"6ac2a07333a7a7fca1160308"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -926,15 +914,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-22
-],
-"fp_nome": [
-"Disjuntor bipolar Elitek ED32 10A curva C 3kA"
-],
-"fp_id": [
-"6ac29f112dc1d75ba587f4c9"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -966,15 +948,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-22
-],
-"fp_nome": [
-"Disjuntor bipolar Elitek ED32 25A curva C 3kA"
-],
-"fp_id": [
-"6ac29f763d6cdb06f0222fb4"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1048,15 +1024,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-22
-],
-"fp_nome": [
-"Disjuntor bipolar Elitek ED32 40A curva C 3kA"
-],
-"fp_id": [
-"6ac29f954003ebf74957b5e8"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1088,15 +1058,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-7.99
-],
-"fp_nome": [
-"Disjuntor monopolar Elitek ED31 10A curva C 3kA"
-],
-"fp_id": [
-"6ac2a09a64483ae2becd33df"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1136,15 +1100,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-7.99
-],
-"fp_nome": [
-"Disjuntor monopolar Elitek ED31 40A curva C 3kA"
-],
-"fp_id": [
-"6ac2a042af047038de573a6b"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1176,15 +1134,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-22
-],
-"fp_nome": [
-"Disjuntor bipolar Elitek ED32 16A curva C 3kA"
-],
-"fp_id": [
-"6ac29fb4fc4c046e7928bf45"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1208,15 +1160,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "lote_maior (ultima foi compra avulsa de 1)",
-"fp_custo": [
-4.824
-],
-"fp_nome": [
-"Conjunto Radial Ouro branco 1 interruptor simples"
-],
-"fp_id": [
-"6af608c032ca25d37a009305"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1476,15 +1422,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-9.6
-],
-"fp_nome": [
-"Conjunto Radial Ouro branco 2 tomadas distantes 10A"
-],
-"fp_id": [
-"6b04a1fd01665bf5f1c4eb87"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -1634,15 +1574,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.805
-],
-"fp_nome": [
-"Módulo Radial branco 1 tomada 20A vermelha"
-],
-"fp_id": [
-"6af608c266b15b708ce10bde"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1040274",
@@ -2443,7 +2377,7 @@
 "qtd_lote": 25.0,
 "un_nf": "UN",
 "fator_emb": 1,
-"regra": "ultima_nf",
+"regra": "lote_maior (ultima foi compra avulsa de 2)",
 "fp_custo": [],
 "fp_nome": [],
 "fp_id": [],
@@ -2485,6 +2419,22 @@
 "data": "2026-12-10",
 "forn": "BARUERI ATACADISTA",
 "q": 25.0,
+"un": "UN",
+"custo_un_nf": 11.4
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 11.0,
+"un": "UN",
+"custo_un_nf": 11.4
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
 "un": "UN",
 "custo_un_nf": 11.4
 }
@@ -2569,10 +2519,10 @@
 "ean": "7899269593100",
 "desc": "LUM.LED PLAY SOB.QD.24W 6.5K BCA",
 "forn": "BARUERI ATACADISTA",
-"custo_oficial": 22.0,
-"fonte_nf": "1040274",
-"fonte_data": "2026-08-21",
-"qtd_lote": 1.0,
+"custo_oficial": 24.3,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 11.0,
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
@@ -2595,6 +2545,14 @@
 "q": 1.0,
 "un": "UN",
 "custo_un_nf": 22.0
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 11.0,
+"un": "UN",
+"custo_un_nf": 24.3
 }
 ],
 "alertas": []
@@ -3118,15 +3076,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.65
-],
-"fp_nome": [
-"Tomada sistema X sobrepor 10A Radial"
-],
-"fp_id": [
-"6a9719e1654c20ecb048dae5"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1042462",
@@ -4298,15 +4250,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-5.2
-],
-"fp_nome": [
-"CONJ RADIAL OURO BCA 1TOMADA 10 A"
-],
-"fp_id": [
-"6ace705b5e619126f0a51aa2"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1044188",
@@ -4558,15 +4504,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-39.9
-],
-"fp_nome": [
-"Alicate amperímetro foxlux "
-],
-"fp_id": [
-"6ac2b38b130024754ea2ebde"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1048629",
@@ -4746,8 +4686,8 @@
 "desc": "MULTIUSO COOPERALCOO FRESCOR 500ML",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 13.5,
-"fonte_nf": "1048629",
-"fonte_data": "2026-09-18",
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
 "qtd_lote": 1.0,
 "un_nf": "UN",
 "fator_emb": 1,
@@ -4759,6 +4699,14 @@
 {
 "nf": "1048629",
 "data": "2026-09-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 13.5
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "UN",
@@ -5078,15 +5026,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.77
-],
-"fp_nome": [
-"Placa Radial Ouro branca 4x4 cega"
-],
-"fp_id": [
-"6af608c0df352ec777b76b11"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1049854",
@@ -5218,15 +5160,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.1
-],
-"fp_nome": [
-"Suporte para 6 módulos Radial 4x4"
-],
-"fp_id": [
-"6af608bf4587a7120527c85e"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1049854",
@@ -5732,15 +5668,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-5.6
-],
-"fp_nome": [
-"Chave Torx T20 100mm EDA 8JN"
-],
-"fp_id": [
-"6b001856460366de389edc13"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1049854",
@@ -6160,15 +6090,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-2.8
-],
-"fp_nome": [
-"Estilete ranger"
-],
-"fp_id": [
-"6ac2b30dc3258454091844a0"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1049854",
@@ -6400,9 +6324,9 @@
 "desc": "ALIC CORTE LAT.PVC 6 EDA LJ/PR-8VN",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 10.4,
-"fonte_nf": "1055379",
-"fonte_data": "2026-10-13",
-"qtd_lote": 5.0,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 14.0,
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
@@ -6415,6 +6339,14 @@
 "data": "2026-10-13",
 "forn": "BARUERI ATACADISTA",
 "q": 5.0,
+"un": "PC",
+"custo_un_nf": 10.4
+},
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 14.0,
 "un": "PC",
 "custo_un_nf": 10.4
 }
@@ -6750,15 +6682,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.69
-],
-"fp_nome": [
-"Módulo Radial branco 1 tomada 2P+T 10A"
-],
-"fp_id": [
-"6b04a1fd2e52f2a286fee99f"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1060392",
@@ -6860,21 +6786,15 @@
 "desc": "SACO P/ENTULHO RAF.NOVO ECOSAK C/05",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 9.3,
-"fonte_nf": "1073269",
-"fonte_data": "2026-12-10",
-"qtd_lote": 4.0,
+"fonte_nf": "1068822",
+"fonte_data": "2026-11-26",
+"qtd_lote": 9.0,
 "un_nf": "PT",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-9.3
-],
-"fp_nome": [
-"Saco para entulho ráfia Ecosak pacote com 5"
-],
-"fp_id": [
-"6af5ca6867129a4af56078f2"
-],
+"regra": "lote_maior (ultima foi compra avulsa de 1)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1060671",
@@ -6931,6 +6851,14 @@
 "q": 4.0,
 "un": "PT",
 "custo_un_nf": 9.3
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PT",
+"custo_un_nf": 9.3
 }
 ],
 "alertas": []
@@ -6946,15 +6874,9 @@
 "un_nf": "LT",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-21.9
-],
-"fp_nome": [
-"Thinner Natrielli 8800 900ml"
-],
-"fp_id": [
-"6af5ca6905fa7e1a97aae243"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061536",
@@ -6978,15 +6900,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-8.4
-],
-"fp_nome": [
-"Estopa para limpeza Cotlin 400g"
-],
-"fp_id": [
-"6af616597d9dc37bb2fe91ba"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061536",
@@ -7018,15 +6934,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-59.9
-],
-"fp_nome": [
-"Fechadura Stam estreita 50mm 501/33"
-],
-"fp_id": [
-"6af5ca69335c95e945081279"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7050,15 +6960,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-9.95
-],
-"fp_nome": [
-"Spot LED embutir quadrado branco Blumenau 8W 6500K"
-],
-"fp_id": [
-"6af5ca6a48e081ce6bbd1963"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7090,15 +6994,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-9.95
-],
-"fp_nome": [
-"Spot LED embutir quadrado branco Blumenau 8W 3000K"
-],
-"fp_id": [
-"6af5ca6a9428b89a6cd5bdc1"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7182,15 +7080,9 @@
 "un_nf": "JG",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-129.0
-],
-"fp_nome": [
-"Trava quádrupla Pado dupla 11000"
-],
-"fp_id": [
-"6af5ca6b1c1d478dab63ea91"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7240,15 +7132,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-8.6
-],
-"fp_nome": [
-"Visor para porta Starfer cromado"
-],
-"fp_id": [
-"6af5ca6d95456f5a58b3f34a"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7266,27 +7152,29 @@
 "desc": "PROT SURTO LUKMA DPS-12KA II 275V",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 25.5,
-"fonte_nf": "1061986",
-"fonte_data": "2026-11-04",
-"qtd_lote": 1.0,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 2.0,
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-25.5
-],
-"fp_nome": [
-"Protetor de surto DPS Lukma 12kA classe II 275V"
-],
-"fp_id": [
-"6af5ca6ee7edd86a890d0daf"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
 "data": "2026-11-04",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
+"un": "UN",
+"custo_un_nf": 25.5
+},
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
 "un": "UN",
 "custo_un_nf": 25.5
 }
@@ -7304,15 +7192,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-28.9
-],
-"fp_nome": [
-"Protetor de surto DPS Lukma 15kA classe II 275V"
-],
-"fp_id": [
-"6af5ca6efc07174f431cdc26"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7336,15 +7218,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-55.9
-],
-"fp_nome": [
-"Assento sanitário Metasul Thema"
-],
-"fp_id": [
-"6af5ca6e2038e7d0077c5fa5"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7368,15 +7244,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-11.9
-],
-"fp_nome": [
-"Pote Band Mix Dog 1,5L"
-],
-"fp_id": [
-"6af5ca6f90162a2a382168a4"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7400,15 +7270,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-165.0
-],
-"fp_nome": [
-"Escada de alumínio Agata 5 degraus"
-],
-"fp_id": [
-"6af5ca6feef282aa85de9cfd"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7484,15 +7348,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-20.2
-],
-"fp_nome": [
-"Maçaneta alavanca Stam cromada blister 33"
-],
-"fp_id": [
-"6af5ca7025df4eb48962d66b"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7516,15 +7374,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-16.2
-],
-"fp_nome": [
-"Tapete Bem-vindo antiderrapante 43x73cm"
-],
-"fp_id": [
-"6af5ca7048151418900104c5"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1061986",
@@ -7590,15 +7442,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-3.7
-],
-"fp_nome": [
-"Adaptador SDS-Plus Starfer 1/2"
-],
-"fp_id": [
-"6af608ba30feca132f1d2497"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7616,21 +7462,15 @@
 "desc": "SIFAO COPO LUCONI SANF.UNV.ANEL PVC",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 11.2,
-"fonte_nf": "1072761",
-"fonte_data": "2026-12-09",
+"fonte_nf": "1074495",
+"fonte_data": "2026-12-15",
 "qtd_lote": 1.0,
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-8.9
-],
-"fp_nome": [
-"Sifão copo Luconi sanfonado universal com anel PVC"
-],
-"fp_id": [
-"6af608bac2dba7bdc7c8112e"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7659,6 +7499,38 @@
 {
 "nf": "1072761",
 "data": "2026-12-09",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 11.2
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 11.2
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 11.2
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 11.2
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "PC",
@@ -7680,15 +7552,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-13.9
-],
-"fp_nome": [
-"Sifão sanfonado Krona duplo PVC"
-],
-"fp_id": [
-"6af608bbc63d5ea018bdaf18"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7780,15 +7646,9 @@
 "un_nf": "JG",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-23.5
-],
-"fp_nome": [
-"Jogo chave fenda/Philips EDA 6 peças 7PZ"
-],
-"fp_id": [
-"6af608bb38742813088035c0"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7812,15 +7672,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-29.0
-],
-"fp_nome": [
-"Jogo chave fenda/Philips EDA 6 peças 8QP"
-],
-"fp_id": [
-"6af608bc412ba1ffd15158d4"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7852,15 +7706,9 @@
 "un_nf": "CE",
 "fator_emb": 100,
 "regra": "ultima_nf",
-"fp_custo": [
-0.092
-],
-"fp_nome": [
-"Parafuso New Fix chipboard flange 5,0x40mm"
-],
-"fp_id": [
-"6af608bccf0a74cb5801c6bd"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7886,15 +7734,9 @@
 "un_nf": "CE",
 "fator_emb": 100,
 "regra": "ultima_nf",
-"fp_custo": [
-0.053
-],
-"fp_nome": [
-"Parafuso New Fix chipboard flange 4,0x35mm"
-],
-"fp_id": [
-"6af608bcac5c4806bc913a4b"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7946,15 +7788,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-12.3
-],
-"fp_nome": [
-"Jogo broca EDA widia 8 peças 3-10mm"
-],
-"fp_id": [
-"6af608bd0f6c0257fa5919e5"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -7986,15 +7822,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-99.9
-],
-"fp_nome": [
-"Massa acrílica Universo 25kg"
-],
-"fp_id": [
-"6af608bd819f4aac91c6d216"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8012,21 +7842,15 @@
 "desc": "CHAVE TESTE FENDA 140MM STARF",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 2.2,
-"fonte_nf": "1064948",
-"fonte_data": "2026-11-12",
+"fonte_nf": "1077128",
+"fonte_data": "2026-12-23",
 "qtd_lote": 5.0,
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-2.2
-],
-"fp_nome": [
-"Chave teste fenda 140mm Starfer"
-],
-"fp_id": [
-"6af608bef5f4d40cf2895b55"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8039,6 +7863,14 @@
 {
 "nf": "1064948",
 "data": "2026-11-12",
+"forn": "BARUERI ATACADISTA",
+"q": 5.0,
+"un": "UN",
+"custo_un_nf": 2.2
+},
+{
+"nf": "1077128",
+"data": "2026-12-23",
 "forn": "BARUERI ATACADISTA",
 "q": 5.0,
 "un": "UN",
@@ -8058,15 +7890,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-17.365
-],
-"fp_nome": [
-"Antena digital interna PIX com ímã cabo 1,8m"
-],
-"fp_id": [
-"6af608bea5a9c2cc4742597f"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8090,15 +7916,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-10.0
-],
-"fp_nome": [
-"Nível resina Western 30cm HT-12"
-],
-"fp_id": [
-"6af608be62f143d4319143a9"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8200,15 +8020,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.1
-],
-"fp_nome": [
-"Chave teste digital Sparta 12-220V"
-],
-"fp_id": [
-"6af608bf47a2e3d0b7cb91bc"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8232,15 +8046,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.88
-],
-"fp_nome": [
-"Placa Radial preto fosco 4x4 6 módulos"
-],
-"fp_id": [
-"6af608c01b5f5e1c3c8224da"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8264,15 +8072,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.77
-],
-"fp_nome": [
-"Placa Radial Ouro branca 4x4 6 módulos"
-],
-"fp_id": [
-"6af608c0b4e6ac4da5578b0f"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8304,15 +8106,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.77
-],
-"fp_nome": [
-"Placa Radial Ouro branca 4x4 4 módulos"
-],
-"fp_id": [
-"6af608c173320fb038b06570"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8352,15 +8148,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-2.53
-],
-"fp_nome": [
-"Placa Radial Ouro branca 4x2 cega"
-],
-"fp_id": [
-"6af608c17db58ebd300cdc7e"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8498,15 +8288,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-1.512
-],
-"fp_nome": [
-"Módulo Radial branco com furo"
-],
-"fp_id": [
-"6af608c21c6437a18d817a62"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1064948",
@@ -8943,15 +8727,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-16.9
-],
-"fp_nome": [
-"Chave lavatório e pia multifuncional 8 em 1 Starfer"
-],
-"fp_id": [
-"6b001855cfc1cfaf9cf96a3c"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -8991,15 +8769,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.4
-],
-"fp_nome": [
-"Chave Torx T25 x 100mm EDA 8JO"
-],
-"fp_id": [
-"6b001855b81cccef91e9d707"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -9039,15 +8811,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-10.6
-],
-"fp_nome": [
-"Chave de fenda isolada Sata 1/8x6"
-],
-"fp_id": [
-"6b0018566cd760206b7c302a"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -9071,15 +8837,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-7.9
-],
-"fp_nome": [
-"Chave Phillips Sata nº1 3/16x4 ST61373"
-],
-"fp_id": [
-"6b001856a2cb94cf3e62733d"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -9127,15 +8887,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-16.9
-],
-"fp_nome": [
-"Chave de fenda isolada Sata 1/4x6 1000V"
-],
-"fp_id": [
-"6b001856ad25b24058bb32ad"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -9159,15 +8913,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.8
-],
-"fp_nome": [
-"Chave de fenda Sata 3/16x5 ST61340"
-],
-"fp_id": [
-"6b0018579f9ee47037196ca9"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067141",
@@ -9251,15 +8999,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-3.8
-],
-"fp_nome": [
-"Cola instantânea Unipega Bond 20g"
-],
-"fp_id": [
-"6b073b04cf5e34648619c561"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1068621",
@@ -9283,15 +9025,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-11.3
-],
-"fp_nome": [
-"Placa 4x4 2 postos Sleek branca com suporte"
-],
-"fp_id": [
-"6b073b05d308991a5f365fb2"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1068621",
@@ -9499,8 +9235,8 @@
 "desc": "LAVA LOUCAS BARBAREX NEUTRO.5LT",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 19.9,
-"fonte_nf": "1068621",
-"fonte_data": "2026-11-25",
+"fonte_nf": "1074495",
+"fonte_data": "2026-12-15",
 "qtd_lote": 1.0,
 "un_nf": "UN",
 "fator_emb": 1,
@@ -9512,6 +9248,14 @@
 {
 "nf": "1068621",
 "data": "2026-11-25",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 19.9
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "UN",
@@ -9843,15 +9587,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "Steck: NF Martins (regra Paulo 12/12)",
-"fp_custo": [
-23.28
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 6A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5522"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -9913,15 +9651,9 @@
 "un_nf": "CE",
 "fator_emb": 100,
 "regra": "ultima_nf",
-"fp_custo": [
-0.263
-],
-"fp_nome": [
-"Parafuso Sextavado 1/4 x 2 UNC Rosca Inteira Zincado Newfix"
-],
-"fp_id": [
-"6b1b0877a914891ed933f4e6"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1073269",
@@ -9947,15 +9679,9 @@
 "un_nf": "CE",
 "fator_emb": 100,
 "regra": "ultima_nf",
-"fp_custo": [
-0.28
-],
-"fp_nome": [
-"Parafuso Sextavado 1/4 x 2.1/2 UNC Rosca Inteira Zincado Newfix"
-],
-"fp_id": [
-"6b1b08779c0d11b527bd245b"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1073269",
@@ -10007,15 +9733,9 @@
 "un_nf": "CE",
 "fator_emb": 100,
 "regra": "ultima_nf",
-"fp_custo": [
-0.0723
-],
-"fp_nome": [
-"Parafuso Drywall 3,5x45 Ponta Broca Fosfatizado Jomarca"
-],
-"fp_id": [
-"6b1b08755bfb93769bea7cd0"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1073269",
@@ -10067,15 +9787,9 @@
 "un_nf": "KG",
 "fator_emb": 200,
 "regra": "ultima_nf",
-"fp_custo": [
-0.061
-],
-"fp_nome": [
-"Prego Com Cabeça 18x27 Polido Newfix"
-],
-"fp_id": [
-"6b1b08785388cc703fc6fa7b"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1073269",
@@ -10179,15 +9893,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-9.9
-],
-"fp_nome": [
-"Aplicador de Silicone Durax 9 Polegadas Aço Carbono Preto"
-],
-"fp_id": [
-"6b1b0119e468f228e0b8973f"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1073269",
@@ -10689,8 +10397,8 @@
 "desc": "GESSO COLAJUNTALIDER 05KG",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 23.5,
-"fonte_nf": "1073386",
-"fonte_data": "2026-12-10",
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
 "qtd_lote": 1.0,
 "un_nf": "PT",
 "fator_emb": 1,
@@ -10702,6 +10410,22 @@
 {
 "nf": "1073386",
 "data": "2026-12-10",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PT",
+"custo_un_nf": 23.5
+},
+{
+"nf": "1075655",
+"data": "2026-12-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PT",
+"custo_un_nf": 23.5
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "PT",
@@ -10721,15 +10445,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-4.63
-],
-"fp_nome": [
-"Placa espelho 4x4 Radial Pollar para 3+3 módulos (sem módulos)"
-],
-"fp_id": [
-"6b04a1fdf1ff17817835d706"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10752,16 +10470,10 @@
 "qtd_lote": 2.0,
 "un_nf": "UN",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-8.155
-],
-"fp_nome": [
-"Conjunto Radial Ouro branco 1 interruptor paralelo"
-],
-"fp_id": [
-"6b04a1fd41bfa5eae43ee7d8"
-],
+"regra": "lote_maior (ultima foi compra avulsa de 1)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10770,6 +10482,22 @@
 "q": 2.0,
 "un": "UN",
 "custo_un_nf": 8.155
+},
+{
+"nf": "1075655",
+"data": "2026-12-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 8.16
+},
+{
+"nf": "1075655",
+"data": "2026-12-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 8.16
 }
 ],
 "alertas": []
@@ -10785,15 +10513,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.85
-],
-"fp_nome": [
-"CONJ RADIAL OURO BCA 1TOMADA 20A"
-],
-"fp_id": [
-"6ace6dd149d75e7dbe41f79e"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10817,15 +10539,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "lote_maior (ultima foi compra avulsa de 2)",
-"fp_custo": [
-5.1
-],
-"fp_nome": [
-"Spot LED Black+Decker redondo 3W 3000K"
-],
-"fp_id": [
-"6b04a1fefd457c33155dc405"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10857,15 +10573,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-5.1
-],
-"fp_nome": [
-"Spot LED Black+Decker redondo 3W 6500K"
-],
-"fp_id": [
-"6b04a1fe57a840dbe1624597"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10889,15 +10599,9 @@
 "un_nf": "RL",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-5.2
-],
-"fp_nome": [
-"Fita crepe Adelbras 710 24mm x 50m"
-],
-"fp_id": [
-"6b04a1fe361ae4d309fe8aa8"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10929,15 +10633,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.8
-],
-"fp_nome": [
-"Spot LED Black+Decker quadrado 5W 3000K"
-],
-"fp_id": [
-"6b04a1ff35bd3f3e06e99169"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -10969,15 +10667,9 @@
 "un_nf": "PC",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-5.69
-],
-"fp_nome": [
-"Spot LED Black+Decker quadrado 5W 6500K"
-],
-"fp_id": [
-"6b04a1ffbcbe502ef39b3015"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -11001,15 +10693,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.45
-],
-"fp_nome": [
-"Spot LED embutir quadrado branco Blumenau 6W 6500K"
-],
-"fp_id": [
-"6b04a1ff63be5a575b1dd3eb"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -11033,15 +10719,9 @@
 "un_nf": "UN",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-10.1
-],
-"fp_nome": [
-"Talhadeira SDS Plus MTX"
-],
-"fp_id": [
-"6b04a200a4fa9d46d20a1d85"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "1067509",
@@ -11257,8 +10937,8 @@
 "desc": "ROLO ESPUMA TIGRE POLIE.AM 09CM1341",
 "forn": "BARUERI ATACADISTA",
 "custo_oficial": 4.99,
-"fonte_nf": "1068822",
-"fonte_data": "2026-11-26",
+"fonte_nf": "1078034",
+"fonte_data": "2026-12-30",
 "qtd_lote": 1.0,
 "un_nf": "PC",
 "fator_emb": 1,
@@ -11278,6 +10958,14 @@
 {
 "nf": "1068822",
 "data": "2026-11-26",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 4.99
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
 "forn": "BARUERI ATACADISTA",
 "q": 1.0,
 "un": "PC",
@@ -11581,15 +11269,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "lote_maior (ultima foi compra avulsa de 1)",
-"fp_custo": [
-30.5
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 32A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0d76560ca89bc941c29525"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -11623,16 +11305,10 @@
 "qtd_lote": 5.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "lote_maior (ultima foi compra avulsa de 2)",
-"fp_custo": [
-34.2
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 50A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0d76560ca89bc941c29526"
-],
+"regra": "Steck: NF Martins (regra Paulo 12/12)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -11649,11 +11325,51 @@
 "q": 2.0,
 "un": "PC",
 "custo_un_nf": 34.2
+},
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 37.8
+},
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 37.8
+},
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 37.8
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 34.0
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 34.0
 }
 ],
 "alertas": [
-"avulsa 1069679 em 2026-11-30 a 34.20 x lote 5832529 a 19.47",
-"CONFERIR: notas com custo de 19.47 a 34.20"
+"ignorada compra avulsa 1077743 a 34.00",
+"CONFERIR: notas com custo de 19.47 a 37.80"
 ]
 },
 "7893401194743": {
@@ -11667,15 +11383,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "lote_maior (ultima foi compra avulsa de 1)",
-"fp_custo": [
-19.47
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 40A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5526"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -11762,15 +11472,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.99
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 16A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a551d"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11793,16 +11497,10 @@
 "qtd_lote": 5.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-6.99
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 20A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a551e"
-],
+"regra": "lote_maior (ultima foi compra avulsa de 2)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11811,9 +11509,19 @@
 "q": 5.0,
 "un": "CD",
 "custo_un_nf": 6.99
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "PC",
+"custo_un_nf": 8.25
 }
 ],
-"alertas": []
+"alertas": [
+"avulsa 1078034 em 2026-12-30 a 8.25 x lote 3055276 a 6.99"
+]
 },
 "7893401194606": {
 "ean": "7893401194606",
@@ -11826,15 +11534,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.99
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 25A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a551f"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11858,15 +11560,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-6.99
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 32A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5520"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11890,15 +11586,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-8.31
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 40A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5521"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11922,15 +11612,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-24.06
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 10A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5523"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11954,15 +11638,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-34.74
-],
-"fp_nome": [
-"Disjuntor Tripolar Steck 50A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5528"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -11986,15 +11664,9 @@
 "un_nf": "CD",
 "fator_emb": 1,
 "regra": "ultima_nf",
-"fp_custo": [
-44.46
-],
-"fp_nome": [
-"Disjuntor Tripolar Steck 63A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5529"
-],
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "3055276",
@@ -12225,16 +11897,10 @@
 "qtd_lote": 5.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-5.89
-],
-"fp_nome": [
-"Disjuntor Monopolar Steck 10A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a551c"
-],
+"regra": "lote_maior (ultima foi compra avulsa de 2)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -12243,9 +11909,20 @@
 "q": 5.0,
 "un": "CD",
 "custo_un_nf": 5.89
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "PC",
+"custo_un_nf": 8.25
 }
 ],
-"alertas": []
+"alertas": [
+"avulsa 1078034 em 2026-12-30 a 8.25 x lote 5832529 a 5.89",
+"CONFERIR: notas com custo de 5.89 a 8.25"
+]
 },
 "7893401194712": {
 "ean": "7893401194712",
@@ -12257,16 +11934,10 @@
 "qtd_lote": 5.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-19.91
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 16A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5524"
-],
+"regra": "Steck: NF Martins (regra Paulo 12/12)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -12275,9 +11946,36 @@
 "q": 5.0,
 "un": "CD",
 "custo_un_nf": 19.91
+},
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 30.5
+},
+{
+"nf": "1078096",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 3.0,
+"un": "PC",
+"custo_un_nf": 30.5
 }
 ],
-"alertas": []
+"alertas": [
+"ignorada compra avulsa 1078096 a 30.50",
+"CONFERIR: notas com custo de 19.91 a 30.50"
+]
 },
 "7893401194767": {
 "ean": "7893401194767",
@@ -12289,16 +11987,10 @@
 "qtd_lote": 5.0,
 "un_nf": "CD",
 "fator_emb": 1,
-"regra": "ultima_nf",
-"fp_custo": [
-19.9
-],
-"fp_nome": [
-"Disjuntor Bipolar Steck 63A Curva C 3kA Trilho DIN"
-],
-"fp_id": [
-"6b0e0f14e93a4c1bd13a5527"
-],
+"regra": "Steck: NF Martins (regra Paulo 12/12)",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
 "historico": [
 {
 "nf": "5832529",
@@ -12307,6 +11999,977 @@
 "q": 5.0,
 "un": "CD",
 "custo_un_nf": 19.9
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1075393",
+"data": "2026-12-17",
+"forn": "BARUERI ATACADISTA",
+"q": 6.0,
+"un": "PC",
+"custo_un_nf": 50.8
+},
+{
+"nf": "1075393",
+"data": "2026-12-17",
+"forn": "BARUERI ATACADISTA",
+"q": 3.0,
+"un": "PC",
+"custo_un_nf": 50.8
+}
+],
+"alertas": [
+"ignorada compra avulsa 1075393 a 50.80",
+"CONFERIR: notas com custo de 19.90 a 50.80"
+]
+},
+"7896587020080": {
+"ean": "7896587020080",
+"desc": "VERNIZ TINGIDOR EUCATEX IMBUIA3.6GL",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 99.9,
+"fonte_nf": "1074495",
+"fonte_data": "2026-12-15",
+"qtd_lote": 1.0,
+"un_nf": "GL",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "GL",
+"custo_un_nf": 99.9
+}
+],
+"alertas": []
+},
+"7896495000013": {
+"ean": "7896495000013",
+"desc": "FERRA CUPIM 400ML",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 20.0,
+"fonte_nf": "1074495",
+"fonte_data": "2026-12-15",
+"qtd_lote": 5.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 5.0,
+"un": "UN",
+"custo_un_nf": 20.0
+}
+],
+"alertas": []
+},
+"7898641157992": {
+"ean": "7898641157992",
+"desc": "DISJUNTOR ELITEK 1P 20A 3KA",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 6.7,
+"fonte_nf": "1077128",
+"fonte_data": "2026-12-23",
+"qtd_lote": 8.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 6.7
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 6.7
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 6.7
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 6.7
+},
+{
+"nf": "1077128",
+"data": "2026-12-23",
+"forn": "BARUERI ATACADISTA",
+"q": 8.0,
+"un": "UN",
+"custo_un_nf": 6.7
+}
+],
+"alertas": []
+},
+"7893401194729": {
+"ean": "7893401194729",
+"desc": "DISJUNTOR STECK DIN.2P 20A C 3KA",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 30.5,
+"fonte_nf": "1078096",
+"fonte_data": "2026-12-30",
+"qtd_lote": 2.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 34.0
+},
+{
+"nf": "1075655",
+"data": "2026-12-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 34.0
+},
+{
+"nf": "1078096",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "PC",
+"custo_un_nf": 30.5
+}
+],
+"alertas": []
+},
+"7898550251644": {
+"ean": "7898550251644",
+"desc": "SIFAO SANF.BLUKIT DUPL.TANQ/PIA PVC",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 14.5,
+"fonte_nf": "1074495",
+"fonte_data": "2026-12-15",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 14.5
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 14.5
+},
+{
+"nf": "1074495",
+"data": "2026-12-15",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 14.5
+}
+],
+"alertas": []
+},
+"7895500762632": {
+"ean": "7895500762632",
+"desc": "VENTILADOR MESA ARNO XTR7 40CM 127V",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 272.0,
+"fonte_nf": "1078096",
+"fonte_data": "2026-12-30",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 272.0
+},
+{
+"nf": "1078096",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 272.0
+}
+],
+"alertas": []
+},
+"7899612795090": {
+"ean": "7899612795090",
+"desc": "CHAVE TESTE SPARTA 130MM",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 1.85,
+"fonte_nf": "1078034",
+"fonte_data": "2026-12-30",
+"qtd_lote": 2.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1078034",
+"data": "2026-12-30",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "UN",
+"custo_un_nf": 1.85
+}
+],
+"alertas": []
+},
+"7896451879035": {
+"ean": "7896451879035",
+"desc": "DUCHA L C L.SHOWER ELETR 7500W/220V",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 133.7,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 133.7
+}
+],
+"alertas": []
+},
+"7891395038227": {
+"ean": "7891395038227",
+"desc": "KIT P/PINTURA TIGRE 1541 B.PAREDES",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 22.5,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 22.5
+}
+],
+"alertas": []
+},
+"7898930468143": {
+"ean": "7898930468143",
+"desc": "SABONETEIRA P.S.FUME MAXXIMO -MX114",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 5.99,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 5.99
+}
+],
+"alertas": []
+},
+"7896013800606": {
+"ean": "7896013800606",
+"desc": "SACO P/LIXO BOM RL.REF. 50L C/20-37",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 11.2,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "RL",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "RL",
+"custo_un_nf": 11.2
+}
+],
+"alertas": []
+},
+"7896771051036": {
+"ean": "7896771051036",
+"desc": "SACO P/LIXO BOBINA PRETO 50L C/10",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 7.4,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "PT",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PT",
+"custo_un_nf": 7.4
+}
+],
+"alertas": []
+},
+"7891242457829": {
+"ean": "7891242457829",
+"desc": "LIMPADOR UAU REQUINTE 1LT",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 7.5,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 7.5
+}
+],
+"alertas": []
+},
+"7897744505174": {
+"ean": "7897744505174",
+"desc": "LIMPADOR CONC.COALA ORQ.NEGRA 120ML",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 9.9,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 9.9
+}
+],
+"alertas": []
+},
+"7898908100815": {
+"ean": "7898908100815",
+"desc": "SABONETE LIQ.PREM.ECO B.LAVAN.1LT",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 11.9,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 11.9
+}
+],
+"alertas": []
+},
+"7898942316890": {
+"ean": "7898942316890",
+"desc": "ALCOOL DURATTO LIMPEZA NEUTRO 1L",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 6.9,
+"fonte_nf": "1077743",
+"fonte_data": "2026-12-29",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1077743",
+"data": "2026-12-29",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 6.9
+}
+],
+"alertas": []
+},
+"BARUERI ATACADISTA:16948": {
+"ean": "",
+"desc": "CANALETA ALUMBRA DP.FACE BCA 20X2MT",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 5.29,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 25.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 25.0,
+"un": "UN",
+"custo_un_nf": 5.29
+}
+],
+"alertas": []
+},
+"7898641160602": {
+"ean": "7898641160602",
+"desc": "BARRAMENTO ELITEK TERRA 08TERM VDE",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 17.1,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 17.1
+}
+],
+"alertas": []
+},
+"7898641160589": {
+"ean": "7898641160589",
+"desc": "BARRAMENTO ELITEK NEUTRO 08TERM AZL",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 17.1,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 2.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "UN",
+"custo_un_nf": 17.1
+}
+],
+"alertas": []
+},
+"7893401001249": {
+"ean": "7893401001249",
+"desc": "BARRAMENTO STECK.TRIF 04P 80A DIN",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 43.6,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 43.6
+}
+],
+"alertas": []
+},
+"7908032600720": {
+"ean": "7908032600720",
+"desc": "SUP DISJ.DIN TRIL.AIED LISO.20CM AL",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 4.2,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 3.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 3.0,
+"un": "PC",
+"custo_un_nf": 4.2
+}
+],
+"alertas": []
+},
+"7899608223798": {
+"ean": "7899608223798",
+"desc": "PROT SURTO LUKMA DPS-40KA II 275V",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 51.3,
+"fonte_nf": "1074054",
+"fonte_data": "2026-12-14",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074054",
+"data": "2026-12-14",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 51.3
+}
+],
+"alertas": []
+},
+"7897070244839": {
+"ean": "7897070244839",
+"desc": "CAIXINHA LUZ PVC CERGE 4X2 AMA-7070",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 1.072,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 10.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 10.0,
+"un": "UN",
+"custo_un_nf": 1.072
+}
+],
+"alertas": []
+},
+"7897613524022": {
+"ean": "7897613524022",
+"desc": "DESEMP. ACO LISA COMPEL",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 9.8,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 9.8
+}
+],
+"alertas": []
+},
+"7898374500881": {
+"ean": "7898374500881",
+"desc": "CACAMBA P/TINTA ZUMPLAST PRETA 06LT",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 12.4,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 12.4
+}
+],
+"alertas": []
+},
+"7891040246618": {
+"ean": "7891040246618",
+"desc": "MASCARA RESP.3M DOBR.C/ VAL P2-9822",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 6.0,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 10.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 10.0,
+"un": "PC",
+"custo_un_nf": 6.0
+}
+],
+"alertas": []
+},
+"7898390940456": {
+"ean": "7898390940456",
+"desc": "OCULOS PROT.KALIP.LEOPARDO INCOLOR",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 4.2,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 4.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 4.0,
+"un": "PC",
+"custo_un_nf": 4.2
+}
+],
+"alertas": []
+},
+"7892190073048": {
+"ean": "7892190073048",
+"desc": "CORDAO C/INTER MEIO FIO PTO.1.20MT",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 15.67,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 15.67
+}
+],
+"alertas": []
+},
+"7899674044013": {
+"ean": "7899674044013",
+"desc": "ESPUMA EXPANSIVA CHEMIC 500ML/280G",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 13.9,
+"fonte_nf": "1075393",
+"fonte_data": "2026-12-17",
+"qtd_lote": 1.0,
+"un_nf": "UN",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 13.9
+},
+{
+"nf": "1075393",
+"data": "2026-12-17",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "UN",
+"custo_un_nf": 13.9
+}
+],
+"alertas": []
+},
+"7891638043025": {
+"ean": "7891638043025",
+"desc": "ESPATULA STARFER CABO EMBORRACH.10",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 7.4,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 1.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "PC",
+"custo_un_nf": 7.4
+}
+],
+"alertas": []
+},
+"7897613503072": {
+"ean": "7897613503072",
+"desc": "TRINCHA COMPEL MULTUSO.3",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 7.8,
+"fonte_nf": "1074931",
+"fonte_data": "2026-12-16",
+"qtd_lote": 2.0,
+"un_nf": "PC",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1074931",
+"data": "2026-12-16",
+"forn": "BARUERI ATACADISTA",
+"q": 2.0,
+"un": "PC",
+"custo_un_nf": 7.8
+}
+],
+"alertas": []
+},
+"7891696030012": {
+"ean": "7891696030012",
+"desc": "MASSA CORRIDA UNIVERSO PVA 25KG",
+"forn": "BARUERI ATACADISTA",
+"custo_oficial": 63.9,
+"fonte_nf": "1075655",
+"fonte_data": "2026-12-18",
+"qtd_lote": 1.0,
+"un_nf": "BD",
+"fator_emb": 1,
+"regra": "ultima_nf",
+"fp_custo": [],
+"fp_nome": [],
+"fp_id": [],
+"historico": [
+{
+"nf": "1075655",
+"data": "2026-12-18",
+"forn": "BARUERI ATACADISTA",
+"q": 1.0,
+"un": "BD",
+"custo_un_nf": 63.9
 }
 ],
 "alertas": []
