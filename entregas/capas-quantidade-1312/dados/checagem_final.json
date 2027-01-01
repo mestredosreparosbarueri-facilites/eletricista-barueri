@@ -1,0 +1,931 @@
+{
+ "MLB5626022577": {
+  "capa": {
+   "arquivo": "MLB5626022577.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 211,
+   "borda_min": 255,
+   "ocupacao_area_pct": 83,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626022577_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 165,
+   "regiao_mudou": [
+    436,
+    234,
+    787,
+    570
+   ],
+   "regiao_pct": 8.2
+  }
+ },
+ "MLB5626022551": {
+  "capa": {
+   "arquivo": "MLB5626022551.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 175,
+   "borda_min": 255,
+   "ocupacao_area_pct": 53,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626022551_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 155,
+   "regiao_mudou": [
+    496,
+    214,
+    707,
+    569
+   ],
+   "regiao_pct": 5.2
+  }
+ },
+ "MLB8069935732": {
+  "capa": {
+   "arquivo": "MLB8069935732.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 252,
+   "borda_min": 255,
+   "ocupacao_area_pct": 68,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8069935732_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 168,
+   "regiao_mudou": [
+    465,
+    221,
+    746,
+    570
+   ],
+   "regiao_pct": 6.8
+  }
+ },
+ "MLB5626052633": {
+  "capa": {
+   "arquivo": "MLB5626052633.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 200,
+   "borda_min": 255,
+   "ocupacao_area_pct": 70,
+   "lado_maior_pct": 92
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5626052633.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 131,
+   "regiao_mudou": [
+    297,
+    216,
+    903,
+    734
+   ],
+   "regiao_pct": 21.8
+  }
+ },
+ "MLB5549753293": {
+  "capa": {
+   "arquivo": "MLB5549753293.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 101,
+   "borda_min": 255,
+   "ocupacao_area_pct": 61,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5549753293_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 174,
+   "regiao_mudou": [
+    368,
+    214,
+    835,
+    569
+   ],
+   "regiao_pct": 11.5
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5549753293.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 112,
+   "regiao_mudou": [
+    250,
+    215,
+    950,
+    733
+   ],
+   "regiao_pct": 25.2
+  }
+ },
+ "MLB5601408633": {
+  "capa": {
+   "arquivo": "MLB5601408633.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 91,
+   "borda_min": 255,
+   "ocupacao_area_pct": 79,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5601408633_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 164,
+   "regiao_mudou": [
+    445,
+    235,
+    757,
+    570
+   ],
+   "regiao_pct": 7.3
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5601408633.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 95,
+   "regiao_mudou": [
+    381,
+    239,
+    843,
+    721
+   ],
+   "regiao_pct": 15.5
+  }
+ },
+ "MLB5626021823": {
+  "capa": {
+   "arquivo": "MLB5626021823.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 103,
+   "borda_min": 255,
+   "ocupacao_area_pct": 79,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626021823_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 125,
+   "regiao_mudou": [
+    341,
+    214,
+    841,
+    569
+   ],
+   "regiao_pct": 12.3
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5626021823.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 113,
+   "regiao_mudou": [
+    251,
+    218,
+    949,
+    734
+   ],
+   "regiao_pct": 25.0
+  }
+ },
+ "MLB8069907944": {
+  "capa": {
+   "arquivo": "MLB8069907944.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 67,
+   "borda_min": 255,
+   "ocupacao_area_pct": 56,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8069907944_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 138,
+   "regiao_mudou": [
+    40,
+    214,
+    887,
+    986
+   ],
+   "regiao_pct": 45.4
+  }
+ },
+ "MLB5626023511": {
+  "capa": {
+   "arquivo": "MLB5626023511.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 88,
+   "borda_min": 255,
+   "ocupacao_area_pct": 76,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626023511_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 125,
+   "regiao_mudou": [
+    450,
+    235,
+    750,
+    570
+   ],
+   "regiao_pct": 7.0
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5626023511.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 100,
+   "regiao_mudou": [
+    365,
+    221,
+    837,
+    732
+   ],
+   "regiao_pct": 16.7
+  }
+ },
+ "MLB5626051863": {
+  "capa": {
+   "arquivo": "MLB5626051863.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 86,
+   "borda_min": 255,
+   "ocupacao_area_pct": 64,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626051863_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 150,
+   "regiao_mudou": [
+    378,
+    234,
+    819,
+    569
+   ],
+   "regiao_pct": 10.3
+  }
+ },
+ "MLB5626078323": {
+  "capa": {
+   "arquivo": "MLB5626078323.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 149,
+   "borda_min": 255,
+   "ocupacao_area_pct": 57,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB5626078323_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 162,
+   "regiao_mudou": [
+    352,
+    214,
+    851,
+    569
+   ],
+   "regiao_pct": 12.3
+  },
+  "quantas": {
+   "arquivo": "nova_MLB5626078323.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 129,
+   "regiao_mudou": [
+    251,
+    216,
+    949,
+    734
+   ],
+   "regiao_pct": 25.1
+  }
+ },
+ "MLB8139536922": {
+  "capa": {
+   "arquivo": "MLB8139536922.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 106,
+   "borda_min": 255,
+   "ocupacao_area_pct": 79,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139536922_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 178,
+   "regiao_mudou": [
+    471,
+    214,
+    729,
+    481
+   ],
+   "regiao_pct": 4.8
+  },
+  "oquevem": {
+   "arquivo": "MLB8139536922_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 131,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139536922_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139524088": {
+  "capa": {
+   "arquivo": "MLB8139524088.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 124,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139524088_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 174,
+   "regiao_mudou": [
+    454,
+    221,
+    746,
+    480
+   ],
+   "regiao_pct": 5.3
+  },
+  "oquevem": {
+   "arquivo": "MLB8139524088_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 132,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139524088_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139523984": {
+  "capa": {
+   "arquivo": "MLB8139523984.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 105,
+   "borda_min": 255,
+   "ocupacao_area_pct": 79,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139523984_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 178,
+   "regiao_mudou": [
+    482,
+    236,
+    719,
+    490
+   ],
+   "regiao_pct": 4.2
+  },
+  "oquevem": {
+   "arquivo": "MLB8139523984_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 131,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139523984_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139523962": {
+  "capa": {
+   "arquivo": "MLB8139523962.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 88,
+   "borda_min": 255,
+   "ocupacao_area_pct": 81,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139523962_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 177,
+   "regiao_mudou": [
+    468,
+    236,
+    732,
+    490
+   ],
+   "regiao_pct": 4.7
+  },
+  "oquevem": {
+   "arquivo": "MLB8139523962_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 131,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139523962_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139511476": {
+  "capa": {
+   "arquivo": "MLB8139511476.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 181,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139511476_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 181,
+   "regiao_mudou": [
+    471,
+    214,
+    722,
+    490
+   ],
+   "regiao_pct": 4.8
+  },
+  "oquevem": {
+   "arquivo": "MLB8139511476_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 138,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139511476_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139511446": {
+  "capa": {
+   "arquivo": "MLB8139511446.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 116,
+   "borda_min": 255,
+   "ocupacao_area_pct": 79,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139511446_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 179,
+   "regiao_mudou": [
+    482,
+    235,
+    721,
+    490
+   ],
+   "regiao_pct": 4.2
+  },
+  "oquevem": {
+   "arquivo": "MLB8139511446_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 136,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139511446_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139511408": {
+  "capa": {
+   "arquivo": "MLB8139511408.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 169,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139511408_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 182,
+   "regiao_mudou": [
+    478,
+    221,
+    738,
+    480
+   ],
+   "regiao_pct": 4.7
+  },
+  "oquevem": {
+   "arquivo": "MLB8139511408_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 134,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139511408_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139511330": {
+  "capa": {
+   "arquivo": "MLB8139511330.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 168,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139511330_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 183,
+   "regiao_mudou": [
+    462,
+    221,
+    738,
+    480
+   ],
+   "regiao_pct": 5.0
+  },
+  "oquevem": {
+   "arquivo": "MLB8139511330_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 134,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139511330_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139499208": {
+  "capa": {
+   "arquivo": "MLB8139499208.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 141,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139499208_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 183,
+   "regiao_mudou": [
+    443,
+    229,
+    732,
+    499
+   ],
+   "regiao_pct": 5.4
+  },
+  "oquevem": {
+   "arquivo": "MLB8139499208_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 136,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139499208_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139499166": {
+  "capa": {
+   "arquivo": "MLB8139499166.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 97,
+   "borda_min": 255,
+   "ocupacao_area_pct": 81,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139499166_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 178,
+   "regiao_mudou": [
+    468,
+    235,
+    732,
+    490
+   ],
+   "regiao_pct": 4.7
+  },
+  "oquevem": {
+   "arquivo": "MLB8139499166_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 135,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139499166_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139499080": {
+  "capa": {
+   "arquivo": "MLB8139499080.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 87,
+   "borda_min": 255,
+   "ocupacao_area_pct": 81,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139499080_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 177,
+   "regiao_mudou": [
+    451,
+    229,
+    726,
+    499
+   ],
+   "regiao_pct": 5.2
+  },
+  "oquevem": {
+   "arquivo": "MLB8139499080_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 131,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139499080_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ },
+ "MLB8139499030": {
+  "capa": {
+   "arquivo": "MLB8139499030.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 124,
+   "borda_min": 255,
+   "ocupacao_area_pct": 80,
+   "lado_maior_pct": 92
+  },
+  "tire": {
+   "arquivo": "MLB8139499030_duvidas.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 176,
+   "regiao_mudou": [
+    445,
+    214,
+    737,
+    489
+   ],
+   "regiao_pct": 5.6
+  },
+  "oquevem": {
+   "arquivo": "MLB8139499030_2.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 132,
+   "regiao_mudou": [
+    620,
+    320,
+    870,
+    561
+   ],
+   "regiao_pct": 4.2
+  },
+  "caixinha": {
+   "arquivo": "MLB8139499030_4.jpg",
+   "px": "1200x1200",
+   "fmt": "JPEG",
+   "kb": 114,
+   "regiao_mudou": [
+    265,
+    240,
+    934,
+    800
+   ],
+   "regiao_pct": 26.0
+  }
+ }
+}

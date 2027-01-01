@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adman": {
+      "type": "http",
+      "url": "https://mcp.ad-man.io/v1/mcp"
+    }
+  }
+}

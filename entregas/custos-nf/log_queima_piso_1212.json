@@ -1,0 +1,312 @@
+[
+ {
+  "acao": "Natal queima",
+  "id": "MLB5551044635",
+  "sku": "MDR031",
+  "preco_base": 23.69,
+  "deal_price": 21.77,
+  "lucro_unit": -0.3,
+  "custo": 10.0,
+  "estoque_ml": 1009,
+  "desfazer": "DELETE /seller-promotions/items/MLB5551044635?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 21.77
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8027075766",
+  "sku": "MDR9057",
+  "preco_base": 16.58,
+  "deal_price": 14.84,
+  "lucro_unit": -0.63,
+  "custo": 6.8,
+  "estoque_ml": 5,
+  "desfazer": "DELETE /seller-promotions/items/MLB8027075766?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 14.84
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB5588839477",
+  "sku": "MDR9060",
+  "preco_base": 17.87,
+  "deal_price": 14.84,
+  "lucro_unit": -0.78,
+  "custo": 6.95,
+  "estoque_ml": 2,
+  "desfazer": "DELETE /seller-promotions/items/MLB5588839477?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 14.84
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8042085946",
+  "sku": "MDR9072",
+  "preco_base": 16.86,
+  "deal_price": 14.84,
+  "lucro_unit": -0.86,
+  "custo": 6.8,
+  "estoque_ml": 10,
+  "desfazer": "DELETE /seller-promotions/items/MLB8042085946?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 14.84
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8129320742",
+  "sku": "MDR016",
+  "preco_base": 117.19,
+  "deal_price": 108.74,
+  "lucro_unit": -1.32,
+  "custo": 76.4,
+  "estoque_ml": 1,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320742?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 108.74
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB7790791300",
+  "sku": "MDR074",
+  "preco_base": 21.97,
+  "deal_price": 17.53,
+  "lucro_unit": -1.34,
+  "custo": 9.42,
+  "estoque_ml": 4,
+  "desfazer": "DELETE /seller-promotions/items/MLB7790791300?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 17.53
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8135363614",
+  "sku": "MDR005",
+  "preco_base": 43.09,
+  "deal_price": 35.54,
+  "lucro_unit": -1.54,
+  "custo": 22.0,
+  "estoque_ml": 1000,
+  "desfazer": "DELETE /seller-promotions/items/MLB8135363614?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 35.54
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8139055478",
+  "sku": "KIT-P3-1112",
+  "preco_base": 74.99,
+  "deal_price": 71.24,
+  "lucro_unit": -1.66,
+  "custo": 46.46,
+  "estoque_ml": 20,
+  "desfazer": "DELETE /seller-promotions/items/MLB8139055478?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 71.24
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB5612059965",
+  "sku": "MDR027",
+  "preco_base": 23.65,
+  "deal_price": 18.79,
+  "lucro_unit": -1.92,
+  "custo": 11.2,
+  "estoque_ml": 500,
+  "desfazer": "DELETE /seller-promotions/items/MLB5612059965?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 400,
+  "erro": "{\"message\":\"Errors: ERROR_CREDIBILITY_DISCOUNTED_PRICE - The discounted price is not credible.\",\"error\":\"bad_request\",\"status\":400,\"cause\":[{\"error_code\":\"ERROR_CREDIBILITY_DISCOUNTED_PRICE\",\"error_message\":\"The discounted price is not credible.\"}]}",
+  "nova_tentativa": {
+   "natal_no_momento": {
+    "max_discounted_price": 18.79,
+    "suggested_discounted_price": 18.79,
+    "min_discounted_price": 4.73
+   },
+   "resultado": [
+    18.79,
+    -1.92
+   ],
+   "natal_depois": {
+    "status": "candidate",
+    "price": 0
+   }
+  },
+  "reconferido": {
+   "status": "pending",
+   "price": 18.79
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB5438244247",
+  "sku": "Eda8UN",
+  "preco_base": 25.82,
+  "deal_price": 21.64,
+  "lucro_unit": -2.23,
+  "custo": 12.8,
+  "estoque_ml": 112,
+  "desfazer": "DELETE /seller-promotions/items/MLB5438244247?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 21.64
+  },
+  "ok": true
+ },
+ {
+  "acao": "Natal queima",
+  "id": "MLB8027075780",
+  "sku": "MDR9011",
+  "preco_base": 46.58,
+  "deal_price": 21.46,
+  "lucro_unit": -18.78,
+  "custo": 29.0,
+  "estoque_ml": 6,
+  "desfazer": "DELETE /seller-promotions/items/MLB8027075780?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 21.46
+  },
+  "ok": true
+ },
+ {
+  "acao": "preço empate",
+  "id": "MLB5551685541",
+  "sku": "MDR019",
+  "antes": 14.53,
+  "novo": 13.67,
+  "lucro_novo": 0.0,
+  "margem_nova": 0.1,
+  "custo": 4.95,
+  "desfazer": "PUT /items/MLB5551685541 price=14.53",
+  "http": 200,
+  "preco_conferido": 13.67,
+  "ok": true
+ },
+ {
+  "acao": "preço empate",
+  "id": "MLB8042086116",
+  "sku": "MDR9076",
+  "antes": 16.45,
+  "novo": 15.1,
+  "lucro_novo": 0.01,
+  "margem_nova": 0.1,
+  "custo": 6.45,
+  "desfazer": "PUT /items/MLB8042086116 price=16.45",
+  "http": 200,
+  "preco_conferido": 15.1,
+  "ok": true
+ },
+ {
+  "acao": "preço empate",
+  "id": "MLB7985509070",
+  "sku": "MDR030",
+  "antes": 13.04,
+  "novo": 12.51,
+  "lucro_novo": 0.21,
+  "margem_nova": 5.7,
+  "custo": 3.7,
+  "desfazer": "PUT /items/MLB7985509070 price=13.04",
+  "http": 200,
+  "preco_conferido": 12.51,
+  "ok": true
+ },
+ {
+  "acao": "preço empate",
+  "id": "MLB5378326649",
+  "sku": "MDR082",
+  "antes": 13.46,
+  "novo": 12.51,
+  "lucro_novo": 1.07,
+  "margem_nova": 33.4,
+  "custo": 3.2,
+  "desfazer": "PUT /items/MLB5378326649 price=13.46",
+  "http": 200,
+  "preco_conferido": 12.51,
+  "ok": true
+ },
+ {
+  "acao": "piso 12,51",
+  "id": "MLB5653126003",
+  "sku": "CHSALDAO-PH3A",
+  "antes": 12.99,
+  "novo": 12.51,
+  "lucro_novo": 1.24,
+  "margem_nova": 41.7,
+  "custo": 2.97,
+  "desfazer": "PUT /items/MLB5653126003 price=12.99",
+  "http": 200,
+  "preco_conferido": 12.51,
+  "ok": true
+ },
+ {
+  "acao": "piso 12,51",
+  "id": "MLB8100355296",
+  "sku": "CHSALDAO-FE3",
+  "antes": 12.99,
+  "novo": 12.51,
+  "lucro_novo": 1.24,
+  "margem_nova": 41.7,
+  "custo": 2.97,
+  "desfazer": "PUT /items/MLB8100355296 price=12.99",
+  "http": 200,
+  "preco_conferido": 12.51,
+  "ok": true
+ },
+ {
+  "acao": "Natal piso 12,51",
+  "id": "MLB5611819887",
+  "sku": "MDR9079",
+  "preco_base": 18.11,
+  "deal_antes": 12.99,
+  "deal_price": 12.51,
+  "lucro_unit": 0.47,
+  "custo": 3.8,
+  "http_del": 200,
+  "tentativas": [
+   [
+    12.51,
+    201,
+    ""
+   ]
+  ],
+  "natal_depois": {
+   "status": "pending",
+   "price": 12.51
+  },
+  "ok": true
+ }
+]

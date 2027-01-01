@@ -1,0 +1,130 @@
+{
+ "_fonte": "skill marketing:brand-review executada em 12/12/2026 sobre o texto das 8 imagens do piloto; aguarda aprovação do Paulo",
+ "MLB8102798902": {
+  "Quantas peças vêm no kit?": [
+   "Quantas peças vêm?",
+   "100 buchas e 100 parafusos."
+  ],
+  "Qual a medida do parafuso?": [
+   "Qual a medida do parafuso?",
+   "4,0 mm de diâmetro por 35 mm de comprimento."
+  ],
+  "A bucha serve para gesso ou drywall?": [
+   "A bucha serve para gesso ou drywall?",
+   "Não. É bucha de expansão. Para drywall, use bucha própria."
+  ]
+ },
+ "MLB7790791294": {
+  "É recarregável?": [
+   "É recarregável?",
+   "Não. É alcalina, de uso único."
+  ]
+ },
+ "_fonte_lote": "skill marketing:brand-review executada em 12/12/2026 sobre os 380 pares do lote (115 únicos); modelo aprovado pelo Paulo; subida aguarda o sim final",
+ "_global": [
+  {
+   "p": "corte no forro",
+   "r": "^\\d+ x \\d+ mm\\.$",
+   "novo": null,
+   "motivo": "medida de corte sem fonte (ficha não tem); aguarda a caixa"
+  },
+  {
+   "r": "bivolt \\(100-240 V\\)",
+   "novo": "Sim, é bivolt (127/220 V).",
+   "motivo": "ficha diz VOLTAGE=127/220V"
+  },
+  {
+   "r": "quantidade (do kit )?que você escolher",
+   "novo": null,
+   "motivo": "resposta evasiva"
+  },
+  {
+   "r": "DN 38, 40, 48 e 50",
+   "novo": null,
+   "motivo": "diâmetros sem fonte; aguarda a caixa"
+  },
+  {
+   "r": "^100 buchas, 100 parafusos e 1 jogo de chaves com 3 peças\\.$",
+   "novo": "100 buchas, 100 parafusos e 1 jogo de chaves.",
+   "motivo": "nº de chaves sem fonte"
+  },
+  {
+   "p": "3M original",
+   "novo": null,
+   "motivo": "'original' e medidas sem fonte"
+  },
+  {
+   "r": "conforme a embalagem|embalagem indica",
+   "novo": null,
+   "motivo": "cita embalagem não conferida"
+  },
+  {
+   "r": ", conforme a etiqueta( da caixa)? (Newfix|Jomarca)",
+   "sub": "",
+   "motivo": "referência à etiqueta tirada; medida/rosca estão no título"
+  },
+  {
+   "p": "^Serve em trilho DIN\\?$",
+   "r": "^Sim\\.$",
+   "novo": "Sim, a montagem é em trilho DIN.",
+   "motivo": "padronizar com os outros disjuntores (título diz Trilho Din)"
+  }
+ ],
+ "MLB5685297311": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 20 pregos."
+  ]
+ },
+ "MLB5685333793": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 50 pregos."
+  ]
+ },
+ "MLB5685308027": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 100 pregos."
+  ]
+ },
+ "MLB5685308049": {
+  "Vende por peso?": [
+   "Vende por peso?",
+   "Não. É vendido por quantidade: este anúncio vem com 200 pregos."
+  ]
+ },
+ "_fonte_1312b": "13/12: marketing:brand-review nos 2 pares inéditos (prego: número da ficha UNITS_PER_PACK; kit H2: mesmo caso do H1)",
+ "MLB8102751578": {
+  "Quantas peças vêm no kit?": [
+   "Quantas peças vêm?",
+   "50 buchas e 50 parafusos."
+  ],
+  "A bucha serve para gesso ou drywall?": [
+   "A bucha serve para gesso ou drywall?",
+   "Não. É bucha de expansão. Para drywall, use bucha própria."
+  ],
+  "Qual a medida do parafuso?": [
+   "Qual a medida do parafuso?",
+   "4,0 mm de diâmetro por 35 mm de comprimento."
+  ]
+ },
+ "MLB5654944921": {
+  "A bucha serve para gesso ou drywall?": [
+   "A bucha serve para gesso ou drywall?",
+   "Não. É bucha de expansão. Para drywall, use bucha própria."
+  ],
+  "Qual a medida do parafuso?": [
+   "Qual a medida do parafuso?",
+   "4,0 mm de diâmetro por 35 mm de comprimento."
+  ]
+ },
+ "MLB5688134881": {
+  "A fita é 3M original?": [
+   "Qual é a fita?",
+   "Fita dupla face 3M VHB transparente, 12 mm x 5 m."
+  ]
+ },
+ "_fonte_1312c": "13/12: marketing:brand-review com fonte nova (fotos publicadas dos kits H1/H2, NF 1064948 e 1071177, ficha UNITS_PER_PACK)",
+ "_fonte_1312d": "13/12: Paulo confirmou \"a embalagem está 1000v\" (alicates Emtop); a regra que segurava \"isolado para até 1000 V\" saiu"
+}

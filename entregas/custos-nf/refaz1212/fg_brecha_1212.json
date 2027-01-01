@@ -1,0 +1,432 @@
+{
+ "MLB7790910310": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 4.82,
+   "lucro": -2.37,
+   "lucro_raw": -2.3696000000000006,
+   "margem_merc": -49.2
+  },
+  "motivo": []
+ },
+ "MLB7796737748": {
+  "preco": 18.76,
+  "preco_vencedor": 18.77,
+  "conta": {
+   "preco": 18.76,
+   "frete_gratis": true,
+   "tarifa": 2.16,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.75,
+   "etiqueta": 0.65,
+   "mercadoria": 6.45,
+   "lucro": -5.1,
+   "lucro_raw": -5.100399999999999,
+   "margem_merc": -79.1
+  },
+  "motivo": []
+ },
+ "MLB5378326649": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 3.2,
+   "lucro": -0.75,
+   "lucro_raw": -0.7496000000000005,
+   "margem_merc": -23.4
+  },
+  "motivo": []
+ },
+ "MLB7985509644": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.28,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 6.5,
+   "lucro": -4.15,
+   "lucro_raw": -4.149600000000001,
+   "margem_merc": -63.8
+  },
+  "motivo": []
+ },
+ "MLB7985509578": {
+  "preco": 12.7,
+  "preco_vencedor": 12.71,
+  "conta": {
+   "preco": 12.7,
+   "frete_gratis": true,
+   "tarifa": 1.52,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.51,
+   "etiqueta": 0.65,
+   "mercadoria": 6.1,
+   "lucro": -9.03,
+   "lucro_raw": -9.027999999999999,
+   "margem_merc": -148.0
+  },
+  "motivo": []
+ },
+ "MLB7985509070": {
+  "preco": 19.89,
+  "preco_vencedor": 19.9,
+  "conta": {
+   "preco": 19.89,
+   "frete_gratis": true,
+   "tarifa": 2.39,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.8,
+   "etiqueta": 0.65,
+   "mercadoria": 3.7,
+   "lucro": -1.5,
+   "lucro_raw": -1.4956,
+   "margem_merc": -40.4
+  },
+  "motivo": []
+ },
+ "MLB5551685541": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 4.95,
+   "lucro": -3.4,
+   "lucro_raw": -3.399600000000001,
+   "margem_merc": -68.7
+  },
+  "motivo": []
+ },
+ "MLB5551082723": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.28,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 2.2,
+   "lucro": 0.15,
+   "lucro_raw": 0.1503999999999981,
+   "margem_merc": 6.8
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ },
+ "MLB8027088716": {
+  "preco": 19.87,
+  "preco_vencedor": 19.88,
+  "conta": {
+   "preco": 19.87,
+   "frete_gratis": true,
+   "tarifa": 2.38,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.79,
+   "etiqueta": 0.65,
+   "mercadoria": 5.6,
+   "lucro": -2.5,
+   "lucro_raw": -2.504799999999997,
+   "margem_merc": -44.7
+  },
+  "motivo": []
+ },
+ "MLB8027088630": {
+  "preco": 23.89,
+  "preco_vencedor": 23.9,
+  "conta": {
+   "preco": 23.89,
+   "frete_gratis": true,
+   "tarifa": 2.87,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.96,
+   "etiqueta": 0.65,
+   "mercadoria": 6.4,
+   "lucro": 0.06,
+   "lucro_raw": 0.06439999999999912,
+   "margem_merc": 1.0
+  },
+  "motivo": []
+ },
+ "MLB8027075766": {
+  "preco": 19.2,
+  "preco_vencedor": 19.21,
+  "conta": {
+   "preco": 19.2,
+   "frete_gratis": true,
+   "tarifa": 2.3,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.77,
+   "etiqueta": 0.65,
+   "mercadoria": 6.8,
+   "lucro": -4.27,
+   "lucro_raw": -4.268000000000001,
+   "margem_merc": -62.8
+  },
+  "motivo": []
+ },
+ "MLB5588827761": {
+  "preco": 21.98,
+  "preco_vencedor": 21.99,
+  "conta": {
+   "preco": 21.98,
+   "frete_gratis": true,
+   "tarifa": 2.64,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.88,
+   "etiqueta": 0.65,
+   "mercadoria": 2.2,
+   "lucro": 2.66,
+   "lucro_raw": 2.6608,
+   "margem_merc": 120.9
+  },
+  "motivo": []
+ },
+ "MLB5588839477": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.28,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 6.95,
+   "lucro": -4.6,
+   "lucro_raw": -4.599600000000002,
+   "margem_merc": -66.2
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ },
+ "MLB8042086116": {
+  "preco": 22.73,
+  "preco_vencedor": 22.74,
+  "conta": {
+   "preco": 22.73,
+   "frete_gratis": true,
+   "tarifa": 2.61,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.91,
+   "etiqueta": 0.65,
+   "mercadoria": 6.45,
+   "lucro": -0.84,
+   "lucro_raw": -0.8391999999999991,
+   "margem_merc": -13.0
+  },
+  "motivo": []
+ },
+ "MLB8042096046": {
+  "preco": 21.59,
+  "preco_vencedor": 21.6,
+  "conta": {
+   "preco": 21.59,
+   "frete_gratis": true,
+   "tarifa": 2.48,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.86,
+   "etiqueta": 0.65,
+   "mercadoria": 5.1,
+   "lucro": -1.35,
+   "lucro_raw": -1.3535999999999997,
+   "margem_merc": -26.5
+  },
+  "motivo": []
+ },
+ "MLB8042085946": {
+  "preco": 15.2,
+  "preco_vencedor": 15.21,
+  "conta": {
+   "preco": 15.2,
+   "frete_gratis": true,
+   "tarifa": 1.75,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.61,
+   "etiqueta": 0.65,
+   "mercadoria": 6.8,
+   "lucro": -8.46,
+   "lucro_raw": -8.458,
+   "margem_merc": -124.4
+  },
+  "motivo": []
+ },
+ "MLB8042085610": {
+  "preco": 11.99,
+  "preco_vencedor": 12,
+  "conta": {
+   "preco": 11.99,
+   "frete_gratis": true,
+   "tarifa": 7.43,
+   "pct_tarifa": 12.0,
+   "tarifa_fixa": 5.99,
+   "frete": 12.95,
+   "imposto": 0.48,
+   "etiqueta": 0.65,
+   "mercadoria": 4.69,
+   "lucro": -14.21,
+   "lucro_raw": -14.209599999999998,
+   "margem_merc": -303.0
+  },
+  "motivo": []
+ },
+ "MLB5611819887": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 3.8,
+   "lucro": -1.35,
+   "lucro_raw": -1.3496000000000001,
+   "margem_merc": -35.5
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ },
+ "MLB5652764131": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 6.99,
+   "lucro": -5.44,
+   "lucro_raw": -5.4396,
+   "margem_merc": -77.8
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ },
+ "MLB8129320764": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 13.85,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 6.99,
+   "lucro": -5.44,
+   "lucro_raw": -5.4396,
+   "margem_merc": -77.8
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ },
+ "MLB5679175475": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 4.82,
+   "lucro": -2.37,
+   "lucro_raw": -2.3696000000000006,
+   "margem_merc": -49.2
+  },
+  "motivo": []
+ },
+ "MLB5679175369": {
+  "preco": 18.99,
+  "preco_vencedor": 19,
+  "conta": {
+   "preco": 18.99,
+   "frete_gratis": true,
+   "tarifa": 2.18,
+   "pct_tarifa": 11.5,
+   "tarifa_fixa": 0,
+   "frete": 12.95,
+   "imposto": 0.76,
+   "etiqueta": 0.65,
+   "mercadoria": 5.89,
+   "lucro": -3.44,
+   "lucro_raw": -3.4396,
+   "margem_merc": -58.4
+  },
+  "motivo": [
+   "no_improvement_price"
+  ]
+ }
+}

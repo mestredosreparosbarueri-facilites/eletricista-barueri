@@ -1,0 +1,680 @@
+{
+ "casados": [
+  {
+   "fp_id": "6af69ea92759f527ed80a381",
+   "fp_nome": "Detector de tensão Sparta prata",
+   "fp_custo": 6.1,
+   "qtd": 6.0,
+   "nf_desc": "CHAVE TESTE DIGITAL SPARTA 12A220V",
+   "custo_nf": 6.1,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af69ea92759f527ed80a380",
+   "fp_nome": "Detector de tensão Sparta 1308555 luminoso preto",
+   "fp_custo": 6.1,
+   "qtd": 2.0,
+   "nf_desc": "CHAVE TESTE DIGITAL SPARTA 12A220V",
+   "custo_nf": 6.1,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af608c4c674fe02c82487aa",
+   "fp_nome": "Módulo Radial branco interruptor paralelo",
+   "fp_custo": 8.062,
+   "qtd": 1.0,
+   "nf_desc": "MODULO RAD.BRANCA 1INT.PARALELO",
+   "custo_nf": 8.06,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af608c37bf10f801c2dce97",
+   "fp_nome": "Interruptor simples Sistema X Ilumi branco com placa 317",
+   "fp_custo": 6.45,
+   "qtd": 3.0,
+   "nf_desc": "SIST X ILUMI BC.C/P 1 INT.SIMPL-317",
+   "custo_nf": 6.45,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af608bff2df558a49e3144d",
+   "fp_nome": "Testador de voltagem 110-460V Brasfort",
+   "fp_custo": 12.0,
+   "qtd": 2.0,
+   "nf_desc": "TESTE VOLTAG.ELETRIC 110-460V BRASF",
+   "custo_nf": 12.0,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af608bbfcd4e4e224075d08",
+   "fp_nome": "Bucha fixação USAF com anel 8mm",
+   "fp_custo": 0.0262,
+   "qtd": 20000,
+   "nf_desc": "BUCHA FIXACAO USAF C/ANEL 08 C/1000",
+   "custo_nf": 0.0262,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af608bb0c9a18eef6986655",
+   "fp_nome": "Bucha fixação USAF com anel 6mm",
+   "fp_custo": 0.0169,
+   "qtd": 20000,
+   "nf_desc": "BUCHA FIXACAO USAF C/ANEL 06 C/1000",
+   "custo_nf": 0.0169,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6af5ca6e6a0d4e61671e095b",
+   "fp_nome": "Luminária LED Black+Decker sobrepor quadrada branca 24W 3000K",
+   "fp_custo": 26.5,
+   "qtd": 5.0,
+   "nf_desc": "LUM.LED B D SOB ECO BR QDR 24W 3.0K",
+   "custo_nf": 26.5,
+   "nf": "1061986",
+   "data": "2026-11-04",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ae25f02f2915e7719925d3f",
+   "fp_nome": "Plafon led 24w de embutir 6500K 28x28 Blumenau ",
+   "fp_custo": 21.6,
+   "qtd": 1000,
+   "nf_desc": "LUM.LED PLAY EMB.QD.24W 6.5K BCA",
+   "custo_nf": 21.4,
+   "nf": "1060392",
+   "data": "2026-10-28",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ace694f22b16bb51f3939f4",
+   "fp_nome": "FITA ISOLANTE B D 05MTS – pacote com 10 rolos",
+   "fp_custo": 13.8,
+   "qtd": 1.0,
+   "nf_desc": "FITA ISOLANTE B D 05MTS",
+   "custo_nf": 13.8,
+   "nf": "1055379",
+   "data": "2026-10-13",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ace67a5fc888e9b0bb170da",
+   "fp_nome": "FITA ISOLANTE ADELBRAS 19 X 05MT – pacote com 10 rolos",
+   "fp_custo": 15.0,
+   "qtd": 1.0,
+   "nf_desc": "FITA ISOLANTE ADELBRAS 19 X 05MT",
+   "custo_nf": 15.0,
+   "nf": "1055379",
+   "data": "2026-10-13",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6acbe7476210a9dab4d88ebe",
+   "fp_nome": "Plafon para embutir 18w 3000k Black Decker ",
+   "fp_custo": 21.1,
+   "qtd": 4.0,
+   "nf_desc": "LUM.LED B D SOB QDR 18W 3000K",
+   "custo_nf": 21.1,
+   "nf": "1043781",
+   "data": "2026-09-03",
+   "certeza": "confirmar: FP diz EMBUTIR, NF diz SOBREPOR",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b4fe9291a466a233fa5c",
+   "fp_nome": "Pilha tipo bateria 9v black + decker ",
+   "fp_custo": 12.0,
+   "qtd": 2.0,
+   "nf_desc": "PILHA B D ULTRA BATERIA 09V 6LR61",
+   "custo_nf": 12.0,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b4be33f66ab39ef80e97",
+   "fp_nome": "Pilha AAAX4 BLACK+DECKER ",
+   "fp_custo": 9.42,
+   "qtd": 4.0,
+   "nf_desc": "PILHA B D ULTRA ALKALIN.AAA LR3 C/4",
+   "custo_nf": 9.42,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b3e33f942e48f4c5a2c0",
+   "fp_nome": "Ralo inox western 09cm",
+   "fp_custo": 4.4,
+   "qtd": 2.0,
+   "nf_desc": "RALO DE PIA INOX WESTERN 90MM",
+   "custo_nf": 4.4,
+   "nf": "1042462",
+   "data": "2026-08-28",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b3c1cf6f2e1c34c896ae",
+   "fp_nome": "Ralo inox western 07cm ",
+   "fp_custo": 3.3,
+   "qtd": 2.0,
+   "nf_desc": "RALO DE PIA INOX WESTERN 72MM",
+   "custo_nf": 3.7,
+   "nf": "1042462",
+   "data": "2026-08-28",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2b34e1f6869f270f5e9b4",
+   "fp_nome": "Alicate univesal emtop",
+   "fp_custo": 24.9,
+   "qtd": 1.0,
+   "nf_desc": "ALIC PVC UNIVERSAL EMTOP 8",
+   "custo_nf": 24.9,
+   "nf": "1049854",
+   "data": "2026-09-23",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b32e0e54c13619465d48",
+   "fp_nome": "Alicate decapador stafer ",
+   "fp_custo": 35.8,
+   "qtd": 1.0,
+   "nf_desc": "ALIC P/DESENC.FIOS STARFER PRO",
+   "custo_nf": 35.8,
+   "nf": "1049854",
+   "data": "2026-09-23",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b2ba0849b83e83bccd80",
+   "fp_nome": "Interruptor simples cerge 4x2 cerge ",
+   "fp_custo": 4.45,
+   "qtd": 1.0,
+   "nf_desc": "CONJ.CERGE 1 INT. SIMPLES-7000",
+   "custo_nf": 4.5,
+   "nf": "1049854",
+   "data": "2026-09-23",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2b26853e9a9271a511dcb",
+   "fp_nome": "Tomada puglin macho 10A lustes",
+   "fp_custo": 3.99,
+   "qtd": 4.0,
+   "nf_desc": "PINO MACHO 2P T LUSTER 10A - 2064",
+   "custo_nf": 3.2,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "confirmar: 2P+T (3,20) ou 2P (2,25)",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2b1fb6e5bb6b5eef3707d",
+   "fp_nome": "Valvula para pia americana japones ",
+   "fp_custo": 4.99,
+   "qtd": 1.0,
+   "nf_desc": "VALVULA PLAST AMERIC.ABS CR.OVERTIM",
+   "custo_nf": 6.86,
+   "nf": "1061986",
+   "data": "2026-11-04",
+   "certeza": "confirmar: FP diz \"japones\"",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2afc07db1ae2e5da9eb16",
+   "fp_nome": "Tomada + interruptor duplo sistema x radial",
+   "fp_custo": 6.99,
+   "qtd": 2.0,
+   "nf_desc": "SIST X RADIAL C/PL 2S 1TOM.10A-117",
+   "custo_nf": 12.7,
+   "nf": "1042462",
+   "data": "2026-08-28",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2af974150fb4e21e282da",
+   "fp_nome": "Interruptor simples sistema x lumi",
+   "fp_custo": 3.99,
+   "qtd": 12.0,
+   "nf_desc": "SIST X ILUMI BC.C/P 1 INT.SIMPL-317",
+   "custo_nf": 6.45,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2af7b9f59ee4d24283537",
+   "fp_nome": "Interruptor simples cerge ",
+   "fp_custo": 4.45,
+   "qtd": 3.0,
+   "nf_desc": "CONJ.CERGE 1 INT. SIMPLES-7000",
+   "custo_nf": 4.5,
+   "nf": "1049854",
+   "data": "2026-09-23",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac2af6741196c06af122970",
+   "fp_nome": "Interruptor duplo cerge ",
+   "fp_custo": 5.99,
+   "qtd": 5.0,
+   "nf_desc": "CONJ.CERGE 2 INT. SIMPLES-7002",
+   "custo_nf": 7.25,
+   "nf": "1049854",
+   "data": "2026-09-23",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac2aec42ecaf9bb5c95c5f9",
+   "fp_nome": "Conjunto tomada  10A + imterruptor duplo radiao ",
+   "fp_custo": 8.99,
+   "qtd": 1.0,
+   "nf_desc": "CONJ RADIAL OURO BCA 2INT 1TOM",
+   "custo_nf": 13.9,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6ac29e807ec5d920680f8291",
+   "fp_nome": "Disjuntor lukma bipolar 64A curva c",
+   "fp_custo": 21.9,
+   "qtd": 3.0,
+   "nf_desc": "DISJUNTOR LUKMA 2P 63A-34020",
+   "custo_nf": 21.9,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6ac29e4c831e6924bdd02725",
+   "fp_nome": "Cifão krona 70cm universal ",
+   "fp_custo": 4.99,
+   "qtd": 2000.0,
+   "nf_desc": "SIFAO SANF.KRONA UNIVERSAL PVC",
+   "custo_nf": 4.95,
+   "nf": "1061986",
+   "data": "2026-11-04",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6a99e2384311b2f6a22dc255",
+   "fp_nome": "Plafon Black Decker 18W sobrepor ",
+   "fp_custo": 21.1,
+   "qtd": 4.0,
+   "nf_desc": "LUM.LED B D SOB QDR 18W 3000K",
+   "custo_nf": 21.1,
+   "nf": "1043781",
+   "data": "2026-09-03",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6a99e1a99585676160de9459",
+   "fp_nome": "Plafon black Decker 24 W Sobrepor ",
+   "fp_custo": 26.2,
+   "qtd": 1.0,
+   "nf_desc": "LUM.LED B D SOB ECO BR QDR 24W 3.0K",
+   "custo_nf": 26.5,
+   "nf": "1061986",
+   "data": "2026-11-04",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6a971b7be28c550fdf018273",
+   "fp_nome": "Conjunto sistema X sobrepor tomada +Interptor Ilumine ",
+   "fp_custo": 7.99,
+   "qtd": 1.0,
+   "nf_desc": "SIST X ILUMI BC.C/P 1SIMP T.10A-200",
+   "custo_nf": 10.0,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a971b0f2b7802c2d9a26462",
+   "fp_nome": "Conjunto sistema X Interptor simples ",
+   "fp_custo": 6.0,
+   "qtd": 1.0,
+   "nf_desc": "SIST X ILUMI BC.C/P 1 INT.SIMPL-317",
+   "custo_nf": 6.45,
+   "nf": "1064948",
+   "data": "2026-11-12",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a9718a85b732cbd354c7799",
+   "fp_nome": "Conjunto interruptor duplo  Radial",
+   "fp_custo": 9.99,
+   "qtd": 1000.0,
+   "nf_desc": "CONJ RADIAL OURO BCA 2INT.SIMPLES",
+   "custo_nf": 7.75,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a971705c197c3c898052b6f",
+   "fp_nome": "Conjunto tomada 20A Módulo vermelho ",
+   "fp_custo": 8.99,
+   "qtd": 4.0,
+   "nf_desc": "CONJ RADIAL OURO BCA 1TOM.20A VRM",
+   "custo_nf": 6.85,
+   "nf": "1067509",
+   "data": "2026-11-23",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a97150dfeb05258acb10724",
+   "fp_nome": "Conjunto Interputor uma tecla Radial",
+   "fp_custo": 7.2,
+   "qtd": 5.0,
+   "nf_desc": "CONJ RADIAL OURO BCA 1INT.SIMPLES",
+   "custo_nf": 4.8238,
+   "nf": "1067509",
+   "data": "2026-11-23",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a9710968c85b67a5bfad1dd",
+   "fp_nome": "Suporte para TV universal até 100p Brasforma",
+   "fp_custo": 9.2,
+   "qtd": 1.0,
+   "nf_desc": "SUPORTE TV LED BRASF.UNV.10A90-U951",
+   "custo_nf": 7.9,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "confirmar: FP diz ate 100p, NF 10 a 90p",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a970ca45e76a6f4b3c892b5",
+   "fp_nome": "Torneira metal para máquina lavar duas saidas alpha",
+   "fp_custo": 30.0,
+   "qtd": 2.0,
+   "nf_desc": "TORN MAQ ALPHA 1131 1/4 C23",
+   "custo_nf": 56.5,
+   "nf": "1042462",
+   "data": "2026-08-28",
+   "certeza": "confirmar: FP 30,00 x NF 56,50",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a970a6e7c2f09893a2d98b3",
+   "fp_nome": "Spot Led 6w redondo embutir 6500k blumenau ",
+   "fp_custo": 6.2,
+   "qtd": 2.0,
+   "nf_desc": "SPOT LED EMB RD BR.BLUMENAU 6W 6.5K",
+   "custo_nf": 6.45,
+   "nf": "1067663",
+   "data": "2026-11-23",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6a9709c171c14bc3aa75ab3b",
+   "fp_nome": "Plafon led 24W sobrepor 6500k 28x28 Blumenau ",
+   "fp_custo": 22.0,
+   "qtd": 1000,
+   "nf_desc": "LUM.LED PLAY SOB.QD.24W 6.5K BCA",
+   "custo_nf": 22.0,
+   "nf": "1040274",
+   "data": "2026-08-21",
+   "certeza": "certo",
+   "diverge": false
+  },
+  {
+   "fp_id": "6a970904ac2758d62e6bc1a5",
+   "fp_nome": "Plafon de embutir 18W 6500k 22X22 Blumenau ",
+   "fp_custo": 13.3,
+   "qtd": 1000,
+   "nf_desc": "LUM.LED PLAY EMB.QD.18W 6.5K BCA",
+   "custo_nf": 14.6,
+   "nf": "1055379",
+   "data": "2026-10-13",
+   "certeza": "certo",
+   "diverge": true
+  },
+  {
+   "fp_id": "6a9707ebedeab5afc687c61a",
+   "fp_nome": "Plafon led sobrepor 12W 6500k 16X16 Blumenal",
+   "fp_custo": 10.3,
+   "qtd": 948.0,
+   "nf_desc": "LUM.LED PLAY SOB.QD.12W 6.5K BCA",
+   "custo_nf": 11.4,
+   "nf": "1073269",
+   "data": "2026-12-10",
+   "certeza": "certo",
+   "diverge": true
+  }
+ ],
+ "sem_nota": [
+  {
+   "fp_id": "6af69ea92759f527ed80a37d",
+   "fp_nome": "Disjuntor Elitek termomagnético MDW ED6",
+   "fp_custo": 22.9,
+   "qtd": 2.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6af69ea92759f527ed80a37c",
+   "fp_nome": "Disjuntor monopolar ED6 6A a 63A (anúncio multi-amperagem)",
+   "fp_custo": 10.99,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6af69ea92759f527ed80a37a",
+   "fp_nome": "Conjunto 4x2 Radial Pollar interruptor paralelo + tomada 10A",
+   "fp_custo": 12.99,
+   "qtd": 3.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ad3fce7c533368a2da84d48",
+   "fp_nome": "Cabo flexível Cobrecom preto 6mm ",
+   "fp_custo": 1.59,
+   "qtd": 100.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6acbefb86f58ebeadd99017c",
+   "fp_nome": "Veda Rosca Gool Firlon ",
+   "fp_custo": 7.99,
+   "qtd": 8.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ac2b52839e17c757e709c3b",
+   "fp_nome": "Plafont de sobrepor 18w 6500k alut",
+   "fp_custo": 15.45,
+   "qtd": 10.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ac2b441fca7892808d2ffc1",
+   "fp_nome": "Fita led 5m 12v 6500k d&l light ",
+   "fp_custo": 9.99,
+   "qtd": 3.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ac2b0f4592714609ee4e3f2",
+   "fp_nome": "Torneira de bancada green faucet ",
+   "fp_custo": 19.9,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ac2b02f7f273146456781d1",
+   "fp_nome": "Conjunto espelho campainha radial ",
+   "fp_custo": 5.99,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6ac2b01962f34f9c7a1f748c",
+   "fp_nome": "Interruptor simples radial sistema x",
+   "fp_custo": 4.45,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a99ed7636e5b80e1ac0bf76",
+   "fp_nome": "Conector Wago 3 posições ",
+   "fp_custo": 0.48,
+   "qtd": 30.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a971c1b8afaabe8f9db2d3b",
+   "fp_nome": "Conjunto Interputor de Campainha Radial ",
+   "fp_custo": 3.99,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a970bf64881907ffc6616ea",
+   "fp_nome": "Chuveiro Zagonel Ideale 6800W 220V 4T",
+   "fp_custo": 70.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a97028305a0e9a366b7dcd7",
+   "fp_nome": "QDC de distribuição para 2 disjuntores din- Lumi ",
+   "fp_custo": 15.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a9701e0fd14a269793263b1",
+   "fp_nome": "Abraçadeira para infra de PVC 1/2",
+   "fp_custo": 1.98,
+   "qtd": 21.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a941d0d4b18db48e5953d5b",
+   "fp_nome": "Plafon Elgin Bivolt 6500k de embutir ",
+   "fp_custo": 31.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a8847ee68f15c2531f6f163",
+   "fp_nome": "Plafon led 20x 20 6500 k bivolt Avant de sobrepor ",
+   "fp_custo": 15.0,
+   "qtd": 10.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a88478a917796fdf84fb13e",
+   "fp_nome": "Torneira para tanque aço inoxidável parede , duas saídas para máquina de lavar ",
+   "fp_custo": 29.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a88472e8f514cee86f58723",
+   "fp_nome": "Torneira de aço inoxidável de Bancada Pia ou Lavatório ",
+   "fp_custo": 29.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a861e06016edf91d6e2463b",
+   "fp_nome": "Pente Barramento 63A",
+   "fp_custo": 31.79,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e404bb6748d3035c4fbc6",
+   "fp_nome": "Veda Rosca Hydro  10m",
+   "fp_custo": 2.1,
+   "qtd": 8.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e3ff0553a7693e9998212",
+   "fp_nome": "Sifão sanfonado Pia e lavatório / Universal 70cm flz brasil",
+   "fp_custo": 3.92,
+   "qtd": 1000.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e19e1bedb766915fc7dce",
+   "fp_nome": "Caixa para dois disjuntores Steck ",
+   "fp_custo": 20.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e19a6b3d3c12107597aa4",
+   "fp_nome": "IDR , tetra Polar seteck 63A",
+   "fp_custo": 140.0,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e16d90926498825c324c2",
+   "fp_nome": "Ducha Loren Shower Ultra Lorenzetti 7500w 220V",
+   "fp_custo": 117.31,
+   "qtd": 1.0,
+   "nf_desc": null
+  },
+  {
+   "fp_id": "6a7e162e1e5edc77fd4b1653",
+   "fp_nome": "Lâmpada led Bulbo 15W 6500k bivolt Mundilux",
+   "fp_custo": 3.22,
+   "qtd": 10.0,
+   "nf_desc": null
+  }
+ ]
+}

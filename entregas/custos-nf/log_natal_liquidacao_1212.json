@@ -1,0 +1,461 @@
+[
+ {
+  "id": "MLB7790910310",
+  "sku": "MDR021",
+  "preco_base": 13.99,
+  "deal_price": 13.16,
+  "lucro_unit": 0.0,
+  "custo": 4.82,
+  "natal_min": 2.8,
+  "natal_max": 13.29,
+  "desfazer": "DELETE /seller-promotions/items/MLB7790910310?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 13.16
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7796891330",
+  "sku": "MDR009",
+  "preco_base": 37.99,
+  "deal_price": 35.74,
+  "lucro_unit": 0.0,
+  "custo": 22.7,
+  "natal_min": 7.6,
+  "natal_max": 36.09,
+  "desfazer": "DELETE /seller-promotions/items/MLB7796891330?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 35.74
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7985532436",
+  "sku": "MDR025",
+  "preco_base": 31.88,
+  "deal_price": 29.97,
+  "lucro_unit": 0.0,
+  "custo": 17.37,
+  "natal_min": 6.38,
+  "natal_max": 30.28,
+  "desfazer": "DELETE /seller-promotions/items/MLB7985532436?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 29.97
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7985509276",
+  "sku": "MDR023",
+  "preco_base": 39.37,
+  "deal_price": 37.03,
+  "lucro_unit": 0.01,
+  "custo": 23.5,
+  "natal_min": 7.88,
+  "natal_max": 37.4,
+  "desfazer": "DELETE /seller-promotions/items/MLB7985509276?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 37.03
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7984303866",
+  "sku": "MDR040",
+  "preco_base": 27.8,
+  "deal_price": 26.16,
+  "lucro_unit": 0.0,
+  "custo": 14.6,
+  "natal_min": 5.56,
+  "natal_max": 26.41,
+  "desfazer": "DELETE /seller-promotions/items/MLB7984303866?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 26.16
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5550003203",
+  "sku": "MDR038",
+  "preco_base": 63.27,
+  "deal_price": 51.15,
+  "lucro_unit": 0.0,
+  "custo": 34.42,
+  "natal_min": 12.66,
+  "natal_max": 60.1,
+  "desfazer": "DELETE /seller-promotions/items/MLB5550003203?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 51.15
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5549914973",
+  "sku": "MDR067",
+  "preco_base": 33.04,
+  "deal_price": 31.08,
+  "lucro_unit": 0.01,
+  "custo": 18.6,
+  "natal_min": 6.61,
+  "natal_max": 31.38,
+  "desfazer": "DELETE /seller-promotions/items/MLB5549914973?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 31.08
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5549881193",
+  "sku": "MDR048",
+  "preco_base": 41.64,
+  "deal_price": 39.18,
+  "lucro_unit": 0.0,
+  "custo": 25.5,
+  "natal_min": 8.33,
+  "natal_max": 39.55,
+  "desfazer": "DELETE /seller-promotions/items/MLB5549881193?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 39.18
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5556437983",
+  "sku": "MDR017",
+  "preco_base": 41.14,
+  "deal_price": 38.7,
+  "lucro_unit": 0.01,
+  "custo": 24.9,
+  "natal_min": 8.23,
+  "natal_max": 39.08,
+  "desfazer": "DELETE /seller-promotions/items/MLB5556437983?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 38.7
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8027088750",
+  "sku": "MDR9052",
+  "preco_base": 30.89,
+  "deal_price": 29.06,
+  "lucro_unit": 0.01,
+  "custo": 16.9,
+  "natal_min": 6.18,
+  "natal_max": 29.34,
+  "desfazer": "DELETE /seller-promotions/items/MLB8027088750?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 29.06
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8027088716",
+  "sku": "MDR9053",
+  "preco_base": 15.06,
+  "deal_price": 14.17,
+  "lucro_unit": 0.0,
+  "custo": 5.6,
+  "natal_min": 3.02,
+  "natal_max": 14.3,
+  "desfazer": "DELETE /seller-promotions/items/MLB8027088716?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 14.17
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8027063686",
+  "sku": "MDR9055",
+  "preco_base": 22.91,
+  "deal_price": 21.56,
+  "lucro_unit": 0.01,
+  "custo": 10.6,
+  "natal_min": 4.59,
+  "natal_max": 21.76,
+  "desfazer": "DELETE /seller-promotions/items/MLB8027063686?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 21.56
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5588839491",
+  "sku": "MDR9061",
+  "preco_base": 24.68,
+  "deal_price": 23.22,
+  "lucro_unit": 0.0,
+  "custo": 12.0,
+  "natal_min": 4.94,
+  "natal_max": 23.44,
+  "desfazer": "DELETE /seller-promotions/items/MLB5588839491?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 23.22
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8042096046",
+  "sku": "MDR9071",
+  "preco_base": 14.72,
+  "deal_price": 13.85,
+  "lucro_unit": 0.01,
+  "custo": 5.1,
+  "natal_min": 2.95,
+  "natal_max": 13.98,
+  "desfazer": "DELETE /seller-promotions/items/MLB8042096046?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 13.85
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8042085610",
+  "sku": "MDR9068",
+  "preco_base": 14.27,
+  "deal_price": 13.09,
+  "lucro_unit": 0.01,
+  "custo": 4.69,
+  "natal_min": 2.86,
+  "natal_max": 13.55,
+  "desfazer": "DELETE /seller-promotions/items/MLB8042085610?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 13.09
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8054236564",
+  "sku": "MDR9080",
+  "preco_base": 24.03,
+  "deal_price": 22.61,
+  "lucro_unit": 0.01,
+  "custo": 11.3,
+  "natal_min": 4.81,
+  "natal_max": 22.76,
+  "desfazer": "DELETE /seller-promotions/items/MLB8054236564?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 22.61
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5611819887",
+  "sku": "MDR9079",
+  "preco_base": 18.11,
+  "deal_price": 12.99,
+  "lucro_unit": 0.88,
+  "custo": 3.8,
+  "natal_min": 3.63,
+  "natal_max": 17.2,
+  "desfazer": "DELETE /seller-promotions/items/MLB5611819887?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 12.99
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5626021603",
+  "sku": "MDR011",
+  "preco_base": 36.98,
+  "deal_price": 34.8,
+  "lucro_unit": 0.01,
+  "custo": 21.9,
+  "natal_min": 7.4,
+  "natal_max": 35.13,
+  "desfazer": "DELETE /seller-promotions/items/MLB5626021603?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 34.8
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB7984313078",
+  "sku": "MDR043",
+  "preco_base": 117.23,
+  "deal_price": 110.3,
+  "lucro_unit": 0.01,
+  "custo": 76.4,
+  "natal_min": 23.45,
+  "natal_max": 111.36,
+  "desfazer": "DELETE /seller-promotions/items/MLB7984313078?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 110.3
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8129320846",
+  "sku": "MRT-4201865",
+  "preco_base": 30.73,
+  "deal_price": 28.91,
+  "lucro_unit": 0.0,
+  "custo": 16.68,
+  "natal_min": 6.15,
+  "natal_max": 29.19,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320846?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 28.91
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8129320836",
+  "sku": "MDR9054",
+  "preco_base": 25.19,
+  "deal_price": 23.7,
+  "lucro_unit": 0.01,
+  "custo": 12.3,
+  "natal_min": 5.04,
+  "natal_max": 23.75,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320836?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 23.7
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8129320810",
+  "sku": "MRT-4201867",
+  "preco_base": 35.19,
+  "deal_price": 33.1,
+  "lucro_unit": 0.01,
+  "custo": 20.2,
+  "natal_min": 7.04,
+  "natal_max": 33.43,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320810?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 33.1
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8129320764",
+  "sku": "MRT-4203876",
+  "preco_base": 17.09,
+  "deal_price": 16.09,
+  "lucro_unit": 0.01,
+  "custo": 6.99,
+  "natal_min": 3.42,
+  "natal_max": 16.23,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320764?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 16.09
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB8129320576",
+  "sku": "MDR023",
+  "preco_base": 39.37,
+  "deal_price": 37.03,
+  "lucro_unit": 0.01,
+  "custo": 23.5,
+  "natal_min": 7.88,
+  "natal_max": 37.4,
+  "desfazer": "DELETE /seller-promotions/items/MLB8129320576?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 37.03
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5679175571",
+  "sku": "MRT-4203880",
+  "preco_base": 20.02,
+  "deal_price": 17.65,
+  "lucro_unit": 0.0,
+  "custo": 8.31,
+  "natal_min": 4.01,
+  "natal_max": 19.01,
+  "desfazer": "DELETE /seller-promotions/items/MLB5679175571?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 17.65
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5679175475",
+  "sku": "MDR021",
+  "preco_base": 13.99,
+  "deal_price": 13.16,
+  "lucro_unit": 0.0,
+  "custo": 4.82,
+  "natal_min": 2.8,
+  "natal_max": 13.29,
+  "desfazer": "DELETE /seller-promotions/items/MLB5679175475?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 13.16
+  },
+  "ok": true
+ },
+ {
+  "id": "MLB5679175369",
+  "sku": "MRT-4203875",
+  "preco_base": 17.99,
+  "deal_price": 14.43,
+  "lucro_unit": 0.0,
+  "custo": 5.89,
+  "natal_min": 3.6,
+  "natal_max": 17.09,
+  "desfazer": "DELETE /seller-promotions/items/MLB5679175369?promotion_type=DEAL&promotion_id=P-MLB18407186&app_version=v2",
+  "http": 201,
+  "natal_depois": {
+   "status": "pending",
+   "price": 14.43
+  },
+  "ok": true
+ }
+]

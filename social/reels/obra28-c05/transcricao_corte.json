@@ -1,0 +1,19 @@
+{
+  "file": "base.mp4",
+  "text": "Vamos refazer o quadro, está aqui tudo identificado. Essa parede vai sair, só essa parte de cima vai ficar estrutural. Vai ficar assistindo a uma cozinha americana. Esports, né? Era um lampo da Chico Croica, como vocês podem ver. Vamos ver a continuidade, tá?",
+  "language": "pt",
+  "language_probability": 1,
+  "duration": 23.9146875,
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 23.91,
+      "text": " Vamos refazer o quadro, está aqui tudo identificado. Essa parede vai sair, só essa parte de cima vai ficar estrutural. Vai ficar assistindo a uma cozinha americana. Esports, né? Era um lampo da Chico Croica, como vocês podem ver. Vamos ver a continuidade, tá?"
+    }
+  ],
+  "stats": {
+    "processing_time": 3.98,
+    "realtime_factor": 6.0
+  },
+  "_audio_path": "/tmp/claude-0/-home-user/c1005c76-a673-5098-abd3-91484edaeaa4/scratchpad/hf5/assets/base.mp4"
+}

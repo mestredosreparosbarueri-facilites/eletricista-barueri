@@ -1,0 +1,789 @@
+{
+ "infr": {
+  "infractions": [
+   {
+    "id": "7936908237",
+    "date_created": "2026-12-12T09:49:36.705-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139499080",
+    "element_id": "MLB8139499080",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "826548-MLB123621400243_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936897721",
+    "date_created": "2026-12-12T09:48:59.018-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139536922",
+    "element_id": "MLB8139536922",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "617377-MLB123621430225_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936888763",
+    "date_created": "2026-12-12T09:48:40.046-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB5688134881",
+    "element_id": "MLB5688134881",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "857092-MLB121788181024_122026",
+       "625173-MLB123620067587_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936885825",
+    "date_created": "2026-12-12T09:48:31.407-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139511446",
+    "element_id": "MLB8139511446",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "874941-MLB121789898672_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016805624",
+    "date_created": "2026-12-12T09:48:24.902-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139511408",
+    "element_id": "MLB8139511408",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "906533-MLB123622285761_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016801904",
+    "date_created": "2026-12-12T09:48:23.732-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139040724",
+    "element_id": "MLB8139040724",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "619869-MLB121786436536_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936280563",
+    "date_created": "2026-12-12T09:07:13.072-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139055378",
+    "element_id": "MLB8139055378",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "635065-MLB121786913476_122026",
+       "609686-MLB121785762048_122026",
+       "762218-MLB123618358191_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016169146",
+    "date_created": "2026-12-12T09:04:33.605-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139523984",
+    "element_id": "MLB8139523984",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "941581-MLB123620570713_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936243463",
+    "date_created": "2026-12-12T09:04:16.78-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139523962",
+    "element_id": "MLB8139523962",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "906250-MLB123620720035_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016136312",
+    "date_created": "2026-12-12T09:02:31.64-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139499030",
+    "element_id": "MLB8139499030",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "906120-MLB123620570797_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936210505",
+    "date_created": "2026-12-12T09:02:08.727-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139524088",
+    "element_id": "MLB8139524088",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "912600-MLB123622168485_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016130230",
+    "date_created": "2026-12-12T09:01:58.119-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139499208",
+    "element_id": "MLB8139499208",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "743841-MLB123621341071_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016129162",
+    "date_created": "2026-12-12T09:01:44.643-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB5688149061",
+    "element_id": "MLB5688149061",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "622631-MLB121788871580_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936201427",
+    "date_created": "2026-12-12T09:01:28.487-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139042372",
+    "element_id": "MLB8139042372",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "690638-MLB123618002555_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016118308",
+    "date_created": "2026-12-12T09:01:25.822-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139053932",
+    "element_id": "MLB8139053932",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "638832-MLB121785934932_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8016120960",
+    "date_created": "2026-12-12T09:01:23.569-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139053664",
+    "element_id": "MLB8139053664",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "764257-MLB123617792531_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936196561",
+    "date_created": "2026-12-12T09:01:21.967-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139499166",
+    "element_id": "MLB8139499166",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "819159-MLB121789955280_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7936196205",
+    "date_created": "2026-12-12T09:01:18.669-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139040702",
+    "element_id": "MLB8139040702",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "675768-MLB121785697570_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8015723990",
+    "date_created": "2026-12-12T08:39:28.451-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB5688134091",
+    "element_id": "MLB5688134091",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "684345-MLB123618472333_122026"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "8015688366",
+    "date_created": "2026-12-12T08:37:52.483-0400",
+    "user_id": "3345968017",
+    "related_item_id": "MLB8139511476",
+    "element_id": "MLB8139511476",
+    "element_type": "ITM",
+    "site_id": "MLB",
+    "filter_subgroup": "FOTOS",
+    "reason": "Tem fotos não relacionadas ao produto.",
+    "remedy": "<span><strong>Corrija suas fotos:</strong></span><ul><li>Não se refere ao produto à venda.</li></ul>",
+    "pictures": [
+     {
+      "variation_id": 0,
+      "picture_ids": [
+       "805258-MLB123621046621_122026"
+      ]
+     }
+    ]
+   }
+  ],
+  "paging": {
+   "offset": 0,
+   "limit": 20,
+   "total": 189
+  },
+  "sorting_type": "date_created_desc"
+ },
+ "itens": [
+  {
+   "id": "MLB7797066666",
+   "title": "Alicate De Corte Lateral Emtop Cabo Ergonômico Aço Carbono",
+   "price": 48.99,
+   "stop_time": "2046-10-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-12-10T23:18:46.768Z",
+   "catalog_listing": false
+  },
+  {
+   "id": "MLB7986225098",
+   "title": "Interruptor Simples 10a 250v Radial Ouro Branco Conjunto 4x2 Branco",
+   "price": 20.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-12-12T14:06:18.044Z",
+   "catalog_listing": false
+  },
+  {
+   "id": "MLB7984304640",
+   "title": "Spot Led Embutir Redondo 6w 6500k Branco Blumenau 127/220v",
+   "price": 24.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T16:59:56.580Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB7984304582",
+   "title": "Kit 2 Lampadas Led 15w Bulbo Bivolt E27 Branco Frio Quente Luz Branco-frio",
+   "price": 34.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T08:52:29.228Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB7984304322",
+   "title": "Mini Disjuntor Bipolar 25a 3ka Curva C 415v Elitek Ed3",
+   "price": 56.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:42:33.687Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB7984303976",
+   "title": "Estilete Retrátil Emtop Esnk18102b",
+   "price": 24.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-23T23:53:09.688Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB7984303748",
+   "title": "Luminária Led Painel 24w Quadrado Parede Luz Amarela Branco",
+   "price": 58.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:09:11.520Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5551683691",
+   "title": "Interruptor Simples 10a 250v Radial Ouro Branco Conjunto 4x2 Branco",
+   "price": 21.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-12-12T14:06:17.901Z",
+   "catalog_listing": false
+  },
+  {
+   "id": "MLB5549928205",
+   "title": "Alicate Universal Eda 9jt Vermelho/ Preto",
+   "price": 29.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-23T23:53:09.097Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549927753",
+   "title": "Plafon Led 18w Quadrado De Sobrepor Teto Bivolt 127/220v Branco",
+   "price": 39.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:06:36.296Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549926343",
+   "title": "Luminária Painel Plafon Led Embutir 18w Black+decker Branco",
+   "price": 49.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:55:29.111Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549926065",
+   "title": "Fita Dupla Face 3m Extra Forte 2kg Uso Interno 5 Metros 12mm",
+   "price": 37.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-26T18:35:09.088Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549916299",
+   "title": "Fita Métrica Emtop Emt21403",
+   "price": 20.89,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-23T23:53:06.405Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549916245",
+   "title": "Alicate Corte Diagonal Eda 6'' Profissional Cromo Vanadio Vermelho",
+   "price": 31.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-12-03T20:41:39.405Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549916181",
+   "title": "Alicate Universal Eda 9jt Vermelho/ Preto",
+   "price": 35.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-26T19:47:10.191Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549915827",
+   "title": "Disjuntor Monopolar 6a, 10a, 16a, 20a, 25a, 32a,40a, 50a,63a",
+   "price": 46.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-23T23:53:14.581Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549915651",
+   "title": "Spot De Led Blumenau Slim Redondo 8w Bivolt 6500k Luz Branca 127/220v Branco",
+   "price": 30.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T16:59:54.819Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549915481",
+   "title": "Disjuntor Elitek Monopolar 10a 16a 20a 25a 32a 40a 50a 63a",
+   "price": 32.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T06:33:55.510Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549914879",
+   "title": "Estilete Retrátil Emtop Esnk18102b",
+   "price": 27.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-26T19:31:30.737Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549914545",
+   "title": "Conjunto 4x2 Interruptor Paralelo E Tomada 10 A Da Radial Pollar",
+   "price": 35.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:08:57.651Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549914449",
+   "title": "Plafon Led Quadrado Black+decker De 18w Para Sobrepor 127/220v Branco",
+   "price": 49.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T08:12:44.285Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549914173",
+   "title": "Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker",
+   "price": 20.79,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-26T19:33:02.253Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549905793",
+   "title": "Alicate De Corte Emtop 6 Profissional Para Eletri",
+   "price": 75.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T00:10:37.465Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549905775",
+   "title": "Alicate De Corte Emtop 6 Profissional Para Eletri",
+   "price": 43.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T00:10:37.400Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549905711",
+   "title": "Fita Métrica Emtop Emt21403",
+   "price": 30.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-26T19:31:36.968Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549905229",
+   "title": "Disjuntor Monopolar 6a, 10a, 16a, 20a, 25a, 32a,40a, 50a,63a",
+   "price": 32.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T08:58:24.034Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549903743",
+   "title": "Painel Quadrado Sob 24w Led Play Biv 6500k Blumenau 83666004 127/220v Branco",
+   "price": 50.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T16:59:57.522Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549884349",
+   "title": "Painel Led De Sobrepor Quadrado 12w Branco Frio Para Teto 127/220v",
+   "price": 31.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T16:59:58.366Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549884247",
+   "title": "Pilha Alcalina Aaa Lr03 1.5v Palito 4 Unidades Black+decker",
+   "price": 30.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T07:09:01.088Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5549884123",
+   "title": "Bateria Black & Decker High Ultra Alkaline - 9v 6lr61",
+   "price": 33.99,
+   "stop_time": "2046-11-07T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-11-24T06:33:43.511Z",
+   "catalog_listing": true
+  },
+  {
+   "id": "MLB5644253353",
+   "title": "Kit 2 Lampadas Led 15w Bulbo Bivolt E27 Branco Frio Quente Luz Branco-frio",
+   "price": 14.99,
+   "stop_time": "2046-11-27T04:00:00.000Z",
+   "status": "under_review",
+   "sub_status": [
+    "forbidden"
+   ],
+   "last_updated": "2026-12-12T07:20:39.585Z",
+   "catalog_listing": true
+  }
+ ]
+}

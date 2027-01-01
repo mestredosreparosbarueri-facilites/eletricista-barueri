@@ -1,0 +1,9 @@
+kit,itens,custo_total,preco,tarifa_ML_API,frete_API,lucro_R$,margem_%
+F1,"fita isolante 10m + abraçadeira 100x2,5 c/100 + jogo 3 chaves (brinde)",8.73,21.99,2.53,6.85,2.35,10.7
+F2,"fita isolante 10m + abraçadeira 100x2,5 c/100 + abraçadeira 200x2,5 c/100 + jogo 3 chaves (brinde)",16.3,32.99,3.79,6.95,3.98,12.1
+F3,"fita isolante 10m + fita dupla face VHB 3M + abraçadeira 200x3,5 c/100 + estilete (brinde)",27.63,47.99,5.52,6.95,5.32,11.1
+F4,"2x fita isolante 10m + fita dupla face VHB 3M + abraçadeira 100x2,5 c/100 + abraçadeira 200x3,5 c/100 + chave teste (brinde)",36.29,60.99,7.01,8.45,6.15,10.1
+F5,"2x fita isolante 10m + abraçadeira 140x2,5 c/100 + abraçadeira 280x3,5 c/100 + jogo 3 chaves (brinde)",29.38,51.99,5.98,8.25,5.65,10.9
+Q1,"Quadro 2 DIN + Steck 1P 10A + Steck 1P 20A + fita isolante 10m + abraçadeira 100x2,5 c/100 + chave teste (brinde)",39.74,66.99,8.04,8.45,7.43,11.1
+Q2,"Quadro Perlex 6/8 + Steck 2P 40A + Steck 1P 10A + Steck 1P 16A + 2x Steck 1P 20A + fita isolante 10m + abraçadeira 200x3,5 c/100 + chave teste (brinde) + jogo 3 chaves (brinde)",103.63,168.99,18.59,22.25,17.11,10.1
+Q3,"Quadro Perlex 6/8 + 2x Steck 1P 10A + 2x Steck 1P 16A + 2x Steck 1P 20A + fita isolante 10m + abraçadeira 100x2,5 c/100 + chave teste (brinde)",86.8,144.99,17.4,19.45,14.89,10.3

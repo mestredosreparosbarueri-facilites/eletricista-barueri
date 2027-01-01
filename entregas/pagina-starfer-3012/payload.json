@@ -1,0 +1,58 @@
+{
+ "title": "Chave Hidráulica Multifuncional Starfer 03481050 Vermelha",
+ "domain_id": "MLB-WRENCHES",
+ "pictures": [
+  "1_capa.jpg",
+  "2_embalagem.jpg"
+ ],
+ "attributes": [
+  {
+   "id": "BRAND",
+   "values": [
+    {
+     "name": "Starfer"
+    }
+   ]
+  },
+  {
+   "id": "MODEL",
+   "values": [
+    {
+     "name": "03481050"
+    }
+   ]
+  },
+  {
+   "id": "WRENCH_TYPE",
+   "values": [
+    {
+     "name": "Combinada"
+    }
+   ]
+  },
+  {
+   "id": "COLOR",
+   "values": [
+    {
+     "name": "Vermelho"
+    }
+   ]
+  },
+  {
+   "id": "MATERIALS",
+   "values": [
+    {
+     "name": "ABS"
+    }
+   ]
+  },
+  {
+   "id": "GTIN",
+   "values": [
+    {
+     "name": "7891638069247"
+    }
+   ]
+  }
+ ]
+}

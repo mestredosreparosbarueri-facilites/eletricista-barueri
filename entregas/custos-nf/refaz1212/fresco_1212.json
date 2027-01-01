@@ -1,0 +1,572 @@
+[
+ {
+  "g": "APROVADO_PERDA",
+  "id": "MLB5556462627",
+  "sku": "MDR031",
+  "preco": 22.15,
+  "status": "active",
+  "est": 1009,
+  "custo": 10.0,
+  "p0": 20.84,
+  "vend": 0,
+  "vis": 2,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.43,
+   20.78
+  ],
+  "pd": [
+   "candidate",
+   4.43,
+   20.78
+  ],
+  "lucro_agora": 1.1,
+  "lucro_nat_max": -0.04,
+  "marg_nat_max": -0.4,
+  "lucro_20.84": 0.01
+ },
+ {
+  "g": "APROVADO_PERDA",
+  "id": "MLB5549935975",
+  "sku": "MDR058",
+  "preco": 115.72,
+  "status": "active",
+  "est": 159,
+  "custo": 76.4,
+  "p0": 108.88,
+  "vend": 0,
+  "vis": 1,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   23.15,
+   108.74
+  ],
+  "pd": [
+   "candidate",
+   23.15,
+   108.74
+  ],
+  "lucro_agora": 5.78,
+  "lucro_nat_max": -0.12,
+  "marg_nat_max": -0.2,
+  "lucro_108.88": 0.0
+ },
+ {
+  "g": "APROVADO_PERDA",
+  "id": "MLB5679175519",
+  "sku": "MDR9078",
+  "preco": 22.28,
+  "status": "active",
+  "est": 5,
+  "custo": 10.1,
+  "p0": 20.96,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.46,
+   20.78
+  ],
+  "pd": [
+   "candidate",
+   4.46,
+   20.78
+  ],
+  "lucro_agora": 1.12,
+  "lucro_nat_max": -0.14,
+  "marg_nat_max": -1.4,
+  "lucro_20.96": 0.0
+ },
+ {
+  "g": "APROVADO_MDR035",
+  "id": "MLB5551044139",
+  "sku": "MDR035",
+  "preco": 41.99,
+  "status": "active",
+  "est": 63,
+  "custo": 22.9,
+  "p0": 36.2,
+  "vend": 8,
+  "vis": 135,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   11.78,
+   39.89
+  ],
+  "pd": [
+   "candidate",
+   11.78,
+   39.89
+  ],
+  "lucro_agora": 4.87,
+  "lucro_nat_max": 3.1,
+  "marg_nat_max": 13.6,
+  "lucro_36.2": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8027075766",
+  "sku": "MDR9057",
+  "preco": 16.58,
+  "status": "active",
+  "est": 5,
+  "custo": 6.8,
+  "p0": 15.6,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   3.32,
+   14.84
+  ],
+  "pd": [
+   "candidate",
+   3.32,
+   14.84
+  ],
+  "lucro_agora": 0.83,
+  "lucro_nat_max": -0.63,
+  "marg_nat_max": -9.3,
+  "lucro_15.6": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB5551044635",
+  "sku": "MDR031",
+  "preco": 23.69,
+  "status": "active",
+  "est": 1009,
+  "custo": 10.0,
+  "p0": 22.16,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.74,
+   21.77
+  ],
+  "pd": [
+   "candidate",
+   4.74,
+   21.77
+  ],
+  "lucro_agora": 1.21,
+  "lucro_nat_max": -0.3,
+  "marg_nat_max": -3.0,
+  "lucro_22.16": 0.0
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB5588839477",
+  "sku": "MDR9060",
+  "preco": 17.87,
+  "status": "active",
+  "est": 2,
+  "custo": 6.95,
+  "p0": 15.78,
+  "vend": 0,
+  "vis": 4,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   3.58,
+   14.84
+  ],
+  "pd": [
+   "candidate",
+   3.58,
+   14.84
+  ],
+  "lucro_agora": 1.77,
+  "lucro_nat_max": -0.78,
+  "marg_nat_max": -11.3,
+  "lucro_15.78": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB7790840900",
+  "sku": "MDR004",
+  "preco": 24.81,
+  "status": "active",
+  "est": 2,
+  "custo": 12.0,
+  "p0": 23.34,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.97,
+   23.56
+  ],
+  "pd": [
+   "candidate",
+   4.97,
+   23.56
+  ],
+  "lucro_agora": 1.24,
+  "lucro_nat_max": 0.19,
+  "marg_nat_max": 1.6,
+  "lucro_23.34": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8042085946",
+  "sku": "MDR9072",
+  "preco": 16.86,
+  "status": "active",
+  "est": 10,
+  "custo": 6.8,
+  "p0": 15.86,
+  "vend": 0,
+  "vis": 8,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   3.38,
+   14.84
+  ],
+  "pd": [
+   "candidate",
+   3.38,
+   14.84
+  ],
+  "lucro_agora": 0.85,
+  "lucro_nat_max": -0.86,
+  "marg_nat_max": -12.7,
+  "lucro_15.86": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8129320742",
+  "sku": "MDR016",
+  "preco": 117.19,
+  "status": "active",
+  "est": 1,
+  "custo": 76.4,
+  "p0": 110.3,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   23.44,
+   108.74
+  ],
+  "pd": [
+   "candidate",
+   23.44,
+   108.74
+  ],
+  "lucro_agora": 5.82,
+  "lucro_nat_max": -1.32,
+  "marg_nat_max": -1.7,
+  "lucro_110.3": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB7790791300",
+  "sku": "MDR074",
+  "preco": 21.97,
+  "status": "active",
+  "est": 4,
+  "custo": 9.42,
+  "p0": 20.64,
+  "vend": 0,
+  "vis": 2,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.4,
+   17.53
+  ],
+  "pd": [
+   "candidate",
+   4.4,
+   17.53
+  ],
+  "lucro_agora": 1.09,
+  "lucro_nat_max": -1.34,
+  "marg_nat_max": -14.2,
+  "lucro_20.64": 0.0
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8135363614",
+  "sku": "MDR005",
+  "preco": 43.09,
+  "status": "active",
+  "est": 1000,
+  "custo": 22.0,
+  "p0": 37.49,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   8.62,
+   35.54
+  ],
+  "pd": [
+   "candidate",
+   8.62,
+   35.54
+  ],
+  "lucro_agora": 4.46,
+  "lucro_nat_max": -1.54,
+  "marg_nat_max": -7.0,
+  "lucro_37.49": 0.0
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8139055478",
+  "sku": "KIT-P3-1112",
+  "preco": 74.99,
+  "status": "active",
+  "est": 20,
+  "custo": 46.46,
+  "p0": 73.21,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   15,
+   71.24
+  ],
+  "pd": [
+   "candidate",
+   15,
+   71.24
+  ],
+  "lucro_agora": 1.51,
+  "lucro_nat_max": -1.66,
+  "marg_nat_max": -3.6,
+  "lucro_73.21": 0.0
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB5612059965",
+  "sku": "MDR027",
+  "preco": 23.65,
+  "status": "active",
+  "est": 500,
+  "custo": 11.2,
+  "p0": 22.25,
+  "vend": 0,
+  "vis": 36,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   4.73,
+   18.79
+  ],
+  "pd": [
+   "candidate",
+   4.73,
+   18.79
+  ],
+  "lucro_agora": 1.18,
+  "lucro_nat_max": -1.92,
+  "marg_nat_max": -17.2,
+  "lucro_22.25": 0.0
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB5438244247",
+  "sku": "Eda8UN",
+  "preco": 25.82,
+  "status": "active",
+  "est": 112,
+  "custo": 12.8,
+  "p0": 24.29,
+  "vend": 0,
+  "vis": 3,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   5.17,
+   21.64
+  ],
+  "pd": [
+   "candidate",
+   5.17,
+   21.64
+  ],
+  "lucro_agora": 1.29,
+  "lucro_nat_max": -2.23,
+  "marg_nat_max": -17.4,
+  "lucro_24.29": 0.01
+ },
+ {
+  "g": "B_RESTO",
+  "id": "MLB8027075780",
+  "sku": "MDR9011",
+  "preco": 46.58,
+  "status": "active",
+  "est": 6,
+  "custo": 29.0,
+  "p0": 43.82,
+  "vend": 0,
+  "vis": 1,
+  "ativa": [],
+  "nat": [
+   "candidate",
+   9.32,
+   21.46
+  ],
+  "pd": [
+   "candidate",
+   9.32,
+   21.46
+  ],
+  "lucro_agora": 2.33,
+  "lucro_nat_max": -18.78,
+  "marg_nat_max": -64.8,
+  "lucro_43.82": 0.01
+ },
+ {
+  "g": "SEM_CONVITE",
+  "id": "MLB5551685541",
+  "sku": "MDR019",
+  "preco": 14.53,
+  "status": "active",
+  "est": 2000,
+  "custo": 4.95,
+  "p0": 13.67,
+  "vend": 0,
+  "vis": 12,
+  "ativa": [],
+  "nat": null,
+  "pd": null,
+  "lucro_agora": 0.73,
+  "lucro_13.67": 0.0
+ },
+ {
+  "g": "SEM_CONVITE",
+  "id": "MLB7985509070",
+  "sku": "MDR030",
+  "preco": 13.04,
+  "status": "active",
+  "est": 3,
+  "custo": 3.7,
+  "p0": 12.51,
+  "vend": 0,
+  "vis": 3,
+  "ativa": [],
+  "nat": null,
+  "pd": null,
+  "lucro_agora": 0.66,
+  "lucro_12.51": 0.21,
+  "lucro_12.99": 0.61
+ },
+ {
+  "g": "SEM_CONVITE",
+  "id": "MLB5378326649",
+  "sku": "MDR082",
+  "preco": 13.46,
+  "status": "active",
+  "est": 2,
+  "custo": 3.2,
+  "p0": 12.51,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [],
+  "nat": null,
+  "pd": null,
+  "lucro_agora": 1.87,
+  "lucro_12.51": 1.07,
+  "lucro_12.99": 1.48
+ },
+ {
+  "g": "SEM_CONVITE",
+  "id": "MLB8042086116",
+  "sku": "MDR9076",
+  "preco": 16.45,
+  "status": "active",
+  "est": 1000,
+  "custo": 6.45,
+  "p0": 15.1,
+  "vend": 0,
+  "vis": 96,
+  "ativa": [],
+  "nat": null,
+  "pd": null,
+  "lucro_agora": 1.15,
+  "lucro_15.1": 0.01
+ },
+ {
+  "g": "DEAL_1212",
+  "id": "MLB8069935732",
+  "sku": "MDR9079-K10",
+  "preco": 71.99,
+  "status": "active",
+  "est": 30,
+  "custo": 38.0,
+  "p0": 55.51,
+  "vend": 0,
+  "vis": 2,
+  "ativa": [
+   [
+    "DEAL",
+    "12.12",
+    68.39,
+    "2026-12-13T00:00:00-03:00"
+   ]
+  ],
+  "nat": [
+   "candidate",
+   14.4,
+   68.39
+  ],
+  "pd": [
+   "candidate",
+   14.4,
+   68.39
+  ],
+  "lucro_agora": 13.93,
+  "lucro_nat_max": 10.89,
+  "marg_nat_max": 28.7,
+  "lucro_55.51": 0.01
+ },
+ {
+  "g": "DEAL_1212",
+  "id": "MLB5626022551",
+  "sku": "MDR9079-K5",
+  "preco": 35.99,
+  "status": "active",
+  "est": 60,
+  "custo": 19.0,
+  "p0": 31.48,
+  "vend": 0,
+  "vis": 0,
+  "ativa": [
+   [
+    "DEAL",
+    "12.12",
+    34.19,
+    "2026-12-13T00:00:00-03:00"
+   ]
+  ],
+  "nat": [
+   "candidate",
+   7.2,
+   34.19
+  ],
+  "pd": [
+   "candidate",
+   7.2,
+   34.19
+  ],
+  "lucro_agora": 3.81,
+  "lucro_nat_max": 2.29,
+  "marg_nat_max": 12.1,
+  "lucro_31.48": 0.0
+ }
+]
